@@ -1,0 +1,1604 @@
+{
+  "seed": 42,
+  "algorithm": {
+    "seed": 42,
+    "unit": "(dataset, edit_id)",
+    "proportions_target": {
+      "DEV": 0.6,
+      "VALIDATION": 0.2,
+      "TEST": 0.2
+    },
+    "stratification": {
+      "primary": "dataset",
+      "secondary": "edit-level stratification_label",
+      "stratification_label_rule": "majority empirical_semver across decisive executor rows for the edit; ties broken by higher severity MAJOR > MINOR > PATCH. This label is for split bookkeeping only and does not replace row-level labels.",
+      "allocation": "Within each (dataset, stratification_label) stratum, shuffle with seed 42 and allocate ~60/20/20 DEV/VALIDATION/TEST; for n=1 → DEV; n=2 → DEV+VALIDATION; for n>=3 ensure at least one DEV and (when possible) one VAL and one TEST."
+    }
+  },
+  "promptver_baseline_name": "PromptVer-v4",
+  "edits": [
+    {
+      "dataset": "DBPedia",
+      "edit_id": "A1",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "A2",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "A3",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "A4",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "A5",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B1",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B3",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B4",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B5",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B6",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "B7",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "C1",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "C2",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "C3",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "C4",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "C5",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "C6",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "D1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "D2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "D3",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "D4",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E1-r",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E2-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E3-r",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E4-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E5-r",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E6-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E7-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "E8-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "F1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "F2",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "F3",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "F4",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-C2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 1,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-C3",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-G1",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-X4",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-X5",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-X7",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 2,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "DBPedia",
+      "edit_id": "G-X9",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E001",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "MINOR": 1,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E002",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E003",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E004",
+      "split": "VALIDATION",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E005",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E006",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E007",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E009",
+      "split": "TEST",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 2,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E010",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E011",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 1,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E012",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 2,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E013",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 1,
+      "row_label_counts": {
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E014",
+      "split": "VALIDATION",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 2,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E015",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E017",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E018",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E019",
+      "split": "TEST",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E020",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 2,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E021",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E022",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 1,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E023",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E024",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E025",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E026",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E027",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E028",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E030",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E031",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E032",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E033",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E034",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E035",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 2,
+      "row_label_counts": {
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "SchemaBench",
+      "edit_id": "SB-E036",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "A1",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 2,
+        "PATCH": 1,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "A2",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "A3",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "A4",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "A5",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 2,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 2,
+        "MAJOR": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B3",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B4",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B5",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B6",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 2,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "B7",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "C1",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "C2",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "C3",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "C4",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "C5",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 1,
+      "row_label_counts": {
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "C6",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 3,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "D1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "D2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "D3",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "D4",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E1-r",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MINOR": 1,
+        "MAJOR": 1,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E2-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MINOR": 1,
+        "MAJOR": 1,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E3-r",
+      "split": "VALIDATION",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MINOR": 2,
+        "MAJOR": 1,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E4-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 3,
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E5-r",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 1,
+      "row_label_counts": {
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E6-r",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MINOR": 2,
+        "MAJOR": 1,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E7-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MINOR": 1,
+        "MAJOR": 1,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "E8-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "PATCH": 2,
+        "MAJOR": 1,
+        "MINOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "F1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "F2",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 1,
+      "row_label_counts": {
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "F3",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 2,
+        "MINOR": 1,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "F4",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 2,
+        "PATCH": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-C2",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 1,
+      "row_label_counts": {
+        "MAJOR": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-C3",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-G1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MINOR": 1,
+        "MAJOR": 2,
+        "PATCH": 1
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-X4",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 1,
+        "MAJOR": 2
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-X5",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-X7",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "TREC",
+      "edit_id": "G-X9",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 4,
+      "row_label_counts": {
+        "MAJOR": 4
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "A1",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "A2",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "A3",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "A4",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "A5",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "B1",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "B2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "B3",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "B4",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "B5",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "C1",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "C2",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "C3",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "C5",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "C6",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "D1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "D2",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "D3",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "D4",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E1-r",
+      "split": "TEST",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E2-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E3-r",
+      "split": "DEV",
+      "stratification_label": "MINOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MINOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E4-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E5-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E6-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E7-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "E8-r",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "F1",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "F2",
+      "split": "VALIDATION",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "F3",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "F4",
+      "split": "DEV",
+      "stratification_label": "PATCH",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "PATCH": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-C2",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-C3",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-G1",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-X4",
+      "split": "TEST",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-X5",
+      "split": "VALIDATION",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-X7",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    },
+    {
+      "dataset": "XSum",
+      "edit_id": "G-X9",
+      "split": "DEV",
+      "stratification_label": "MAJOR",
+      "n_decisive_rows": 3,
+      "row_label_counts": {
+        "MAJOR": 3
+      }
+    }
+  ]
+}

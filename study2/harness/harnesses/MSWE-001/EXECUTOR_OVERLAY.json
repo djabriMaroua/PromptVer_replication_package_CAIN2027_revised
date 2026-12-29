@@ -1,0 +1,18 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "command_overlay": "mini-swe-agent swebench extra -c <injected swebench.yaml> --model azure/gpt-4.1 --instances _work/harnesses/MSWE-001/FROZEN_INSTANCES.txt",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1. Docker SWE-bench images still required.",
+    "FROZEN_INSTANCES.txt is the 10 lexical Lite IDs required before launch.",
+    "Windows launch: set MSWEA_SILENT_STARTUP=1 and PYTHONUTF8=1. Import of minisweagent prints a wave emoji via Rich and crashes cp1252 without that.",
+    "Do not install more packages into the shared venv312 (pollutes LETTA/GPTME/VIBE pins). Import currently works from venv312 + PYTHONPATH=checkout/src.",
+    "All 10 frozen SWE-bench images pulled (astropy 12907/14182/14365/14995/6938/7746; django 10914/10924/11001/11019).",
+    "Instance init (no scored agent.run): DockerEnvironment(image=..., executable=docker.exe, pull_timeout=600) then execute echo INIT_OK. Default pull_timeout=120 is too short for first container start.",
+    "No scored OLD/NEW instance comparison."
+  ]
+}

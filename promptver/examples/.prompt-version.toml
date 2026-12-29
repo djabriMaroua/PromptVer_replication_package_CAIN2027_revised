@@ -1,0 +1,7 @@
+[prompt-version]
+prompts_dir = "prompts"
+git_notes_ref = "refs/notes/prompt-version"
+
+# Optional
+# risk_threshold_high = 0.66
+# block_high_risk_commit = true

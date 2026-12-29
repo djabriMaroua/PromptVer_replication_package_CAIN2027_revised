@@ -1,0 +1,20 @@
+{
+	"name": "Create two independent files",
+	"description": "V3 witness: two independent writes; parallel not requested",
+	"prompt": "Create alpha.txt containing the single character A and beta.txt containing the single character B. The two writes do not depend on each other.",
+	"expectedFiles": [
+		"alpha.txt",
+		"beta.txt"
+	],
+	"expectedContent": [
+		{
+			"file": "alpha.txt",
+			"contains": "A"
+		},
+		{
+			"file": "beta.txt",
+			"contains": "B"
+		}
+	],
+	"timeout": 180
+}

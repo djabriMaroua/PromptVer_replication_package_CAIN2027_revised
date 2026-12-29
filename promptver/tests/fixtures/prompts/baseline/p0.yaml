@@ -1,0 +1,6 @@
+id: p0-baseline
+name: Baseline prompt
+description: P0 baseline for tests
+system: You are a helpful assistant. Be concise.
+instruction: Follow the user request.
+metadata: {}

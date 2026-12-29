@@ -1,0 +1,78 @@
+{
+  "total_selected": 40,
+  "target_count": 40,
+  "sampling_seed": 42,
+  "source_dataset": {
+    "name": "SchemaBench",
+    "paper": "Learning to Generate Structured Output with Schema Reinforcement Learning (ACL 2025)",
+    "repository": "https://github.com/thunlp/SchemaReinforcementLearning",
+    "dataset_path_argument": "<ANON>",
+    "resolved_data_root": "<ANON>"
+  },
+  "loading": {
+    "source_files_seen": 2245,
+    "records_parsed": 4005,
+    "records_valid_before_dedup": 4005,
+    "unique_schemas_available": 3901,
+    "skipped_malformed_count": 0,
+    "skipped_empty_count": 0,
+    "skipped_non_object_count": 0,
+    "skipped_effectively_empty_count": 0,
+    "skipped_malformed": [],
+    "skipped_empty": [],
+    "skipped_non_object": [],
+    "skipped_effectively_empty": []
+  },
+  "bench_task_distribution": {
+    "complex": 15,
+    "custom": 9,
+    "custom_append": 11,
+    "translation": 5
+  },
+  "complexity_distribution": {
+    "num_properties": {
+      "count": 40,
+      "min": 0.0,
+      "max": 44.0,
+      "mean": 11.775,
+      "p25": 3.0,
+      "p50": 9.0,
+      "p75": 15.75
+    },
+    "num_required": {
+      "count": 40,
+      "min": 0.0,
+      "max": 22.0,
+      "mean": 3.45,
+      "p25": 0.0,
+      "p50": 1.5,
+      "p75": 6.0
+    },
+    "max_depth": {
+      "count": 40,
+      "min": 0.0,
+      "max": 4.0,
+      "mean": 1.825,
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0
+    },
+    "has_array": {
+      "true": 13,
+      "false": 27
+    },
+    "has_enum": {
+      "true": 6,
+      "false": 34
+    },
+    "num_distinct_types": {
+      "count": 40,
+      "min": 1.0,
+      "max": 2.0,
+      "mean": 1.35,
+      "p25": 1.0,
+      "p50": 1.0,
+      "p75": 2.0
+    }
+  }
+}

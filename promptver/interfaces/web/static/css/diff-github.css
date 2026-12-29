@@ -1,0 +1,247 @@
+/* Git-inspired split diff — soft pastels */
+
+.diff-file-block {
+  margin-bottom: 2rem;
+  border: 1px solid var(--pv-border-light);
+  border-radius: var(--pv-radius);
+  overflow: hidden;
+  background: var(--pv-surface);
+  box-shadow: var(--pv-shadow-sm);
+}
+
+.diff-file-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.8rem 1rem;
+  background: linear-gradient(180deg, #f6f8fa 0%, #eff2f5 100%);
+  border-bottom: 1px solid var(--pv-border-light);
+  font-family: var(--pv-mono);
+  font-size: 0.85rem;
+}
+
+.diff-file-path {
+  font-weight: 600;
+  color: var(--pv-accent-text);
+}
+
+.ops-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.op-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.55rem;
+  border-radius: 6px;
+  font-family: var(--pv-mono);
+  font-size: 0.75rem;
+  background: #e8f4fc;
+  color: #0550ae;
+  border: 1px solid #b6e0ff;
+  cursor: default;
+}
+
+.op-chip code {
+  font-weight: 700;
+}
+
+.op-chip .op-name {
+  font-weight: 500;
+  color: #0a3069;
+}
+
+.diff-component {
+  border-top: 1px solid var(--pv-border-light);
+}
+
+.diff-comp-title {
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--pv-text-muted);
+  background: #f6f8fa;
+  border-bottom: 1px solid var(--pv-border-light);
+}
+
+.diff-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 120px;
+  max-height: 420px;
+}
+
+@media (max-width: 900px) {
+  .diff-split {
+    grid-template-columns: 1fr;
+    max-height: none;
+  }
+}
+
+.diff-pane {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  font-family: var(--pv-mono);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: auto;
+}
+
+.diff-pane-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.35rem 1rem;
+  font-family: var(--pv-font);
+}
+
+.diff-pane-old-wrap {
+  border-right: 1px solid var(--pv-border-light);
+  background: #fff8f7;
+}
+
+.diff-pane-old-wrap .diff-pane-label {
+  color: #c24a57;
+  background: #ffe4e6;
+}
+
+.diff-pane-old {
+  color: var(--pv-text);
+}
+
+.diff-pane-new-wrap {
+  background: #f0fdf7;
+}
+
+.diff-pane-new-wrap .diff-pane-label {
+  color: #2d8a54;
+  background: #dafbe1;
+}
+
+.diff-pane-new {
+  color: var(--pv-text);
+}
+
+.diff-empty {
+  color: var(--pv-text-subtle);
+  font-style: italic;
+}
+
+/* Inline highlights from Diff.diffChars (app.js renderDiffHtmlPair) */
+.diff-pane .diff-del {
+  background: rgba(248, 81, 73, 0.22);
+  color: #a40e26;
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+  border-radius: 3px;
+  padding: 0 0.05em;
+}
+
+.diff-pane .diff-ins {
+  background: rgba(46, 160, 67, 0.28);
+  color: #116329;
+  border-radius: 3px;
+  padding: 0 0.05em;
+  font-weight: 500;
+}
+
+/* Version graph — light canvas, soft grid */
+.graph-card h3 {
+  margin-bottom: 0.35rem;
+}
+
+.graph-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.graph-toolbar .btn.secondary {
+  font-size: 0.8rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--pv-border);
+  background: var(--pv-surface);
+  color: var(--pv-text);
+  cursor: pointer;
+  font-weight: 600;
+  font-family: var(--pv-font);
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.graph-toolbar .btn.secondary:hover {
+  border-color: var(--pv-primary);
+  background: var(--pv-accent-soft);
+  color: var(--pv-accent-text);
+}
+
+.graph-hint {
+  font-size: 0.78rem;
+}
+
+.graph-canvas-wrap {
+  position: relative;
+  border-radius: var(--pv-radius);
+  overflow: hidden;
+  border: 1px solid var(--pv-border-light);
+  background: linear-gradient(180deg, #fafbfc 0%, #f3f5f7 100%),
+    radial-gradient(800px 400px at 20% 0%, rgba(186, 200, 255, 0.15) 0%, transparent 55%),
+    radial-gradient(600px 300px at 90% 100%, rgba(167, 230, 255, 0.2) 0%, transparent 50%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), var(--pv-shadow-sm);
+}
+
+.graph-canvas-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(180, 190, 200, 0.25) 1px, transparent 1px);
+  background-size: 18px 18px;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.graph-network {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: min(62vh, 640px);
+  min-height: 480px;
+}
+
+.graph-canvas-wrap .vis-navigation {
+  z-index: 2 !important;
+}
+
+.graph-canvas-wrap .vis-navigation .vis-button {
+  border-radius: 8px !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid var(--pv-border) !important;
+  color: var(--pv-text) !important;
+  box-shadow: var(--pv-shadow-sm) !important;
+}
+
+.graph-canvas-wrap .vis-navigation .vis-button:hover {
+  background: var(--pv-accent-soft) !important;
+  border-color: var(--pv-primary) !important;
+  color: var(--pv-accent-text) !important;
+}
+
+.commit-editor {
+  max-width: 100%;
+}
+
+.commit-editor textarea.pv-yaml-comp-edit {
+  font-family: var(--pv-mono);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}

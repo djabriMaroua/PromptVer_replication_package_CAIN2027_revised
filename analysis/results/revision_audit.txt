@@ -1,0 +1,92 @@
+all case/project count: (44, 15) [OK]
+core/extension/TGT/TGT2: Counter({'CORE_18': 16, 'TARGETED_BATCH2': 14, 'TARGETED_BATCH1': 11, 'MINOR_EXTENSION_3': 3}) [OK]
+conclusive cohort sizes: Counter({'TARGETED_BATCH2': 13, 'CORE_18': 10, 'TARGETED_BATCH1': 6, 'MINOR_EXTENSION_3': 2}) [OK]
+conclusive case/project count: (31, 12) [OK]
+conclusive Cline and target prefix counts: (14, 19) [OK]
+conclusive projects: {'OpenHands/software-agent-sdk': 1, 'langchain-ai/deepagents': 1, 'google-gemini/gemini-cli': 5, 'huggingface/smolagents': 1, 'QwenLM/qwen-code': 1, 'mistralai/mistral-vibe': 3, 'amd/gaia': 1, 'letta-ai/letta': 1, 'qodo-ai/pr-agent': 1, 'cline/cline': 14, 'Aider-AI/aider': 1, 'gptme/gptme': 1}
+20 units planned: 29 [OK]
+20 valid units per side: 27 [OK]
+trec edits: 41 [OK]
+  components: Counter({1: 39, 2: 2})
+dbpedia edits: 41 [OK]
+  components: Counter({1: 39, 2: 2})
+xsum edits: 38 [OK]
+  components: Counter({1: 36, 2: 2})
+schemabench edits: 36 [OK]
+  components: Counter({1: 36})
+XSum variant text count: 30 [OK]
+gemini-2.5-pro matched variant hashes: 1500 [OK]
+gemini-2.5-pro complete error-free grid: (1500, 50, {30}, 0) [OK]
+gemini-2.5-flash matched variant hashes: 1500 [OK]
+gemini-2.5-flash complete error-free grid: (1500, 50, {30}, 0) [OK]
+gemini-2.5-flash-lite matched variant hashes: 1500 [OK]
+gemini-2.5-flash-lite complete error-free grid: (1500, 50, {30}, 0) [OK]
+llama-3.1-8b-instant matched variant hashes: 31 [OK]
+llama-3.1-8b-instant incomplete grid: (31, {1}, 22) [OK]
+XSum stored labels and unified reference: (114, 114, 114) [OK]
+Historical XSum label discrepancy (corrected in revised reference): 30 of 114 stored labels differ from the supplied impact rule Counter({('MAJOR', 'PATCH'): 18, ('MAJOR', 'MINOR'): 12})
+observed impact-rule matches: 84 [OK]
+    ('B3', 'gemini-2.5-flash-lite') MAJOR -> PATCH
+    ('C3', 'gemini-2.5-flash-lite') MAJOR -> MINOR
+    ('D1', 'gemini-2.5-flash-lite') MAJOR -> PATCH
+    ('D2', 'gemini-2.5-flash-lite') MAJOR -> PATCH
+    ('D3', 'gemini-2.5-flash-lite') MAJOR -> MINOR
+    ('D4', 'gemini-2.5-flash-lite') MAJOR -> PATCH
+    ('G-G1', 'gemini-2.5-flash-lite') MAJOR -> MINOR
+    ('G-X4', 'gemini-2.5-flash-lite') MAJOR -> PATCH
+    ('G-X5', 'gemini-2.5-flash-lite') MAJOR -> MINOR
+    ('G-X7', 'gemini-2.5-flash-lite') MAJOR -> PATCH
+    ('B3', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('C3', 'gemini-2.5-flash') MAJOR -> MINOR
+    ('D1', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('D2', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('D3', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('D4', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('G-G1', 'gemini-2.5-flash') MAJOR -> MINOR
+    ('G-X4', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('G-X5', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('G-X7', 'gemini-2.5-flash') MAJOR -> PATCH
+    ('B3', 'gemini-2.5-pro') MAJOR -> PATCH
+    ('C3', 'gemini-2.5-pro') MAJOR -> MINOR
+    ('D1', 'gemini-2.5-pro') MAJOR -> MINOR
+    ('D2', 'gemini-2.5-pro') MAJOR -> PATCH
+    ('D3', 'gemini-2.5-pro') MAJOR -> MINOR
+    ('D4', 'gemini-2.5-pro') MAJOR -> MINOR
+    ('G-C3', 'gemini-2.5-pro') MAJOR -> MINOR
+    ('G-X4', 'gemini-2.5-pro') MAJOR -> PATCH
+    ('G-X5', 'gemini-2.5-pro') MAJOR -> MINOR
+    ('G-X7', 'gemini-2.5-pro') MAJOR -> PATCH
+pilot pairs, matches, A1 blanks: (20, 7, 11) [OK]
+pilot kappa rounded: 0.015 [OK]
+human discrepancies: {'GAIA-01': ('MAJOR', 'PATCH'), 'QWEN-01': ('MINOR', 'PATCH')} [OK]
+All drift 417 observations / 120 edits. Stored / impact-only agreement:
+  B1.5: 0.758 / 0.686
+  B3: 0.643 / 0.645
+  PromptVer: 0.590 / 0.612
+  B1: 0.554 / 0.489
+   stored cross-executor disagreement 37 / 120
+   impact only cross-executor disagreement 43 / 120
+Mixed TEST 94 observations / 30 edits. Stored / impact-only agreement:
+  B1.5: 0.798 / 0.734
+  B3: 0.638 / 0.670
+  PromptVer: 0.734 / 0.734
+  B1: 0.638 / 0.606
+   stored cross-executor disagreement 11 / 30
+   impact only cross-executor disagreement 11 / 30
+Drift-only TEST 77 observations / 24 edits. Stored / impact-only agreement:
+  B1.5: 0.792 / 0.714
+  B3: 0.597 / 0.636
+  PromptVer: 0.714 / 0.714
+  B1: 0.610 / 0.571
+   stored cross-executor disagreement 9 / 24
+    B1.5: MAJOR precision=0.828, recall=0.750, PATCH-to-MAJOR=0.119
+    B3: MAJOR precision=1.000, recall=0.125, PATCH-to-MAJOR=0.000
+    PromptVer: MAJOR precision=1.000, recall=0.531, PATCH-to-MAJOR=0.000
+    B1: MAJOR precision=0.741, recall=0.625, PATCH-to-MAJOR=0.167
+   impact only cross-executor disagreement 9 / 24
+    B1.5: MAJOR precision=0.621, recall=0.692, PATCH-to-MAJOR=0.178
+    B3: MAJOR precision=1.000, recall=0.154, PATCH-to-MAJOR=0.000
+    PromptVer: MAJOR precision=0.824, recall=0.538, PATCH-to-MAJOR=0.067
+    B1: MAJOR precision=0.630, recall=0.654, PATCH-to-MAJOR=0.222
+corrected reference equals impact-rule reconstruction: True [OK]
+Evidence inventory and corrected replay verified. Original labels preserved. No raw metric recomputation or model calls.

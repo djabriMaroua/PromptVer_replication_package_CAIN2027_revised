@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-09-19T22:39:38Z",
+  "included_cohorts": [
+    "CORE_18",
+    "MINOR_EXTENSION_3",
+    "TARGETED_BATCH1",
+    "TARGETED_BATCH2"
+  ],
+  "excluded_no_frozen_empirical_label": [
+    "GPTME-01",
+    "ZED-01"
+  ],
+  "case_count": 44,
+  "conclusive_count": 31,
+  "label_distribution": {
+    "PATCH": 16,
+    "INCONCLUSIVE": 13,
+    "MINOR": 8,
+    "MAJOR": 7
+  },
+  "oracle_versions": {
+    "CORE_18": "V3 / EMPIRICAL_ORACLE_POLICY.md",
+    "MINOR_EXTENSION_3": "V3 / EMPIRICAL_ORACLE_POLICY.md",
+    "TARGETED_BATCH1": "TARGETED_ORACLE_FINAL.md",
+    "TARGETED_BATCH2": "TARGETED_BATCH2_ORACLE_FINAL.md"
+  },
+  "source_files": [
+    "EMPIRICAL_LABELS_V3.csv",
+    "V3_CASE_SUMMARY.csv",
+    "TARGETED_EMPIRICAL_LABELS.csv",
+    "TARGETED_CASE_SUMMARY.csv",
+    "TARGETED_BATCH2_EMPIRICAL_LABELS.csv",
+    "TARGETED_BATCH2_CASE_SUMMARY.csv",
+    "ARTIFACT_MANIFEST.csv",
+    "TARGETED_WITNESS_FREEZE.json",
+    "TARGETED_BATCH2_WITNESS_FREEZE.json",
+    "WITNESS_SUITE_V3.md",
+    "TARGETED_CANDIDATES.md",
+    "TARGETED_BATCH2_CANDIDATES.md"
+  ],
+  "file_sha256": {
+    "EMPIRICAL_GROUND_TRUTH.csv": "49d86204c980b725e17caec3b95c5564240e04cdc80987ea7a0e93e69aa29562",
+    "CONTEXT_RATIONALES.jsonl": "2a7c558b6c8683b6dd734b6e6caeef1f44954ce54dd466466ad97d17849456f1",
+    "EMPIRICAL_EVIDENCE.jsonl": "4b388d68f8b6c82b4824e0dc8233c00465970c43d62ea4ede31a231fa51691e3",
+    "EMPIRICAL_LABELS_V3.csv": "93784129480da197a40c9ac898f50c8b6a911b7c18f3ee1942c98a2e794bd0b0",
+    "ARTIFACT_MANIFEST.csv": "8fde8a1e33f82fbd5138f849f7f504b24b1a02f3ec2a6f7c3b1e3e25ed1b42b2",
+    "TARGETED_WITNESS_FREEZE.json": "9e2c28d872f596dd9469dff56d7f2691db2c47bf29e16752beb3f1bb7412f8d9",
+    "TARGETED_BATCH2_WITNESS_FREEZE.json": "c8a670c022ef6403e3e44d04b9d047c56e07e5485d49aa5c4f9043873c1e3b12",
+    "WITNESS_SUITE_V3.md": "9de1bf4a072b87c5d13cb0192def629623a42d9150f0e2690ba18adeebcf940f",
+    "TARGETED_CANDIDATES.md": "f19747df59764f66debaeef2f5d9c1571d9e0e7139e2482e9cff9dbaf686d88e",
+    "TARGETED_BATCH2_CANDIDATES.md": "87f848dcc349070805fc24701de2151caaec3ed731a1aebb824ad4dd4973192a"
+  },
+  "labels_frozen_before_promptver_inspection": true,
+  "promptver_predictions_absent": true,
+  "promptver_executed": false,
+  "batch1_batch2_v1v2v3_unmodified": true,
+  "batch2_labels_exact_match": true,
+  "file_sha256_notes": {
+    "TARGETED_BATCH2_CANDIDATES.md": "deployment name anonymized; no other change"
+  }
+}

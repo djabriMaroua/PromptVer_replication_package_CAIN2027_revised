@@ -1,0 +1,8 @@
+## new_task
+Description: Request to create a new task with preloaded context. This tool is useful when the context window is approaching capacity or when you want to suggest a new focused task based on the current conversation. The user will be presented with a preview of the context and can choose to create a new task or continue the current conversation.
+Parameters:
+- context: (required) The context to preload the new task with. This should include relevant information from the current conversation that would be helpful for the new task.
+Usage:
+<new_task>
+<context>context to preload new task with</context>
+</new_task>

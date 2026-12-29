@@ -1,0 +1,17 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "command_overlay": "./benchmark/benchmark.py promptver-aider05 --model gpt-4.1 --edit-format diff --threads 1 --exercises-dir polyglot-benchmark --keywords 'hello-world two-fer leap raindrops hamming difference-of-squares pangram isogram'",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1.",
+    "Docker Desktop engine 27.2.0 is available at C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe.",
+    "Official polyglot-benchmark cloned to tmp.benchmarks/polyglot-benchmark (Aider-AI/polyglot-benchmark).",
+    "Do not replace litellm==1.40.21. That version is absent from PyPI (404). Installed from git+https://github.com/BerriAI/litellm.git@v1.40.21 (commit 04fed217) into _work/venv_AIDER-05. pip show Version: 1.40.21. Do not install a newer wheel.",
+    "Remaining pin requirements installed from requirements.txt with the litellm line excluded. Isolated venv only.",
+    "Harness launch verified: python -m aider --help exit 0. No scored polyglot run."
+  ]
+}

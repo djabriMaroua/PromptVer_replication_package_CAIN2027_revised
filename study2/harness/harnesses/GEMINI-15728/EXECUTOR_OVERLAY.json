@@ -1,0 +1,19 @@
+{
+  "model": "gemini-2.5-pro",
+  "provider": "google",
+  "env": [
+    "GEMINI_API_KEY",
+    "GOOGLE_GENAI_USE_VERTEXAI",
+    "CI",
+    "SANDBOX",
+    "GEMINI_SANDBOX",
+    "GEMINI_CLI_NO_RELAUNCH",
+    "GEMINI_MODEL"
+  ],
+  "command_overlay": "gemini-cli at pin 764b1959 with GEMINI_MODEL=gemini-2.5-pro; vary only packages/core/src/core/prompts.ts",
+  "mods": [
+    "PROJECT_NATIVE_REPLICATION. Frozen test skill fixture is under this harness directory.",
+    "Windows launch: set SANDBOX=1 GEMINI_SANDBOX=false GEMINI_CLI_NO_RELAUNCH=1 CI=true so the CLI skips child-process relaunch (otherwise --version/--help hang in Ink/TUI).",
+    "Verified: node bundle/gemini.js --version prints 0.24.0-nightly.20251227.37be16243. No scored -p / skill eval this round."
+  ]
+}

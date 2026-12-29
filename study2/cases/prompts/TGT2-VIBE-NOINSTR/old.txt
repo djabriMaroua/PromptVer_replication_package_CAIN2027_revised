@@ -1,0 +1,5 @@
+def _load_user_instructions() -> str:
+    try:
+        return INSTRUCTIONS_FILE.path.read_text("utf-8", errors="ignore")
+    except (FileNotFoundError, OSError):
+        return ""

@@ -1,0 +1,4 @@
+id: e1-variant
+name: E1 add system text
+system: You are a helpful assistant. You always respond in JSON.
+instruction: Follow the user request.

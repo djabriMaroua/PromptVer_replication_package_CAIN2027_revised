@@ -1,0 +1,25 @@
+/* Side-by-side diff — pastel */
+.diff-view {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.diff-old,
+.diff-new {
+  font-family: var(--pv-mono);
+  white-space: pre;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--pv-border-light);
+}
+
+.diff-old {
+  background: #fff5f4;
+  color: var(--pv-text);
+}
+
+.diff-new {
+  background: #f0fdf7;
+  color: var(--pv-text);
+}

@@ -1,0 +1,10 @@
+## consult_advisor
+Description: Request to consult an advanced-reasoning AI model about a problem or question you are facing. This can be used to resolve errors you are stuck on, or get input from the model to work through a challenge you are facing. The relevant conversation history leading to the problem will also be provided to the advisor for additional context.
+Parameters:
+- problem: (required) A string describing the issue, question, or context you want the advisor to address.
+Usage:
+<consult_advisor>
+<problem>Your problem or question here</problem>
+</consult_advisor>`
+		: ""
+}

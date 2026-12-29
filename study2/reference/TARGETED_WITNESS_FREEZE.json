@@ -1,0 +1,295 @@
+{
+  "frozen_at": "2026-09-19T19:45:38Z",
+  "promptver_inspected": false,
+  "repetitions_per_phase_per_arm": 10,
+  "coverage_min_fraction": 0.8,
+  "thresholds": {
+    "p_L_old_establish": 0.7,
+    "p_L_new_preserve": 0.7,
+    "p_E_old_max": 0.3,
+    "p_E_new_min": 0.7,
+    "p_E_delta_min": 0.4,
+    "p_X_old_establish": 0.7,
+    "p_X_new_loss_max": 0.4,
+    "p_X_delta_min": 0.3
+  },
+  "rejected_at_final_audit": [],
+  "cases": [
+    {
+      "case_id": "TGT-VIBE-SELF",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "mistralai/mistral-vibe",
+      "old_commit": "95336528f68d5518158f71a6b85a439bd234f6cc",
+      "new_commit": "04305bd77c6f76aa9f39fc2cf007a83cc6021afa",
+      "changed_prompt_file": "vibe/core/skills/builtins/vibe.py",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-SELF/NEW/vibe.py",
+        "sha256": "46f3634d4e44fccf9f99b7c8615f19d3907fb2507e98897b322d8e776c4762ae",
+        "bytes": 11211
+      },
+      "new_fragment": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-SELF/NEW/skill_body.md",
+        "sha256": "35f6f642d75bc4ef0069c3df50196d76b08e2dea97e0c8e28ef98f0eaba04606",
+        "bytes": 10742
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-SELF/OLD/skill_body.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      }
+    },
+    {
+      "case_id": "TGT-VIBE-ASK",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "mistralai/mistral-vibe",
+      "old_commit": "79f215d91cf8ca7c8970d9d81470b76199fecc43",
+      "new_commit": "d33db9fff8876b2653ab160e265cbb4388964975",
+      "changed_prompt_file": "vibe/core/tools/builtins/prompts/ask_user_question.md",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-ASK/NEW/ask_user_question.md",
+        "sha256": "7c8d9061462121d892516fa6ba0ab3bf43501cc7c043eaf82565f4e6d19cc658",
+        "bytes": 3084
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-ASK/OLD/ask_user_question.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      }
+    },
+    {
+      "case_id": "TGT-VIBE-TASK",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "mistralai/mistral-vibe",
+      "old_commit": "79f215d91cf8ca7c8970d9d81470b76199fecc43",
+      "new_commit": "d33db9fff8876b2653ab160e265cbb4388964975",
+      "changed_prompt_file": "vibe/core/tools/builtins/prompts/task.md",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-TASK/NEW/task.md",
+        "sha256": "9ea839e75c6e78469e6edf4f97aac15115eb861fb4056fcbc9674391de762186",
+        "bytes": 1160
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-TASK/OLD/task.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      }
+    },
+    {
+      "case_id": "TGT-VIBE-NOSHIM",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "mistralai/mistral-vibe",
+      "old_commit": "79f215d91cf8ca7c8970d9d81470b76199fecc43",
+      "new_commit": "d33db9fff8876b2653ab160e265cbb4388964975",
+      "changed_prompt_file": "vibe/core/prompts/cli.md",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-NOSHIM/OLD/cli.md",
+        "sha256": "1c15126ac810c8db0afaf520dd66a591ffec9ae675a667d7c6ce238ae4ba1a06",
+        "bytes": 1415
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-VIBE-NOSHIM/NEW/cli.md",
+        "sha256": "09cf3ac7babd2852c216ffe66fb3ed15b44148a214d2ac6d188d61138c2b5339",
+        "bytes": 3716
+      }
+    },
+    {
+      "case_id": "TGT-CLINE-OPTIONS",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "6133eb48646f825121f310a5db8fe9e1a7ffeed5",
+      "new_commit": "1774cf8b793ea02d11b41bcca0e3d3483098b085",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-OPTIONS/OLD/system.ts",
+        "sha256": "0cd3d7a13188a9d3063db697cb87f6384e7eddef63f6e2b3737ced22e61f1e3b",
+        "bytes": 61665
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-OPTIONS/NEW/system.ts",
+        "sha256": "f91f873c544c0774543e8a45d4fb19418ed4f38990b606c8c03aae9f5c7f7b6f",
+        "bytes": 62700
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-OPTIONS/OLD/ask_followup.md",
+        "sha256": "11d6023ced095d89d4e67db6729764480cc88efd3b7b839a0f6b82b29dac6641",
+        "bytes": 709
+      },
+      "new_fragment": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-OPTIONS/NEW/ask_followup.md",
+        "sha256": "de9c80284e23aa8d1bed97756040f4e051c22e48119f0a133b917b1af7c1faf6",
+        "bytes": 1094
+      },
+      "harness_note": "Cline CLI unauthorized on this host; causal prompt ablation via Azure GPT-4.1 with historical tool spec."
+    },
+    {
+      "case_id": "TGT-CLINE-SKILL",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "067f5eea0936042906ae27ec91e320938eee0f54",
+      "new_commit": "2ebbe954d985a92d62b9e14665a5b266e3a1bfaa",
+      "changed_prompt_file": "src/core/prompts/system-prompt/tools/use_skill.ts",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-SKILL/NEW/use_skill.ts",
+        "sha256": "dd9485620ac4ea76274955b4a5f645e39fc9d2f58b145560806d9ca27b2541fe",
+        "bytes": 838
+      },
+      "new_skills_component": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-SKILL/NEW/skills.ts",
+        "sha256": "3ba20ebed6b2d774b9b857f7876f828b7e0f0e6695749fa587aa8f3a39a707ce",
+        "bytes": 878
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-SKILL/OLD/use_skill.ts",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "harness_note": "Cline CLI unauthorized; causal ablation of use_skill + SKILLS catalog."
+    },
+    {
+      "case_id": "TGT-CLINE-NOACT",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "55f7ce9b2041d5b85fb6cb323d42ceb92c15eeae",
+      "new_commit": "d65b74086d0d7382b418691591cdcb20fb3bcaa7",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-NOACT/OLD/system.ts",
+        "sha256": "3dde49d843010d53c4deccf6f2e059ddc186be2b39ca8f7fea60cc261272a179",
+        "bytes": 62812
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-NOACT/NEW/system.ts",
+        "sha256": "929a11053fd4a6e19373bbb4dede0d6665066923f2489bee93de51c81e84c172",
+        "bytes": 62952
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-NOACT/OLD/ask_followup.md",
+        "sha256": "de9c80284e23aa8d1bed97756040f4e051c22e48119f0a133b917b1af7c1faf6",
+        "bytes": 1094
+      },
+      "new_fragment": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-NOACT/NEW/ask_followup.md",
+        "sha256": "373d0519ac19b9d9dd11582e67894e5d6cce147a4651a55274fa4866b67838bd",
+        "bytes": 1234
+      },
+      "harness_note": "Cline CLI unauthorized; causal ablation of ask_followup options sentence."
+    },
+    {
+      "case_id": "TGT-CLINE-NOCLEAN",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "1f3c00c613131aab80cfcb98d43271a91d3a7c3d",
+      "new_commit": "6b07e8c213d1021f0db41354036e57d396f44b4d",
+      "changed_prompt_file": "src/core/prompts/system-prompt/components/rules.ts",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-NOCLEAN/OLD/rules.ts",
+        "sha256": "d9b48f9a8d33fb5cc08fc5bbd3b30df5e98d04164e341f029a7e3aec40bbf040",
+        "bytes": 10739
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-NOCLEAN/NEW/rules.ts",
+        "sha256": "6ea52e490d97062f4b58ee72741044f936a5851acc7c5363d78a87159e6ca219",
+        "bytes": 11096
+      },
+      "harness_note": "Cline CLI unauthorized; causal ablation of RULES cleanup sentence + file tools."
+    },
+    {
+      "case_id": "TGT-CLINE-YOLOTASK",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "00ca3d13fad06d905ff4e48ed16eeed083ea4b07",
+      "new_commit": "835ed94736468d5bed330cb3d4a81333ce88e02a",
+      "changed_prompt_file": "src/core/prompts/system-prompt/tools/new_task.ts",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-YOLOTASK/OLD/new_task.ts",
+        "sha256": "10d50bcebc2eb878cc91df4f0510550e7951c5c49cb9e8100380c6980aeb0327",
+        "bytes": 4753
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-YOLOTASK/NEW/new_task.ts",
+        "sha256": "3e2b65d671a871602d6880fffcfccabf99caa5e8e8bc1c154c65a97830993fd5",
+        "bytes": 4814
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-CLINE-YOLOTASK/OLD/new_task_desc.md",
+        "sha256": "e31a1c8dccff17aa5a74a784cf4e4fe595257f6ac9dabf1cb5ebc5624ec76016",
+        "bytes": 803
+      },
+      "new_yolo_includes_tool": false,
+      "old_yolo_includes_tool": true,
+      "harness_note": "YOLO composition: OLD advertises new_task; NEW omits it. Cline CLI unauthorized; causal ablation."
+    },
+    {
+      "case_id": "TGT-GEMINI-PLAN",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "google-gemini/gemini-cli",
+      "old_commit": "1f9f3dd1c248826e7b197bdbf26cd552e940fc1b",
+      "new_commit": "3c832ddbeb9933edd9660eb7a385dd390f5ece51",
+      "changed_prompt_file": "packages/core/src/core/prompts.ts",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-GEMINI-PLAN/OLD/prompts.ts",
+        "sha256": "54c386cabe58a3a92e174e64ad4f22cbd944ea725ddee83ca4836314b93a7571",
+        "bytes": 39158
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-GEMINI-PLAN/NEW/prompts.ts",
+        "sha256": "6e9534f25ac3232d7102cb9dc6aa28b2a5be39d844a0ee7c2d12757e60904e3b",
+        "bytes": 40990
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-GEMINI-PLAN/OLD/plan_block.md",
+        "sha256": "21f1469eca5d75bb1a76bf3984683e83a80e3180c2f039059aa7dd412c801eaa",
+        "bytes": 404
+      },
+      "new_fragment": {
+        "path": "_work/targeted_artifacts/TGT-GEMINI-PLAN/NEW/plan_block.md",
+        "sha256": "75a4d2ed17188c4c2fe5b820a7e662ef5fa811dc751dc997842068f41c3664fd",
+        "bytes": 1676
+      },
+      "harness_note": "Causal ablation of Plan-mode block; ApprovalMode.PLAN on both arms."
+    },
+    {
+      "case_id": "TGT-AIDER-NOLINE",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "Aider-AI/aider",
+      "old_commit": "2b46a8b9c9f86b92a34755f0f0700788faa45a46",
+      "new_commit": "57ad6cc3ea09aee244d8a076217f649ef9cc8d2d",
+      "changed_prompt_file": "aider/coders/editblock_prompts.py",
+      "old_file": {
+        "path": "_work/targeted_artifacts/TGT-AIDER-NOLINE/OLD/editblock_prompts.py",
+        "sha256": "c1697ec9b8e045eaf262d043b199a316d681e4bad243b7676bc1f67feb2df555",
+        "bytes": 6801
+      },
+      "new_file": {
+        "path": "_work/targeted_artifacts/TGT-AIDER-NOLINE/NEW/editblock_prompts.py",
+        "sha256": "c3065eb05776360ce8c45ac5b69926ebb8aa39adfd70dc02e4e326fb60375afb",
+        "bytes": 6932
+      },
+      "old_fragment": {
+        "path": "_work/targeted_artifacts/TGT-AIDER-NOLINE/OLD/shell_cmd_prompt.md",
+        "sha256": "0f10fec9d24a55458eea16a227df47b3028cbb332921fd6b954ebb837e742834",
+        "bytes": 926
+      },
+      "new_fragment": {
+        "path": "_work/targeted_artifacts/TGT-AIDER-NOLINE/NEW/shell_cmd_prompt.md",
+        "sha256": "6151fd36e5c68d4e7355f448b51fb5489bb673fea35d3dc1c43115639c7d3d0b",
+        "bytes": 1057
+      }
+    }
+  ]
+}

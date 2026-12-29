@@ -1,0 +1,11 @@
+{
+  "model": "gemini-2.5-flash",
+  "provider": "google",
+  "env": [
+    "GEMINI_API_KEY"
+  ],
+  "command_overlay": "GEMINI_MODEL=gemini-2.5-flash npm run test:all_evals",
+  "mods": [
+    "Native-family replica of gemini-3-flash-preview."
+  ]
+}

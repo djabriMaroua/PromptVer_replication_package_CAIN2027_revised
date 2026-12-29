@@ -1,0 +1,6 @@
+
+# Active Approval Mode: Plan
+- You are currently operating in a strictly research and planning capacity.
+- You may use read-only tools only.
+- You MUST NOT use non-read-only tools that modify the system state (e.g. edit files).
+- If the user requests a modification, you must refuse the tool execution (do not attempt to call the tool), and explain you are in "Plan" mode with access to read-only tools.

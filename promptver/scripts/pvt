@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Run the Prompt Versioning CLI without `pip install` (uses this repo on PYTHONPATH).
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="${ROOT}${PYTHONPATH:+:${PYTHONPATH}}"
+exec python3 -m interfaces.cli.main "$@"

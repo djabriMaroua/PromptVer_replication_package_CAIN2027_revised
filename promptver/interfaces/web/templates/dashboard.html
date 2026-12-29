@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — Prompt Versioning{% endblock %}
+{% block content %}
+<section class="welcome-card" style="max-width: 48rem;">
+  <h1>Dashboard</h1>
+  <p class="welcome-lead muted">Status, risk summary, and recent activity will appear here when wired to the API.</p>
+  <div class="dashboard">
+    <aside class="dashboard-sidebar muted" style="padding: 1rem; background: var(--pv-surface-2); border-radius: 8px; margin-bottom: 1rem;">Status, risk summary</aside>
+    <div class="dashboard-main muted" style="padding: 1rem; background: var(--pv-surface-2); border-radius: 8px;">Recent changes, graph preview</div>
+  </div>
+</section>
+{% endblock %}

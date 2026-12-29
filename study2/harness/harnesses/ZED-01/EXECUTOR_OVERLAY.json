@@ -1,0 +1,14 @@
+{
+  "model": "gemini-2.5-pro",
+  "provider": "google",
+  "env": [
+    "GEMINI_API_KEY"
+  ],
+  "command_overlay": "set ZED_AGENT_MODEL=google/gemini-2.5-pro && cargo test -p assistant_tools --features eval eval_extract_handle_command_output -- --nocapture",
+  "mods": [
+    "Historical exact Gemini 2.5 Pro.",
+    "Zed workspace is large; build only assistant_tools eval feature.",
+    "Windows MSVC: CMake 4.4.3 unblocked aws-lc-sys; cargo test -p assistant_tools --features eval --no-run then failed on webrtc-sys (absl compressed_tuple.h + FILE_INFO_BY_HANDLE_CLASS, WinSDK 10.0.22000).",
+    "WSL: rustc 1.87 + user-local cmake 3.31.8. Pin .cargo/config.toml requires linker=clang and -fuse-ld=mold. WSL has cc but no clang/ld/mold; sudo apt password-gated. Eval binary not built. ZED_AGENT_MODEL=google/gemini-2.5-pro unchanged."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "model": "gemini-2.5-pro",
+  "provider": "google",
+  "env": [
+    "GEMINI_API_KEY",
+    "GOOGLE_GENAI_USE_VERTEXAI",
+    "CI",
+    "SANDBOX",
+    "GEMINI_SANDBOX",
+    "GEMINI_CLI_NO_RELAUNCH",
+    "GEMINI_MODEL"
+  ],
+  "command_overlay": "gemini-cli at pin 8bc3cfe2 with skills enabled; vary only .gemini/skills/pr-creator/SKILL.md",
+  "mods": [
+    "PROJECT_NATIVE_REPLICATION. Frozen local PR-template fixture; no live GitHub PRs.",
+    "Windows launch: set SANDBOX=1 GEMINI_SANDBOX=false GEMINI_CLI_NO_RELAUNCH=1 CI=true so the CLI skips child-process relaunch.",
+    "Verified: node bundle/gemini.js --version prints 0.25.0-nightly.20260107.59a18e710. No scored -p this round."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "qwen_render_inputs": {
+    "copied_from_freeze_kit": true,
+    "path": "<ANON>"
+  },
+  "gemini_15728_skill": "<ANON>",
+  "gemini_16394": "<ANON>",
+  "gemini_16232_pr_fixture": "<ANON>",
+  "mswe_instances": {
+    "path": null,
+    "count": 0,
+    "source": "missing"
+  },
+  "overlays": {
+    "OH-001": "<ANON>",
+    "GOOSE-01": "<ANON>",
+    "GEMINI-01": "<ANON>",
+    "GEMINI-03": "<ANON>",
+    "ZED-01": "<ANON>",
+    "LETTA-01": "<ANON>",
+    "MSWE-001": "<ANON>",
+    "DEEP-01": "<ANON>",
+    "CLINE-01": "<ANON>",
+    "CLINE-02": "<ANON>",
+    "AIDER-05": "<ANON>",
+    "AIDERDESK-01": "<ANON>",
+    "GAIA-01": "<ANON>",
+    "GPTME-01": "<ANON>",
+    "GEMINI-15728": "<ANON>",
+    "GEMINI-16394": "<ANON>",
+    "GEMINI-16232": "<ANON>",
+    "SMOL-01": "<ANON>",
+    "QWEN-01": "<ANON>",
+    "VIBE-01": "<ANON>",
+    "PRAGENT-01": "<ANON>"
+  }
+}

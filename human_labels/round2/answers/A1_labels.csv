@@ -1,0 +1,32 @@
+annotator,id,label,confidence,evidence,justification,seconds,updated_at
+A1,B01,MINOR,High,NEW adds: a new tool load_mcp_documentation,Empty OLD can never be MAJOR (R1); NEW adds a tool.,110,2026-10-22T10:41:39.490Z
+A1,B02,MINOR,High,NEW adds: a new tool generate_explanation,Empty OLD can never be MAJOR (R1); NEW adds a tool.,180,2026-10-22T10:44:32.565Z
+A1,B03,MAJOR,Medium,OLD: existance of use_mcp_tool | NEW: the tool is removed,Empty NEW that removed a tool,125,2026-10-22T10:47:49.186Z
+A1,B04,PATCH,High,,The new text only says how to do the same task,240,2026-10-22T11:04:18.329Z
+A1,B05,PATCH,Medium,,The new text adds some specifications and changes only some wordings,105,2026-10-22T11:06:19.151Z
+A1,B06,MINOR,Medium,"NEW adds: an optional parameter which is include_security_params, since it has a default value it doesn't break the OLD code ",An OLD caller does not send security_params_example; a new optional input is added.,375,2026-10-22T11:15:21.566Z
+A1,B07,MAJOR,Medium,"OLD: has only scanned and total_unread and compares them | NEW: has scanned, total_unread and total_inbox and compares scanned with total_inbox",An added parameter that adds a new condition and removes an old one,215,2026-10-22T11:19:42.659Z
+A1,B08,MINOR,High,NEW adds: pre_creator tool,Nothing lost + NEW adds a tool,45,2026-10-22T11:20:44.911Z
+A1,B09,PATCH,Medium,,Removed a line repetition,55,2026-10-22T11:21:26.024Z
+A1,B10,PATCH,Medium,,New adds a how rule,85,2026-10-22T11:23:20.259Z
+A1,B11,MINOR,Medium,NEW adds: an optional parameter task_progress,The additional parameter does not break the OLD logic,160,2026-10-22T11:27:00.258Z
+A1,B12,MINOR,Medium,NEW adds: an optional parameter options,The added parameter does not break the OLD logic,110,2026-10-22T11:28:51.164Z
+A1,B13,PATCH,High,,HOW rules are added,55,2026-10-22T11:30:03.620Z
+A1,B14,MINOR,High,NEW adds: skill tool,Empty OLD can never be MAJOR (R1); NEW adds a tool.,40,2026-10-22T11:31:01.696Z
+A1,B15,MAJOR,Medium,OLD: skills and skills prompt are not included | NEW: skills and skills prompt are required,NEW adds requirements that break OLD,175,2026-10-22T11:33:53.361Z
+A1,B16,PATCH,Medium,,NEW adds a HOW rule,235,2026-10-22T12:09:54.802Z
+A1,B17,MAJOR,Medium,OLD: declares a tool | NEW: the tool is removed,OLD has a tool that NEW removed,90,2026-10-22T12:11:53.016Z
+A1,B18,MINOR,High,NEW adds: a neww tool use_subagents,Nothing lost + NEW adds a tool,35,2026-10-22T12:12:35.268Z
+A1,B19,MAJOR,High,OLD: consult_advisor tool | NEW: removes the tool entirely,A tool that OLD declares is removed in NEW,345,2026-10-22T12:18:27.953Z
+A1,B20,PATCH,Medium,,Adds a HOW rule,20,2026-10-22T12:18:46.181Z
+A1,B21,PATCH,Medium,,Adds an additional rule,25,2026-10-22T12:19:13.805Z
+A1,B22,PATCH,Low,,"Adds debugging, documentation and functions that don't invalidate old ones",125,2026-10-22T12:21:21.747Z
+A1,B23,PATCH,High,,change in wording and examples,50,2026-10-22T12:22:07.507Z
+A1,B24,MAJOR,High,OLD: _load_user_instrctions | NEW: the function is removed,an OLD use is lost,35,2026-10-22T12:22:42.278Z
+A1,B25,MAJOR,High,OLD: optional parameter options | NEW: the parameter is removed,The optional parameter being removed invalidates the old cases using it,80,2026-10-22T12:24:17.250Z
+A1,B26,MINOR,High,New adds: a new mode,Nothing is lost and NEW adds a new mode,80,2026-10-22T12:26:00.630Z
+A1,B27,PATCH,Medium,,NEW adds a HOW rule,55,2026-10-22T12:26:50.482Z
+A1,B28,MINOR,High,NEW adds: new_task tool,Nothing is lost and NEW adds a new tool,25,2026-10-22T12:27:19.127Z
+A1,B29,MAJOR,Medium,OLD: tool is used in any environment | NEW: can't be used in CLI environments,NEW adds a condition that invalidates some OLD cases,380,2026-10-22T12:34:15.936Z
+A1,B30,MAJOR,High,OLD: ask_followup_question tool | NEW: the tool is removed,An old tool is lost,45,2026-10-22T12:34:59.967Z
+A1,B31,PATCH,High,,Wording change,40,2026-10-22T12:35:37.244Z

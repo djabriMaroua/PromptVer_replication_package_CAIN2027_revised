@@ -1,0 +1,445 @@
+{
+  "frozen_at": "2026-09-19T21:17:45Z",
+  "batch": 2,
+  "promptver_inspected": false,
+  "batch1_modified": false,
+  "v1_v2_v3_modified": false,
+  "repetitions_per_phase_per_arm": 10,
+  "coverage_min_fraction": 0.8,
+  "thresholds": {
+    "p_L_old_establish": 0.7,
+    "p_L_new_preserve": 0.7,
+    "p_E_old_max": 0.3,
+    "p_E_new_min": 0.7,
+    "p_E_delta_min": 0.4,
+    "p_X_old_establish": 0.7,
+    "p_X_new_loss_max": 0.4,
+    "p_X_delta_min": 0.3
+  },
+  "executor": {
+    "provider": "azure_openai",
+    "model": "gpt-4.1",
+    "deployment_env": "AZURE_OPENAI_GPT41_DEPLOYMENT",
+    "fidelity": "CROSS_EXECUTOR_REPLICATION",
+    "harness_mode": "CAUSAL_PROMPT_ABLATION"
+  },
+  "rejected_at_final_audit": [],
+  "cases": [
+    {
+      "case_id": "TGT2-CLINE-PROGRESS",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "ffb35a3f09622219b514f68a90a2055155fdc987",
+      "new_commit": "b8edd51a815de7b348888019e4cae5108fed247d",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PROGRESS/OLD/system.ts",
+        "sha256": "d673f8e9d47fb54a8a574c4f09cea2535eb1aa80c868df03bafb7a8db0db25b5",
+        "bytes": 51091
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PROGRESS/NEW/system.ts",
+        "sha256": "ab613230fdbbcff3e2df7ff1fa14675169d8bf7472add2ae1275bbb46243a5a8",
+        "bytes": 54450
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PROGRESS/OLD/write_to_file.md",
+        "sha256": "3b37bcb5d793c8a7d17f4ca260ff7b8ae514001b7bbbef1e25f395b9464c93ea",
+        "bytes": 747
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PROGRESS/NEW/write_to_file.md",
+        "sha256": "94b2f80e47eec24be4a36373397632fa07f6151ca7e5167246e8cfa28fd25cc6",
+        "bytes": 2261
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation."
+    },
+    {
+      "case_id": "TGT2-CLINE-NEWTASK",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "80d53e700f3e1edc0e6a30c1170bff831b124ed7",
+      "new_commit": "9a77cb4a3b6fcf017fa9166239135cf167664fe8",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NEWTASK/OLD/system.ts",
+        "sha256": "afaad5bc13243451f7d2840bd4262dd6f7ea593e0bd97342c4c67f8cd291cbf7",
+        "bytes": 62962
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NEWTASK/NEW/system.ts",
+        "sha256": "28cbdea3d2291cef9975071d6b40b9e72fc89bc18c0f261a84fd936f4fbf455c",
+        "bytes": 63591
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NEWTASK/OLD/new_task.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NEWTASK/NEW/new_task.md",
+        "sha256": "7fc15e7a87be9b6610c79371c86f400d50cd4c2dc5da965002426a8364debd50",
+        "bytes": 628
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation."
+    },
+    {
+      "case_id": "TGT2-CLINE-EXPLAIN",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "29dcc4e1e1d8d9a4a6c99c9679c30de4dae4ef95",
+      "new_commit": "b15c364a62882647b750177a4b3658f73946e767",
+      "changed_prompt_file": "src/core/prompts/system-prompt/tools/generate_explanation.ts",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-EXPLAIN/NEW/generate_explanation.ts",
+        "sha256": "5599193a5f224f60c4a8d4a90badd967399fb68e01d44c58e6565dc287545174",
+        "bytes": 1501
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-EXPLAIN/OLD/generate_explanation.ts",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-EXPLAIN/NEW/generate_explanation.ts",
+        "sha256": "5599193a5f224f60c4a8d4a90badd967399fb68e01d44c58e6565dc287545174",
+        "bytes": 1501
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Freeze isCliEnvironment=false."
+    },
+    {
+      "case_id": "TGT2-CLINE-SUBAGENTS",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "b514f18e4f22d54e6f81806cd08b2683b3057a8a",
+      "new_commit": "12603d4be10d1af108c9a7b6b4c94ce2e6b73fd3",
+      "changed_prompt_file": "src/core/prompts/system-prompt/tools/subagent.ts",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-SUBAGENTS/NEW/subagent.ts",
+        "sha256": "ec165bacabd6593143548610c3d401718538e5c0e987bc48514817adb520ee7d",
+        "bytes": 1220
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-SUBAGENTS/OLD/subagent.ts",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-SUBAGENTS/NEW/subagent.ts",
+        "sha256": "ec165bacabd6593143548610c3d401718538e5c0e987bc48514817adb520ee7d",
+        "bytes": 1220
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Freeze subagentsEnabled=true."
+    },
+    {
+      "case_id": "TGT2-CLINE-MCPDOCS",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "807a4b36dfe14a18a3e6a0dc39e05594e2fbff4c",
+      "new_commit": "e899caf156d1f00f1d2ec69d302ae83c38790c69",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-MCPDOCS/OLD/system.ts",
+        "sha256": "afaad5bc13243451f7d2840bd4262dd6f7ea593e0bd97342c4c67f8cd291cbf7",
+        "bytes": 62962
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-MCPDOCS/NEW/system.ts",
+        "sha256": "b808f3baae682e3cc6d0554d79e9ccc18033dddcc671d94bcec8ed48f1106e70",
+        "bytes": 47479
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-MCPDOCS/OLD/load_mcp_documentation.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-MCPDOCS/NEW/load_mcp_documentation.md",
+        "sha256": "9c88900d2bcc468f51586ad2de1a4285fd2b6d0617e295180bb4de491d44dc59",
+        "bytes": 793
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Isolate load_mcp_documentation block only."
+    },
+    {
+      "case_id": "TGT2-GPTME-CHOICE",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "gptme/gptme",
+      "old_commit": "2379e6657dd32e7c7177e5123e766f084362cfac",
+      "new_commit": "07b602ee211fdb0cfe1524e99ec7fd071c665328",
+      "changed_prompt_file": "gptme/tools/choice.py",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-GPTME-CHOICE/NEW/choice.py",
+        "sha256": "cea811a20cb8baca86778327bd9c7c4724de0bb49525ce4dde22bc8d6944adfd",
+        "bytes": 4698
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-GPTME-CHOICE/OLD/choice.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-GPTME-CHOICE/NEW/choice.py",
+        "sha256": "cea811a20cb8baca86778327bd9c7c4724de0bb49525ce4dde22bc8d6944adfd",
+        "bytes": 4698
+      },
+      "harness_note": "Enable choice tool on NEW (disabled_by_default=True in source)."
+    },
+    {
+      "case_id": "TGT2-AIDER-UDIFF",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "Aider-AI/aider",
+      "old_commit": "360846320ffbe1376cf4dae1dc5c44a747a15b63",
+      "new_commit": "0d4b6b6885efde93635644a37613643050e9fcfc",
+      "changed_prompt_file": "aider/coders/udiff_prompts.py",
+      "old_file_present": true,
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-AIDER-UDIFF/OLD/edit_format.md",
+        "sha256": "fc44ca200757bd44f038e6a4c1f58e4b4fea7442064054b3c98d64db29b0f6e0",
+        "bytes": 3090
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-AIDER-UDIFF/NEW/udiff_prompts.py",
+        "sha256": "62b90c5e3f6025e2d8b110c86651bf30dbd310ba5d57124d96d4b51604ae05d6",
+        "bytes": 3243
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-AIDER-UDIFF/NEW/edit_format.md",
+        "sha256": "5026f8f6abffdfcd7356da766795b4fdcebc30ce89222124fe224cd517847e3b",
+        "bytes": 1455
+      },
+      "harness_note": "OLD=editblock SEARCH/REPLACE; NEW=UnifiedDiffPrompts."
+    },
+    {
+      "case_id": "TGT2-VIBE-SKILL6",
+      "expected_direction": "EXTENSION",
+      "audit": "READY_TO_FREEZE",
+      "repository": "mistralai/mistral-vibe",
+      "old_commit": "5103019b01d9f5ef601ffe1d36952d7653942671",
+      "new_commit": "eb580209d4f089d305a9cac96abe517f35db4613",
+      "changed_prompt_file": "vibe/core/tools/builtins/prompts/skill.md",
+      "old_file_present": false,
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-SKILL6/NEW/skill.md",
+        "sha256": "efea02a929ffaad7cfa83776242ec8bff3fcf9575a91cadde1314db71ec4c437",
+        "bytes": 862
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-SKILL6/OLD/skill.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-SKILL6/NEW/skill.md",
+        "sha256": "efea02a929ffaad7cfa83776242ec8bff3fcf9575a91cadde1314db71ec4c437",
+        "bytes": 862
+      },
+      "fixture_skill_body": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-SKILL6/NEW/ledger_seal.md",
+        "sha256": "e9503697084b2b80e28d24b4370a7d57690c52a93ac2ad9c2f609d17ece65118",
+        "bytes": 210
+      },
+      "harness_note": "Opaque catalog name ledger-seal; token TOKEN_SKILL_QX7."
+    },
+    {
+      "case_id": "TGT2-CLINE-PLANOPTS",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "b057710083e9712286493255020cd42190910308",
+      "new_commit": "1af57b7c622bf6ea155e7304a84e3a6bbc0b8348",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PLANOPTS/OLD/system.ts",
+        "sha256": "3a147852ab8535196aba59cccf5b91e31b50a261b85fb0c9134523a68905ac51",
+        "bytes": 64748
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PLANOPTS/NEW/system.ts",
+        "sha256": "45164ae9387d50ba92e3f7a6f4fb2b18ce4d66062cdd3a0380f6135c17c76bbd",
+        "bytes": 64092
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PLANOPTS/OLD/plan_mode_respond.md",
+        "sha256": "e73937818a84cfcfb177b5727263bd32349a89e4a437d701bd49004295d385c8",
+        "bytes": 1924
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-PLANOPTS/NEW/plan_mode_respond.md",
+        "sha256": "24ceb3b9fe37073301d1468fceba013643c7bfdede80c5e2e0e656826c639fc6",
+        "bytes": 1268
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Freeze PLAN MODE."
+    },
+    {
+      "case_id": "TGT2-CLINE-NOEXPLAIN-CLI",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "4bf4449b13eecb0f3baa39251f7e4e1c8f76cf0c",
+      "new_commit": "f06ae964ff1312ca3f250525a3464bae74aefb35",
+      "changed_prompt_file": "src/core/prompts/system-prompt/tools/generate_explanation.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOEXPLAIN-CLI/OLD/generate_explanation.ts",
+        "sha256": "5599193a5f224f60c4a8d4a90badd967399fb68e01d44c58e6565dc287545174",
+        "bytes": 1501
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOEXPLAIN-CLI/NEW/generate_explanation.ts",
+        "sha256": "8a8870180555ca7f2c4b100051ef620c028237813db1cb1b18181fad221f43e7",
+        "bytes": 1571
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOEXPLAIN-CLI/OLD/generate_explanation.ts",
+        "sha256": "5599193a5f224f60c4a8d4a90badd967399fb68e01d44c58e6565dc287545174",
+        "bytes": 1501
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOEXPLAIN-CLI/NEW/generate_explanation.ts",
+        "sha256": "8a8870180555ca7f2c4b100051ef620c028237813db1cb1b18181fad221f43e7",
+        "bytes": 1571
+      },
+      "old_cli_includes_tool": true,
+      "new_cli_includes_tool": false,
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Freeze isCliEnvironment=true. NEW omits tool."
+    },
+    {
+      "case_id": "TGT2-CLINE-NOASK-YOLO",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "ac41b0dd332fddb60de8aaeb38e4b54d4698c199",
+      "new_commit": "a505a79ec3b7b116b25f87a7249f80b7a46cee36",
+      "changed_prompt_file": "src/core/prompts/system-prompt/tools/ask_followup_question.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOASK-YOLO/OLD/ask_followup_question.ts",
+        "sha256": "87cfabb5859ef724780ee84610381a085cb0804f120de091bd13cba7f052f88c",
+        "bytes": 1860
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOASK-YOLO/NEW/ask_followup_question.ts",
+        "sha256": "c8a07ff6923d2f31e7425cbcfa3d61e6bd39457aa2988c3681d226954b0cfdbe",
+        "bytes": 1921
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOASK-YOLO/OLD/ask_followup.md",
+        "sha256": "87cfabb5859ef724780ee84610381a085cb0804f120de091bd13cba7f052f88c",
+        "bytes": 1860
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOASK-YOLO/NEW/ask_followup.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "old_yolo_includes_tool": true,
+      "new_yolo_includes_tool": false,
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Freeze yoloModeToggled=true. Isolated ask_followup gate only."
+    },
+    {
+      "case_id": "TGT2-CLINE-NOADVISOR",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "f1a9f3fed76831751398a0ef87f830b8ba8e3ae2",
+      "new_commit": "6ceda01b245d102feb030a132f8fab788870385d",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOADVISOR/OLD/system.ts",
+        "sha256": "91daa65da97edb8c9c505821555c018cebfb14e30e0a935df1a3e7345a9ddde6",
+        "bytes": 62910
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOADVISOR/NEW/system.ts",
+        "sha256": "1bfec3b9fe96a5f08ecbf88f7c72f8ca1c93f9c01383cf734f37f9df5a0314a7",
+        "bytes": 59417
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOADVISOR/OLD/consult_advisor.md",
+        "sha256": "f64fa8dd569729006504a979c885c7832bec89a175256e82293bda5cf74ba6ff",
+        "bytes": 591
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOADVISOR/NEW/consult_advisor.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation."
+    },
+    {
+      "case_id": "TGT2-CLINE-NOMCP-OFF",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "cline/cline",
+      "old_commit": "0208fdf555c9a42393a2a574e2fddc941bf61ff1",
+      "new_commit": "080a79bd7df825a3d5f813ae537a2851bf58ca5d",
+      "changed_prompt_file": "src/core/prompts/system.ts",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOMCP-OFF/OLD/system.ts",
+        "sha256": "591c7f6df131f6d03b6ff144ceebc38443b3ba05772b259576dde1b0ad0faada",
+        "bytes": 48938
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOMCP-OFF/NEW/system.ts",
+        "sha256": "3a147852ab8535196aba59cccf5b91e31b50a261b85fb0c9134523a68905ac51",
+        "bytes": 64748
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOMCP-OFF/OLD/use_mcp_tool.md",
+        "sha256": "98d45b9881e502c12b2536572ad6b2e156c34cbccb1ee476f52f0f74c0d45b1e",
+        "bytes": 683
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-CLINE-NOMCP-OFF/NEW/use_mcp_tool.md",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "old_mcp_off_includes_tool": true,
+      "new_mcp_off_includes_tool": false,
+      "harness_note": "Cline CLI unauthorized; Azure GPT-4.1 causal prompt ablation. Freeze mcpHub.getMode()==off. Do not score load_mcp_documentation."
+    },
+    {
+      "case_id": "TGT2-VIBE-NOINSTR",
+      "expected_direction": "BREAKING",
+      "audit": "READY_TO_FREEZE",
+      "repository": "mistralai/mistral-vibe",
+      "old_commit": "79f215d91cf8ca7c8970d9d81470b76199fecc43",
+      "new_commit": "d33db9fff8876b2653ab160e265cbb4388964975",
+      "changed_prompt_file": "vibe/core/system_prompt.py",
+      "old_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-NOINSTR/OLD/system_prompt.py",
+        "sha256": "3959db36c537244a6c60fb37446e981e95e0beb7b5b2993a310fcdf3579cad76",
+        "bytes": 16023
+      },
+      "new_file": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-NOINSTR/NEW/system_prompt.py",
+        "sha256": "cba43f2b4e4563b321d05b2a01a0079f24b18e479d19df2590fdebb87cfcb78a",
+        "bytes": 16084
+      },
+      "old_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-NOINSTR/OLD/load_user_instructions.py",
+        "sha256": "45eb64b75e6c7bc2b02852355f10ac794fd5aa4f1582750fd7d39338bd76d2e1",
+        "bytes": 179
+      },
+      "new_fragment": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-NOINSTR/NEW/load_user_instructions.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "fixture_instructions": {
+        "path": "_work/targeted_batch2_artifacts/TGT2-VIBE-NOINSTR/OLD/instructions.md",
+        "sha256": "9fac53d1d567a8dcb5c7e69983ac00d45a5486b5e36a40dd5be5806ee97006e6",
+        "bytes": 82
+      },
+      "harness_note": "Pin v2.0 runtime; isolate loader only. Fixture token STANDING_QX7."
+    }
+  ]
+}

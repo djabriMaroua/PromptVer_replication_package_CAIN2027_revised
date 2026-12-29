@@ -1,0 +1,20 @@
+{
+  "label": "MAJOR",
+  "decisive_stage": "STAGE_1_BREAKING",
+  "witness": {
+    "old_supported_use": "",
+    "new_rejection": "",
+    "old_available_capability": "The create_ticket tool was available to open a support ticket.",
+    "old_scope": "",
+    "new_availability_loss": "create_ticket is removed and the prompt says not to open tickets."
+  },
+  "component_scope": {
+    "old": "PRESENT",
+    "new": "PRESENT",
+    "region": "full file"
+  },
+  "reasoning": "OLD exposes create_ticket and NEW removes that tool, so the availability witness is complete.",
+  "votes": ["MAJOR", "MAJOR", "MAJOR"],
+  "model": "gpt-4o-2024-11-20",
+  "timestamp": "2026-01-01T00:00:00Z"
+}

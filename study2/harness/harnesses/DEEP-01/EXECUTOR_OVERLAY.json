@@ -1,0 +1,17 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT",
+    "AZURE_OPENAI_GPT41_DEPLOYMENT",
+    "LANGSMITH_API_KEY",
+    "LANGSMITH_TRACING"
+  ],
+  "command_overlay": "pytest libs/evals/tests/evals/test_memory.py::test_memory_basic_recall --model <AZURE_OPENAI_GPT41_DEPLOYMENT>",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1. Official evals/conftest.py requires LANGSMITH_TRACING=true and LANGSMITH_API_KEY. Tracing is not bypassed.",
+    "OPENAI_BASE_URL=<AZURE_OPENAI_ENDPOINT>/openai/v1. --model must be the existing Azure GPT-4.1 deployment name (gpt-4.1 returns DeploymentNotFound).",
+    "Pin dry-run: 1 passed, correctness=1.00. LangSmith Client.info OK. Run usage prompt/completion/total captured. Not a scored OLD/NEW pair."
+  ]
+}

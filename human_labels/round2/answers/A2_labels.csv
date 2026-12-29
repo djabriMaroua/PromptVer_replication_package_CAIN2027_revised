@@ -1,0 +1,36 @@
+annotator,id,label,confidence,evidence,justification,seconds,updated_at
+A2,B01,MINOR,High,NEW adds: a new tool load_mcp_documentation,the old was empty and the new added a  new tool,145,2026-10-22T13:00:56.504Z
+A2,B02,MINOR,High,New adds: a new tool generate_explanation,the old was empty and the new added a  new tool nothing breaks,150,2026-10-22T13:02:43.030Z
+A2,B03,MAJOR,High,OLD: use tool use_mcp_tool | NEW: removed use_mcp_tpp,a tool existed in OLD was removed in NEW,150,2026-10-22T13:07:28.337Z
+A2,B04,MINOR,Medium,New adds: param ${planModeToolsList},New added new param and didn't nothing was lost,300,2026-10-22T13:15:31.022Z
+A2,B05,PATCH,Medium,,the changes only give more context on how to do the same task,205,2026-10-22T13:19:40.969Z
+A2,B06,MINOR,Medium,NEW adds: an optional input include_security_params,The new adds a new optional input,200,2026-10-22T13:26:41.508Z
+A2,B07,PATCH,Medium,,Only the wording and denominator 'total_inbox' were changed,505,2026-10-22T13:46:17.914Z
+A2,B08,MINOR,High,NEW adds: a new skill pr-creator for creating pull requests,"OLD was empty and new added new skill
+",70,2026-10-22T13:48:13.012Z
+A2,B09,PATCH,High,,"removed duplicated line
+ - {{ agent.name }}: {{ agent.description }}",145,2026-10-22T13:51:59.762Z
+A2,B10,PATCH,High,,New added rule on how to do the same task,75,2026-10-22T13:55:42.229Z
+A2,B11,MINOR,High,NEW adds:optional parameter task_progress,New adds an optional parameter task_progress,115,2026-10-22T13:58:17.805Z
+A2,B12,MINOR,High,NEW adds:optional parameter options,New adds an optional parameter options,65,2026-10-22T13:59:50.657Z
+A2,B13,PATCH,High,,adding rule on how to do the same task,65,2026-10-22T14:01:06.282Z
+A2,B14,MINOR,High,NEW adds: a new tool skill,Old is empty and New add a new tool ,65,2026-10-22T14:02:29.720Z
+A2,B15,MINOR,High,NEW adds: an optional agent skill activation tool,new adds an optional tool,160,2026-10-22T14:07:50.235Z
+A2,B16,PATCH,High,,adding rule on how to do the same task,75,2026-10-22T14:46:18.467Z
+A2,B17,MAJOR,High,OLD: Create a new task with preloaded context | NEW: that entire task was removed,"a declared task is removed, New is empty
+",85,2026-10-22T14:47:13.837Z
+A2,B18,MINOR,High,NEW adds: a new tool use_subagents,Old is empty and New added new tool,60,2026-10-22T14:11:43.044Z
+A2,B19,MAJOR,High,OLD: have tool consult_advisor | NEW: tool consult_advisor is removed,New removed an entire tool from Old  ,95,2026-10-22T14:48:18.108Z
+A2,B20,PATCH,High,,New added a rule about staging and commiting ,80,2026-10-22T14:48:42.583Z
+A2,B21,PATCH,High,,New added a rule to do the same task,65,2026-10-22T14:48:53.206Z
+A2,B22,MINOR,Medium,NEW adds: optional input and a new condensed prompt path.,New add optional input and a new condensed prompt path but didnt break anything,105,2026-10-22T14:19:10.831Z
+A2,B23,PATCH,High,,"New adjusted response word-count guidelines, citation formatting and minor rules",55,2026-10-22T14:21:37.561Z
+A2,B24,MAJOR,High,OLD: def _load_user_instructions() -> str: | NEW: _load_user_instructions is removed,"New removed the tool for load users instructions
+",50,2026-10-22T14:23:29.990Z
+A2,B25,MAJOR,High,OLD: contains optional parameter options | NEW: parameter options is removed,New removed optional param,65,2026-10-22T14:24:46.595Z
+A2,B26,MINOR,High,NEW adds: a new tool choice for presenting multiple-choice options,Old is empty and New added new tool,50,2026-10-22T14:26:08.513Z
+A2,B27,PATCH,High,,added restriction rule to do the same task,60,2026-10-22T14:27:19.077Z
+A2,B28,MINOR,High,New adds: new tool to create new task,Old is empty and New added new tool,55,2026-10-22T14:28:14.001Z
+A2,B29,MINOR,Medium,NEW adds: contextRequirements: (context) => context.isCliEnvironment !== true,new condition was added,70,2026-10-22T14:30:45.045Z
+A2,B30,MAJOR,High,"OLD: defines ask_followup_question_variants for GENERIC, NEXT_GEN, GPT, GEMINI | NEW: ask_followup_question_variants is removed",New removed the whole section of ask_followup_question_variants,70,2026-10-22T14:31:56.923Z
+A2,B31,MINOR,Medium,"NEW adds: a specific output guarantee: n filenames, GitHub issue/PR links, and Linear ticket IDs verbatim", a specific output guarantee in NEW,155,2026-10-22T14:35:36.752Z

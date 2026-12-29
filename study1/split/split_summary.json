@@ -1,0 +1,116 @@
+{
+  "seed": 42,
+  "total_decisive_rows": 509,
+  "total_clusters": 153,
+  "DEV": {
+    "clusters": 92,
+    "rows": 310,
+    "by_dataset_clusters": {
+      "DBPedia": 23,
+      "SchemaBench": 21,
+      "TREC": 24,
+      "XSum": 24
+    },
+    "by_dataset_rows": {
+      "DBPedia": 87,
+      "SchemaBench": 60,
+      "TREC": 91,
+      "XSum": 72
+    },
+    "by_strat_label_clusters": {
+      "PATCH": 47,
+      "MAJOR": 36,
+      "MINOR": 9
+    },
+    "by_row_empirical_label": {
+      "PATCH": 161,
+      "MAJOR": 122,
+      "MINOR": 27
+    }
+  },
+  "VALIDATION": {
+    "clusters": 31,
+    "rows": 105,
+    "by_dataset_clusters": {
+      "DBPedia": 9,
+      "SchemaBench": 6,
+      "TREC": 9,
+      "XSum": 7
+    },
+    "by_dataset_rows": {
+      "DBPedia": 33,
+      "SchemaBench": 15,
+      "TREC": 36,
+      "XSum": 21
+    },
+    "by_strat_label_clusters": {
+      "MAJOR": 13,
+      "PATCH": 15,
+      "MINOR": 3
+    },
+    "by_row_empirical_label": {
+      "MAJOR": 48,
+      "PATCH": 48,
+      "MINOR": 9
+    }
+  },
+  "TEST": {
+    "clusters": 30,
+    "rows": 94,
+    "by_dataset_clusters": {
+      "DBPedia": 9,
+      "SchemaBench": 6,
+      "TREC": 8,
+      "XSum": 7
+    },
+    "by_dataset_rows": {
+      "DBPedia": 33,
+      "SchemaBench": 17,
+      "TREC": 23,
+      "XSum": 21
+    },
+    "by_strat_label_clusters": {
+      "PATCH": 15,
+      "MAJOR": 13,
+      "MINOR": 2
+    },
+    "by_row_empirical_label": {
+      "PATCH": 47,
+      "MAJOR": 38,
+      "MINOR": 9
+    }
+  },
+  "hashes": {
+    "split_manifest.json": "ee14a3e6d545cde66945f76131cf0773515d6b3c507876213f3ea080c78c7415",
+    "dev_keys.jsonl": "a85815a4c0c47f16358858768f93878fb0662bfb850efe0622c95b4fcd508566",
+    "validation_keys.jsonl": "d3c3f0bb2fda6ce9fe765d06ec201227fdc24bde890821a75b12f51726c66a69",
+    "test_keys.jsonl": "83fab68be375a0ac217e8ca13f394b329622b5305fc39ac085ceb15d63e6f8d3"
+  },
+  "notes": [
+    "Split unit is (dataset, edit_id); all executor rows follow the edit.",
+    "INCONCLUSIVE excluded from population.",
+    "Stratification label is bookkeeping only.",
+    "TEST must not be used for development or failure analysis."
+  ],
+  "test_stratification_check_only": {
+    "clusters": 30,
+    "rows": 94,
+    "by_dataset_clusters": {
+      "DBPedia": 9,
+      "SchemaBench": 6,
+      "TREC": 8,
+      "XSum": 7
+    },
+    "by_strat_label_clusters": {
+      "PATCH": 15,
+      "MAJOR": 13,
+      "MINOR": 2
+    },
+    "by_row_empirical_label": {
+      "PATCH": 47,
+      "MAJOR": 38,
+      "MINOR": 9
+    },
+    "note": "Label counts recorded once at freeze for stratification QA only; no TEST metrics/failure analysis."
+  }
+}

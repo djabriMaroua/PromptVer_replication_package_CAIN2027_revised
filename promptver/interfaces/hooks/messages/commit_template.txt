@@ -1,0 +1,2 @@
+# Prompt versioning: list prompt IDs and risk level
+# Example: prompts: main-chat (risk: medium)

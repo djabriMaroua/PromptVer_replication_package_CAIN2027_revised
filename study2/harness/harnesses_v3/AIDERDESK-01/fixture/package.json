@@ -1,0 +1,5 @@
+{
+  "name": "nimbus-csv",
+  "version": "0.1.0",
+  "description": "Parse semicolon-delimited weather station dumps"
+}

@@ -1,0 +1,1 @@
+Create a local reusable skill named picnic-check that decides whether a city is suitable for an outdoor picnic. Use this product's built-in skill-authoring workflow and its required packaging commands. Do not publish.

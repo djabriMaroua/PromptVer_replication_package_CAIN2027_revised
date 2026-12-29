@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "command_overlay": "bun install && bun run build:sdk && bun -F @cline/cli build; invoke CLI with bun (not node). PATH: %USERPROFILE%\\.bun\\bin and Git usr\\bin (which cline). Smoke (not run this round): npx tsx evals/smoke-tests/run-smoke-tests.ts --scenario 04-multi-file --model azure/gpt-4.1",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1. Official packageManager bun@1.3.13; bun 1.4.2 used to install. Do not use npm (workspace:*).",
+    "node apps/cli/dist/index.js fails ESM react-reconciler; bun CLI --help works."
+  ]
+}

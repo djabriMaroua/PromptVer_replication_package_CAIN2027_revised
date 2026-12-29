@@ -1,0 +1,9 @@
+{
+  "model": "none_deterministic_render",
+  "provider": "none",
+  "env": [],
+  "command_overlay": "npx vitest run packages/core/src/memory/prompt.test.ts packages/core/src/memory/remember.test.ts",
+  "mods": [
+    "Deterministic. RENDER_INPUTS.json prepared in this harness directory."
+  ]
+}

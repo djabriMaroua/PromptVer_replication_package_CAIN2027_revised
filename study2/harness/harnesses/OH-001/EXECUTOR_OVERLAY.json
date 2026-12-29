@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "provider": "groq",
+  "env": [
+    "GROQ_API_KEY"
+  ],
+  "command_overlay": "uv run python tests/integration/run_infer.py --llm-config \"{\"model\": \"groq/qwen/qwen3.8-27b\", \"native_tool_calling\": false}\" --eval-ids t01_fix_simple_typo",
+  "mods": [
+    "Original historical executor: ollama/qwen2.5-coder:7b (not used).",
+    "Previous planned replacement: qwen/qwen3.6-27b (unavailable to this Groq project; GET /openai/v1/models).",
+    "Final frozen replacement: qwen/qwen3.8-27b.",
+    "Selection happened before any scored OLD/NEW execution.",
+    "Fidelity: NATIVE_FAMILY_REPLICATION.",
+    "WSL only. Start check (_work/harnesses/OH-001/wsl_start_check.sh, LF) exit 0: import openhands.sdk; run_infer.py --help; LLM object for groq/qwen/qwen3.8-27b. Export GROQ_API_KEY into the WSL environment for scored runs. Do not run t01 until the scored experiment."
+  ]
+}

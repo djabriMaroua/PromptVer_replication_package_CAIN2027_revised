@@ -1,0 +1,9 @@
+{
+  "context_window": 128000,
+  "model": "gpt-5",
+  "model_endpoint_type": "openai",
+  "model_endpoint": "AZURE_OPENAI_ENDPOINT_PLUS_OPENAI_V1",
+  "model_wrapper": null,
+  "temperature": 1.0,
+  "note": "Sidecar only. Do not edit frozen tests/configs. Point model_endpoint at the Azure OpenAI GPT-5 deployment once AZURE_OPENAI_ENDPOINT is available. Historical file remains tests/configs/llm_model_configs/openai-gpt-5-mini.json."
+}

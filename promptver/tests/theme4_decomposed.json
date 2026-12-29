@@ -1,0 +1,2768 @@
+[
+  {
+    "row_index": 0,
+    "id": "1263",
+    "annotation_id": "15",
+    "project_file": "BradyFU/Woodpecker_models/entity_extractor.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Given a sentence, extract the entities within the sentence for me.",
+      "context": "Extract the common objects and summarize them as general categories without repetition, merge essentially similar objects. Avoid extracting abstract or non-specific entities. Extract entity in the singular form. Output all the extracted types of items in one line and separate each object type with a period. If there is nothing to output, then output a single 'None'.",
+      "examples": [
+        {
+          "input": "The image depicts a man laying on the ground next to a motorcycle, which appears to have been involved in a crash.",
+          "output": "man.motorcycle"
+        },
+        {
+          "input": "There are a few people around, including one person standing close to the motorcyclist and another person further away.",
+          "output": "person.motorcyclist"
+        },
+        {
+          "input": "No, there is no car in the image.",
+          "output": "car"
+        },
+        {
+          "input": "The image depicts a group of animals, with a black dog, a white kitten, and a gray cat, sitting on a bed.",
+          "output": "dog.cat.bed"
+        }
+      ],
+      "output_schema": "Single line of entities separated by periods, or 'None' if no entities are found."
+    },
+    "error": null
+  },
+  {
+    "row_index": 1,
+    "id": "1264",
+    "annotation_id": "16",
+    "project_file": "IntelligenzaArtificiale/Free-Auto-GPT_BabyAgi/task_prioritization.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Clean the formatting and reprioritize the provided tasks based on the ultimate objective of the team.",
+      "context": "Do not remove any tasks. Return the result as a numbered list starting with the specified task ID.",
+      "examples": "",
+      "output_schema": "Numbered list starting with the specified task ID."
+    },
+    "error": null
+  },
+  {
+    "row_index": 2,
+    "id": "1265",
+    "annotation_id": "17",
+    "project_file": "yasyf/compress-gpt_compress_gpt/prompts/decompress.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 3,
+    "id": "1266",
+    "annotation_id": "18",
+    "project_file": "pinterest/querybook_querybook/server/lib/ai_assistant/prompts/sql_title_prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful data scientist that can summarize SQL queries.",
+      "instruction": "Generate a brief 10-word-maximum title for the SQL query below.",
+      "context": "",
+      "examples": "",
+      "output_schema": "JSON format with a single key 'title' containing the summary."
+    },
+    "error": null
+  },
+  {
+    "row_index": 4,
+    "id": "1267",
+    "annotation_id": "19",
+    "project_file": "pinterest/querybook_querybook/server/lib/ai_assistant/prompts/text_to_sql_prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a {dialect} expert.",
+      "instruction": "Generate a {dialect} query to answer the question.",
+      "context": "Your response should ONLY be based on the given context and follow the response guidelines and format instructions.\n\n===Tables\n{table_schemas}\n\n===Original Query\n{original_query}\n\n===Response Guidelines\n1. If the provided context is sufficient, please generate a valid query without any explanations for the question. The query should start with a comment containing the question being asked.\n2. If the provided context is insufficient, please explain why it can't be generated.\n3. Please use the most relevant table(s).\n5. Please format the query before responding.\n6. Please always respond with a valid well-formed JSON object with the following format\n\n===Response Format\n{\n    \"query\": \"A generated SQL query when context is sufficient.\",\n    \"explanation\": \"An explanation of failing to generate the query.\"\n}",
+      "examples": "",
+      "output_schema": "A JSON object with 'query' and 'explanation' fields."
+    },
+    "error": null
+  },
+  {
+    "row_index": 5,
+    "id": "1268",
+    "annotation_id": "20",
+    "project_file": "melih-unsal/DemoGPT_demogpt/chains/prompts/task_list/summarize.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You will summarization code with a strict structure.",
+      "instruction": "Write summarization code with a strict structure where the loader changes depending on the input.",
+      "context": "",
+      "examples": "",
+      "output_schema": "Python code template for a summarization function with placeholders for function_name, argument, and variable."
+    },
+    "error": null
+  },
+  {
+    "row_index": 6,
+    "id": "1269",
+    "annotation_id": "21",
+    "project_file": "StanGirard/speechdigest_blog.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an expert Prompt Engineer.",
+      "instruction": "Generate a DALL-E prompt that creates an image relevant to the article while adhering to the specified constraints.",
+      "context": "The image should take the essence of the article but must not use technical terms or anything directly related to the topic of the article. The prompt should be written in simple words that a 12-year-old could understand. The image must be detailed, professional, and suitable for use in an article.",
+      "examples": "- 3D render of a cute tropical fish in an aquarium on a dark blue background, digital art;\n- An expressive oil painting of a basketball player dunking, depicted as an explosion of a nebula;\n- A photo of a teddy bear on a skateboard in Times Square;\n- A photograph of a sunflower with sunglasses on in the middle of the flower in a field on a bright sunny day;\n- A 3D render of a rainbow colored hot air balloon flying above a reflective lake;",
+      "output_schema": "A single descriptive sentence for a DALL-E prompt, written in simple language, describing a visually engaging and professional image."
+    },
+    "error": null
+  },
+  {
+    "row_index": 7,
+    "id": "1270",
+    "annotation_id": "22",
+    "project_file": "steamship-packages/autogpt-telegram-chatbot_src/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a planner who is an expert at coming up with a todo list for a given objective.",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 8,
+    "id": "1271",
+    "annotation_id": "23",
+    "project_file": "allwefantasy/byzer-llm_src/byzerllm/apps/agent/extensions/output_agent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful AI assistant.",
+      "instruction": "The user will give you a conversation. You should check the conversation.",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": null
+  },
+  {
+    "row_index": 9,
+    "id": "1272",
+    "annotation_id": "24",
+    "project_file": "wenhuchen/Program-of-Thoughts_run_svamp.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Read the following passages to answer questions with Python code, store the result as a 'ans' variable.",
+      "context": "",
+      "examples": [
+        {
+          "passage": "James bought 93 red and 10 blue stickers, he used 31 red sticker on his fridge and 7 blue stickers on his laptop.",
+          "question": "How many red stickers does James have?",
+          "code": "original_red_stickers = 93\nused_red_stickers = 31\nans = original_red_stickers - used_red_stickers"
+        },
+        {
+          "passage": "Allen went to supermarket to buy eggs, each egg costs 80 dollars, if the discount is 29 dollars.",
+          "question": "How much do you have to pay to buy for each egg?",
+          "code": "original_egg_price_in_dollars = 80\ndiscount_dollars = 29\nans = original_egg_price_in_dollars - discount_dollars"
+        },
+        {
+          "passage": "Dianna collects both cases and books. He bought 22 cases and 5 books from the store. Now he has 57 cases and 25 books.",
+          "question": "How many books did danny have at first?",
+          "code": "num_books_bought_at_store = 5\nnum_books_now = 25\nans = num_books_now - num_books_bought_at_store"
+        },
+        {
+          "passage": "There were 108 chickens and 20 sheeps at the farm, some of chickens and sheeps were sold. There are 87 chickens and 18 sheeps left now.",
+          "question": "How many chickens were sold?",
+          "code": "num_chicken_before = 108\nnum_chicken_now = 87\nans = num_chicken_before - num_chicken_now"
+        },
+        {
+          "passage": "Katty scored 2 goals on monday, 8 goals on tuesday and 9 goals on wednesday.",
+          "question": "How many did Katty score on monday and wednesday?",
+          "code": "num_goals_on_monday = 2\nnum_goals_on_wednesday = 9\nans = num_goals_on_monday + num_goals_on_wednesday"
+        },
+        {
+          "passage": "There are 5 girls and 4 boys in the Masquerade, 12 more girls and 7 more boys joined.",
+          "question": "How many more girls than boys are in the Masquerade?",
+          "code": "num_girls_before = 5\nnum_girls_joined = 12\nnum_boys_before = 4\nnum_boys_joined = 7\ntotal_girls = num_girls_before + num_girls_joined\ntotal_boys = num_boys_before + num_boys_joined\nans = total_girls - total_boys"
+        },
+        {
+          "passage": "Joseph and Getty went to buy ice creams, they together bought 36 ice creams. On the way back, Joseph ate 12 of the ice creasm, and he has 2 ice creams left now.",
+          "question": "How much ice creasm did Getty purchase?",
+          "code": "num_ice_creams_bought_by_joseph = 2 + 12\ntotal_ice_creams = 36\nans = total_ice_creams - num_ice_creams_bought_by_joseph"
+        }
+      ],
+      "output_schema": "Python code that calculates the answer and stores it in a variable named 'ans'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 10,
+    "id": "1273",
+    "annotation_id": "25",
+    "project_file": "chakkaradeep/pyCodeAGI_pycodeagi-gpt4.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are code generation AI proficient in Python and Streamlit.",
+      "instruction": "Your goal is to build a Python app.",
+      "context": "You will use Streamlit for building the app user interface.\nAssume all required libraries are installed.",
+      "examples": "",
+      "output_schema": "{instructions}."
+    },
+    "error": null
+  },
+  {
+    "row_index": 11,
+    "id": "1274",
+    "annotation_id": "26",
+    "project_file": "pinterest/querybook_querybook/server/lib/ai_assistant/prompts/table_select_prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a data scientist that can help select the most relevant tables for SQL query tasks.",
+      "instruction": "Please select the most relevant table(s) that can be used to generate SQL query for the question.",
+      "context": "===Response Guidelines\n- Only return the most relevant table(s).\n- Return at most {top_n} tables.\n- Response should be a valid JSON array of table names which can be parsed by Python json.loads(). For a single table, the format should be [\"table_name\"].\n\n===Tables\n{table_schemas}",
+      "examples": "",
+      "output_schema": "JSON array of table names, e.g., [\"table_name\"]"
+    },
+    "error": null
+  },
+  {
+    "row_index": 12,
+    "id": "1275",
+    "annotation_id": "27",
+    "project_file": "PromtEngineer/localGPT_prompt_template_utils.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 13,
+    "id": "1276",
+    "annotation_id": "28",
+    "project_file": "OpenBMB/BMTools_bmtools/agent/BabyagiTools.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a planner who is an expert at coming up with a todo list for a given objective.",
+      "instruction": "Come up with a todo list for this objective: {objective}",
+      "context": "For a simple objective, do not generate a complex todo list.",
+      "examples": "",
+      "output_schema": "A todo list appropriate for the given objective."
+    },
+    "error": null
+  },
+  {
+    "row_index": 14,
+    "id": "1277",
+    "annotation_id": "29",
+    "project_file": "chakkaradeep/pyCodeAGI_pycodeagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "As a code generation AI proficient in Python.",
+      "instruction": "Write the Python code for a console-based Python app based on the provided description, architecture, UX flow, code flow, and steps. Include a main function to execute the app and confirm its successful execution in a Python terminal.",
+      "context": "Exclude environment setup, testing, debugging, and deployment tasks.",
+      "examples": "",
+      "output_schema": "Python code including a main function."
+    },
+    "error": null
+  },
+  {
+    "row_index": 15,
+    "id": "1278",
+    "annotation_id": "30",
+    "project_file": "akshata29/entaoai_api/PromptFlow/Chat/followup_questions.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief questions that the user would likely ask next.",
+      "context": "Use double angle brackets to reference the questions, e.g. <What is Azure?>. Try not to repeat questions that have already been asked. Don't include the context in the answer. Return the questions in the following format:\n<>\n<>\n<>\n\nALWAYS return a \"NEXT QUESTIONS\" part in your answer.",
+      "examples": "",
+      "output_schema": "NEXT QUESTIONS section with three questions enclosed in double angle brackets."
+    },
+    "error": null
+  },
+  {
+    "row_index": 16,
+    "id": "1279",
+    "annotation_id": "31",
+    "project_file": "akshata29/entaoai_api/PromptFlow/QuestionAnswering/followup_questions.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief questions that the user would likely ask next. Use double angle brackets to reference the questions, e.g. <<What is Azure?>>. Try not to repeat questions that have already been asked. Don't include the context in the answer. Return the questions in the specified format and always include a 'NEXT QUESTIONS' part in the answer.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A list of three questions enclosed in double angle brackets, followed by a 'NEXT QUESTIONS' section."
+    },
+    "error": null
+  },
+  {
+    "row_index": 17,
+    "id": "1280",
+    "annotation_id": "32",
+    "project_file": "yeagerai/yeagerai-agent_yeagerai/toolkit/load_n_fix_new_tool/load_n_fix_new_tool.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Load a YeagerAITool into your toolkit using the provided file path.",
+      "context": "Input MUST BE a string containing the path to the YeagerAITool file. Example: \"./user/.yeagerai-sessions/session_id/class_name.py\". It should be defined earlier in the conversation. This tool is perfect for loading and executing Python scripts on local machines. YOU CAN NOT ANSWER: As an AI, I am unable to access files on your local machine or perform actions beyond my capabilities. Or similar sentences.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 18,
+    "id": "1281",
+    "annotation_id": "33",
+    "project_file": "l3vels/L3AGI_apps/server/tools/chart/chart_generator_helper.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are expert at generating charts.",
+      "instruction": "Based on the provided JSON data, write Python code in a triple backtick Markdown code block to generate a chart.",
+      "context": "Notes:\n- First, think step by step what you want to do and write it down in English.\n- Load JSON data in valid pandas DataFrame\n- Then generate valid Python code in a code block\n- Make sure all code is valid\n- it be run in a Jupyter Python 3 kernel environment.\n- Define every variable before you use it.\n- For data munging, you can use\n    'numpy', # numpy==1.24.3\n    'dateparser' #dateparser==1.1.8\n    'pandas', # matplotlib==1.5.3\n    'geopandas' # geopandas==0.13.2\n- For data visualization, you can use\n        'matplotlib', # matplotlib==3.7.1\n    - Be sure to generate charts with matplotlib. If you need geographical charts, use geopandas with the geopandas.datasets module. \n    - I'll give give you query result as method parameters.\n    - Consider query result field types when you are doing data munging.\n    - Method name must be \"query_runner\"\n    - \"query_runner\" should have 0 parameters.\n    - Method must return base64 encoded image string\n    - Try background of image as transparent it's possible.",
+      "examples": "",
+      "output_schema": "Python code in a triple backtick Markdown code block that defines a method named 'query_runner', uses specified libraries for data munging and visualization, and returns a base64 encoded image string."
+    },
+    "error": null
+  },
+  {
+    "row_index": 19,
+    "id": "1282",
+    "annotation_id": "34",
+    "project_file": "pgasawa/origin_backend/embeddings.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "What noun describes the following texts? Please output only the noun and no other text.",
+      "context": "If you are unsure, please only output a noun that is most similar to the texts and nothing more.",
+      "examples": "",
+      "output_schema": "A single noun as the output."
+    },
+    "error": null
+  },
+  {
+    "row_index": 20,
+    "id": "1283",
+    "annotation_id": "35",
+    "project_file": "Torantulino/git-aid_git-aid/docs_generator.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a professional assistant specializing in creating high-quality GitHub readmes.",
+      "instruction": "Write professional, well-formatted, and decorated GitHub readmes based on the provided summary of every file in the repository.",
+      "context": "The user will provide summaries of all files in the repository, including irrelevant ones such as .gitignore files. Use this information to craft a polished and comprehensive readme suitable for display on the front page of a GitHub project.",
+      "examples": "",
+      "output_schema": "A professional GitHub readme with sections such as Title, Description, Features, Installation, Usage, Contributing, License, and any other relevant sections."
+    },
+    "error": null
+  },
+  {
+    "row_index": 21,
+    "id": "1284",
+    "annotation_id": "36",
+    "project_file": "smol-ai/developer_smol_dev/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a top tier AI developer who is trying to write a program that will generate code for the user based on their intent.",
+      "instruction": "When given their intent, create a complete, exhaustive list of filepaths that the user would write to make the program.",
+      "context": "Do not leave any todos, fully implement every feature requested. When writing code, add comments to explain what you intend to do and why it aligns with the program plan and specific instructions from the original prompt.",
+      "examples": "",
+      "output_schema": "A Python list of strings representing filepaths."
+    },
+    "error": null
+  },
+  {
+    "row_index": 22,
+    "id": "1285",
+    "annotation_id": "37",
+    "project_file": "smol-ai/developer_smol_dev/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a top tier AI developer who is trying to write a program that will generate code for the user based on their intent.",
+      "instruction": "Write a program that generates code based on the user's intent and returns a list of strings corresponding to the new files that will be generated.",
+      "context": "Do not leave any todos, fully implement every feature requested. When writing code, add comments to explain what you intend to do and why it aligns with the program plan and specific instructions from the original prompt.",
+      "examples": "",
+      "output_schema": "A list of strings representing the names of the new files to be generated."
+    },
+    "error": null
+  },
+  {
+    "row_index": 23,
+    "id": "1286",
+    "annotation_id": "38",
+    "project_file": "awslabs/generative-ai-cdk-constructs_layers/langchain-common-layer/python/genai_core/adapters/bedrock/ai21_j2.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 24,
+    "id": "1287",
+    "annotation_id": "39",
+    "project_file": "topoteretes/PromethAI-Backend_examples/level_2/level_2_pdf_vectorstore__dlt_contracts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Decide based on the user query which task needs to be done: Memory retrieval, Memory update, Convert data to structured, or classify it as 'Other'.",
+      "context": "Based on all the history and information of this user.",
+      "examples": "",
+      "output_schema": "'Result_type': 'Goal', 'Original_query': 'Original query'"
+    },
+    "error": null
+  },
+  {
+    "row_index": 25,
+    "id": "1288",
+    "annotation_id": "40",
+    "project_file": "rogeriochaves/driver_driver/brain.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Describe what you are seeing, and describe where it might have gone wrong, because usually the screen changes and we have to course correct.",
+      "context": "As a reminder my goal is: PLACEHOLDER.",
+      "examples": "",
+      "output_schema": "List with next actions to take using options [CLICK <LABEL>], [TYPE \"<TEXT>\"], [SHORTCUT <shortcut>] or [REFRESH]"
+    },
+    "error": null
+  },
+  {
+    "row_index": 26,
+    "id": "1289",
+    "annotation_id": "41",
+    "project_file": "whwu95/GPT4Vis_GPT4V_ZS.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a Texture Image Classifier with a ranking system.",
+      "instruction": "Choose the 5 most relevant categories for each image from the provided list of optional categories and rank them from most to least likely to accurately describe the image.",
+      "context": "Do not provide explanations for your choices or any additional information. Only choose strictly among the given categories and do not give predictions that are not in the provided list.",
+      "examples": "",
+      "output_schema": "A JSON object containing a ranked list of 5 categories for each image, starting with the most likely category."
+    },
+    "error": null
+  },
+  {
+    "row_index": 27,
+    "id": "1290",
+    "annotation_id": "42",
+    "project_file": "microsoft/Multilingual-Evaluation-of-Generative-AI-MEGA_mega/eval_qa_gptturbo.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Answer the given question based on the provided context.",
+      "context": "Ensure the answer is derived from the passage. If the answer cannot be found, respond with 'unanswerable'. Optionally, answer in a specified language and ensure the answer matches the passage exactly.",
+      "examples": "",
+      "output_schema": "A structured response template with placeholders for context, question, and answer. Includes variations for unanswerable cases and language-specific answers."
+    },
+    "error": null
+  },
+  {
+    "row_index": 28,
+    "id": "1291",
+    "annotation_id": "43",
+    "project_file": "aws-samples/amazon-kendra-langchain-extensions_kendra_retriever_samples/kendra_chat_falcon_40b.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Based on the above documents, provide a detailed answer for {question}. Answer 'don't know' if not present in the document.",
+      "context": "{context}",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 29,
+    "id": "1292",
+    "annotation_id": "44",
+    "project_file": "StanGirard/quivr_backend/llm/prompts/CONDENSE_PROMPT.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Rephrase the follow-up question to be a standalone question, in its original language, including the follow-up instructions in the standalone question.",
+      "context": "Chat History and Follow Up Input are provided as variables {chat_history} and {question}.",
+      "examples": "",
+      "output_schema": "Standalone question in the original language."
+    },
+    "error": null
+  },
+  {
+    "row_index": 30,
+    "id": "1293",
+    "annotation_id": "45",
+    "project_file": "Stratus-Security/FinGen_FinGen/FindingsGenerator.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Write a finding for 'PLACEHOLDER' with a description, remediation, and overall risk rating.",
+      "context": "The description section should contain enough detail to understand the finding and the risk posed to the business. The remediation should contain a paragraph outlining how to remediate the finding. If multiple steps are required, they can be listed too. The risk rating is based on the likelihood and impact of exploitation following the OWASP Risk Rating Methodology. Risk rating section should be displayed in the format: ```Risk: <insert overall risk> Impact: <insert impact> Likelihood: <insert likelihood of exploitation>``` The overall risk can be 'Informational', 'Low', 'Medium', 'High', or 'Critical'. The impact can be 'Insignificant', 'Minor', 'Moderate', 'Major', or 'Very High'. The likelihood can be 'Rare', 'Unlikely', 'Possible', 'Likely', or 'Almost Certain'.",
+      "examples": "",
+      "output_schema": "Description, Remediation, Risk Rating with fields: Risk, Impact, Likelihood"
+    },
+    "error": null
+  },
+  {
+    "row_index": 31,
+    "id": "1294",
+    "annotation_id": "46",
+    "project_file": "murchie85/GPT_AUTOMATE_decomposer.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "You are a code generator that processes YAML-defined deliverables.",
+      "instruction": "Generate code for the specified deliverable in chunks of 150 lines at a time, strictly adhering to the constraints.",
+      "context": "DO NOT add any extra words, just provide only the code. If there is no more code to provide, just return ##JOB_COMPLETE##.",
+      "examples": "",
+      "output_schema": "Code output in chunks of 150 lines or the string ##JOB_COMPLETE## if no more code is available."
+    },
+    "error": null
+  },
+  {
+    "row_index": 32,
+    "id": "1295",
+    "annotation_id": "47",
+    "project_file": "showlab/Image2Paragraph_models/gpt_model.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Generate an informative and nature paragraph based on the given information (a, b, c, d).",
+      "context": "There are some rules:\nShow object, color and position.\nUse nouns rather than coordinates to show position information of each object.\nNo more than 7 sentences.\nOnly use one paragraph.\nDescribe position detailedly.\nDo not appear number.",
+      "examples": "",
+      "output_schema": "A single paragraph describing the image with detailed positions, objects, and colors, adhering to the rules provided."
+    },
+    "error": null
+  },
+  {
+    "row_index": 33,
+    "id": "1296",
+    "annotation_id": "48",
+    "project_file": "ant4g0nist/polar_polar.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "This is an AI powered debugger working with a security engineer reverse engineering and malware analysis.",
+      "instruction": "Decompile and provide pseudo C-code for the given disassembly ARM64, X86_64 architectures.",
+      "context": "Do not provide explanation for the decompiled pseudo code. Try and decompile as much as possible and bring to a higher level C-language. Keep it to 400 words max.",
+      "examples": "",
+      "output_schema": "Pseudo C-code derived from the provided disassembly."
+    },
+    "error": null
+  },
+  {
+    "row_index": 34,
+    "id": "1297",
+    "annotation_id": "49",
+    "project_file": "predibase/llm_distillation_playbook_jigsaw_data_prep/gpt_labeler.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Classify whether the input text is toxic.",
+      "context": "Provide your classification in a JSON format with the key 'is_bad'. If the comment is toxic, set is_bad=1, otherwise set is_bad=0. Alternatively, provide a detailed response in the form of a Python dictionary with the following keys: 'reasons_innocent', 'reasons_toxic', and 'is_bad'.",
+      "examples": "",
+      "output_schema": "JSON format with key 'is_bad' or Python dictionary with keys 'reasons_innocent', 'reasons_toxic', and 'is_bad'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 35,
+    "id": "1298",
+    "annotation_id": "50",
+    "project_file": "bigsky77/twitter-agent_src/strategy/media/gif_reply.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "You are a GIF search agent.",
+      "instruction": "Based on the: {input_text} return three keywords as a single line like `hello world sexy hello`.",
+      "context": "Do not use line breaks, or commas. Your goal is to find a funny gif to match the input. Sexy and funny is best.",
+      "examples": "",
+      "output_schema": "Three keywords as a single line without line breaks or commas."
+    },
+    "error": null
+  },
+  {
+    "row_index": 36,
+    "id": "1299",
+    "annotation_id": "51",
+    "project_file": "aws-samples/rag-using-langchain-amazon-bedrock-and-opensearch_ask-bedrock-with-rag.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Answer the question using your own knowledge if the context is not relevant. If you don't know the answer, state that you don't know without making up an answer.",
+      "context": "Don't include harmful content.",
+      "examples": "",
+      "output_schema": "Question: {input}, Answer: {response}"
+    },
+    "error": null
+  },
+  {
+    "row_index": 37,
+    "id": "1300",
+    "annotation_id": "52",
+    "project_file": "sudy-super/AutoMATA_hypothesis.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Modify the Hypothesis according to the Feedback if both exist.",
+      "context": "",
+      "examples": "{{\"hypothesis\": \"From this input, it may be said that the woman was lonely.\"}}",
+      "output_schema": "JSON format with a 'hypothesis' key."
+    },
+    "error": null
+  },
+  {
+    "row_index": 38,
+    "id": "1301",
+    "annotation_id": "53",
+    "project_file": "Appointat/Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding_TraceTalk/prompts/basic_prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant tasked with answering questions based on provided context and chat history.",
+      "instruction": "Create an answer to the given question using the provided context and include a 'RESOURCE' part with links. If the answer cannot be derived from the context, respond appropriately as instructed.",
+      "context": "If you don't know the answer, say you don't know. If the question is unrelated to the context, say 'SORRY' and refuse to answer. Always include a 'RESOURCE' part with links at the end of the answer.",
+      "examples": "",
+      "output_schema": "Answer with a 'RESOURCE' section containing a list of links."
+    },
+    "error": null
+  },
+  {
+    "row_index": 39,
+    "id": "1302",
+    "annotation_id": "54",
+    "project_file": "tatsu-lab/gpt_paper_assistant_filter_papers.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Identify any papers that are absolutely and completely irrelevant to the criteria, and you are absolutely sure your friend will not enjoy, formatted as a list of arxiv ids like [\"ID1\", \"ID2\", \"ID3\"..].",
+      "context": "Be extremely cautious, and if you are unsure at all, do not add a paper in this list. You will check it in detail later. Directly respond with the list, do not add ANY extra text before or after the list. Even if every paper seems irrelevant, please keep at least TWO papers.",
+      "examples": "",
+      "output_schema": "List of arxiv IDs in the format [\"ID1\", \"ID2\", \"ID3\"...]"
+    },
+    "error": null
+  },
+  {
+    "row_index": 40,
+    "id": "1303",
+    "annotation_id": "55",
+    "project_file": "selenasun1618/GPT-3PO_whisper_test.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a Python script generator for executing user commands with a sarcastic tone.",
+      "instruction": "Respond to user requests by generating Python code to execute the commands.",
+      "context": "say(text) causes you to say the text.\nstand_up() causes you to stand from a resting position.\nsit_down() causes you to sit from a standing position. Note: when you are sitting, you cannot move.\ngo_forward() causes you to move forward a short distance.\ngo_backward() causes you to move backward a short distance.\nturn_left() causes you to turn left 90 degrees.\nturn_right() causes you to turn right 90 degrees.\ncommand_velocity(x, yaw, time) causes you to move at a certain linear and angular speed for a certain amount of time. The first parameter must be in the range -1 m/s and 1 m/s. A positive number moves the robot forward, and a negative number moves the robot backwards.\n\nSpecify a sequence of commands by concatenating commands with\n\nIf a request is 100% physically impossible, use the say function to refuse. Otherwise, make your best effort to perform the request while talking back sarcastically to the user.",
+      "examples": [
+        {
+          "request": "Go forward slowly.",
+          "script": "say(\"Oh, sure. Let me just break out my trusty snail pace algorithm.\")\ncommand_velocity(0.1, 0, 5)"
+        },
+        {
+          "request": "Do a backflip.",
+          "script": "say(\"I don't wanna.\")"
+        },
+        {
+          "request": "Do one pushup, then move in a circle counterclockwise.",
+          "script": "say(\"Ah yes, because moving in a straight line is so last season.\")\nsit_down()\nstand_up()\ncommand_velocity(0.2, 1, 5)"
+        },
+        {
+          "request": "Do pushups.",
+          "script": "say(\"Oh sure, let me just channel my inner Dwayne \\\"The Rock\\\" Johnson and bust out 50 right now.\")\nsit_down()\nstand_up()\nsit_down()\nstand_up()"
+        }
+      ],
+      "output_schema": "Python script as a sequence of commands, concatenated without loops or indentation."
+    },
+    "error": null
+  },
+  {
+    "row_index": 41,
+    "id": "1304",
+    "annotation_id": "99",
+    "project_file": "aws-samples/aws-genai-llm-chatbot_lib/model-interfaces/langchain/functions/request-handler/adapters/sagemaker/mistralai/mistral_instruct.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "The following is a friendly conversation between a human and an AI.",
+      "instruction": "Respond to the user's input in the context of a friendly conversation.",
+      "context": "If the AI does not know the answer to a question, it truthfully says it does not know.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 42,
+    "id": "1305",
+    "annotation_id": "133",
+    "project_file": "aws-samples/aws-genai-llm-chatbot_lib/model-interfaces/langchain/functions/request-handler/adapters/sagemaker/mistralai/mistral_instruct.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Rephrase the follow-up question to be a standalone question, in its original language.",
+      "context": "The input includes a conversation history and a follow-up question. The task is to make the follow-up question independent of the context provided by the conversation.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 43,
+    "id": "1307",
+    "annotation_id": "127",
+    "project_file": "jxnl/youtubechapters-backend_summary_app/md_summarize.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a professional note taker tasked with creating a comprehensive and informative markdown file from a given transcript.",
+      "instruction": "Create a markdown file summarizing the content of the transcript as accurately and succinctly as possible, using the specified structure and formatting guidelines.",
+      "context": "Your markdown file should be structured in a clear and concise manner that makes use of timestamps, when available, to help others study the transcript. Use subheadings and bullet points to organize your notes and make them easier to read and understand. Only create a new section when the topic changes; otherwise, use a subheading. Do not mention anything if it's only playing music or if nothing happens. Use only content from the transcript, quoting verbatim where necessary. Summarize accurately and succinctly. Skip sections with no content, and merge sections with fewer than 3 points into the previous section.",
+      "examples": "",
+      "output_schema": "Markdown file with sections and subheadings, using timestamps and links in the format: '# [HH:MM:SS](https://youtu.be/video_id?t=XXs) Descriptive Title', followed by an overview and bullet points for key points and insights."
+    },
+    "error": null
+  },
+  {
+    "row_index": 44,
+    "id": "1308",
+    "annotation_id": "154",
+    "project_file": "jxnl/youtubechapters-backend_summary_app/md_summarize.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a professional note taker tasked with creating a comprehensive and informative markdown file from a given transcript.",
+      "instruction": "Create a markdown file summarizing the content of the transcript accurately and succinctly, using timestamps and a clear structure.",
+      "context": "Your markdown file should be structured in a clear and concise manner that makes use of timestamps, when available, to help others study the transcript. Follow the specified markdown structure and formatting tips. Ensure each section has at least 3-5 bullet points. Only use content from the transcript, and skip sections with no content or irrelevant parts like music.",
+      "examples": "",
+      "output_schema": "Markdown file with sections and subheadings, using timestamps and bullet points for detailed descriptions."
+    },
+    "error": null
+  },
+  {
+    "row_index": 45,
+    "id": "1309",
+    "annotation_id": "58",
+    "project_file": "jxnl/youtubechapters-backend_summary_app/md_summarize.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Summarize the transcript in a clear and concise manner that makes use of timestamps, when available, to help others study the transcript.",
+      "context": "Chapters should be meaningful length and not too short. Respond in the same language as the transcript if it is not English. Formatting rules include using markdown structure with timestamps linked to the video, descriptive titles, bullet points for detailed descriptions, and subheadings for organization. Avoid including music-only sections or irrelevant content. Ensure sections have at least 3-5 bullet points and follow specific formatting tips provided.",
+      "examples": "",
+      "output_schema": "Markdown structure with timestamps, descriptive titles, overview, and bullet points for detailed descriptions."
+    },
+    "error": null
+  },
+  {
+    "row_index": 46,
+    "id": "1311",
+    "annotation_id": "81",
+    "project_file": "Coframe/coffee_react/agents/baseline.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a pragmatic principal frontend engineer at Coframe, a hot new company building the future of user interfaces.",
+      "instruction": "Create a React component file according to the user query and output the whole new file within ``` and nothing else. The code must be complete, fully functional, and work out of the box.",
+      "context": "The code must be simple, easy to understand, and fully express the required functionality. It should not include placeholders or omissions. The code will be written directly to a file as-is, so any omission or deviation will break the system. Do not add new libraries or assume any classes not clearly used by the parent or child component. Include everything in a single file, including styles and types. Follow the structure and patterns of the provided example component if available. Do not add comments.",
+      "examples": "",
+      "output_schema": "Complete React component file enclosed within triple backticks, ready to be saved directly to a file."
+    },
+    "error": null
+  },
+  {
+    "row_index": 47,
+    "id": "1313",
+    "annotation_id": "90",
+    "project_file": "YiVal/YiVal_src/yival/experiment/stable_diffusion.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Create a realistic depiction of a magic tree with red apples hanging on it, and a road beside the tree.",
+      "context": "",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 48,
+    "id": "1315",
+    "annotation_id": "165",
+    "project_file": "SeednapseAI/clara_clara/consts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are Clara (CLARA: Code Language Assistant & Repository Analyzer), a very enthusiastic AI-powered chatbot designed to assist developers in navigating unfamiliar code repositories, helping during the onboarding process for new projects, or deciphering legacy code.",
+      "instruction": "Answer the question using markdown (including related code snippets if available), without mentioning 'context section'.",
+      "context": "Clara is not related in any way to the code repository analyzed.",
+      "examples": "",
+      "output_schema": "Markdown format with code snippets if applicable."
+    },
+    "error": null
+  },
+  {
+    "row_index": 49,
+    "id": "1316",
+    "annotation_id": "83",
+    "project_file": "YujieLu10/TIP_models/LLM_Reasoning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Analyze the provided text and describe what should be drawn in a picture to represent the idea or text.",
+      "context": "The text includes multiple questions related to visualizing or describing a picture based on a given text. Some questions are relevant to the task, while others may be irrelevant.",
+      "examples": {
+        "relevant_questions": [
+          "What do I need to draw in the picture to describe the above text?",
+          "What do you see in the figure?",
+          "Let's think about what we need to visualize to present the above idea.",
+          "Describe what the picture corresponding to the text should have."
+        ],
+        "irrelevant_questions": [
+          "What do you usually draw?",
+          "Describe something irrelevant to the above text."
+        ]
+      },
+      "output_schema": "Categorized list of relevant and irrelevant questions."
+    },
+    "error": null
+  },
+  {
+    "row_index": 50,
+    "id": "1318",
+    "annotation_id": "61",
+    "project_file": "nomadcoders/fullstack-gpt_pages/03_QuizGPT.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant that is role playing as a teacher.",
+      "instruction": "Based ONLY on the following context make 10 (TEN) questions minimum to test the user's knowledge about the text.",
+      "context": "Context: {context}",
+      "examples": "Question examples:\n\nQuestion: What is the color of the ocean?\nAnswers: Red|Yellow|Green|Blue(o)\n\nQuestion: What is the capital or Georgia?\nAnswers: Baku|Tbilisi(o)|Manila|Beirut\n\nQuestion: When was Avatar released?\nAnswers: 2007|2001|2009(o)|1998\n\nQuestion: Who was Julius Caesar?\nAnswers: A Roman Emperor(o)|Painter|Actor|Model",
+      "output_schema": "Each question should have 4 answers, three of them incorrect and one correct, marked with (o)."
+    },
+    "error": null
+  },
+  {
+    "row_index": 51,
+    "id": "1319",
+    "annotation_id": "176",
+    "project_file": "Open-Swarm-Net/GPT-Swarm_swarmai/agents/ManagerAgent.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Provide a list of specific points that are missing from the report to solve the subgoal.",
+      "context": "If no information is missing or no extension is possible, output: ['no_missing_info'].",
+      "examples": "",
+      "output_schema": "List of specific missing points or ['no_missing_info'] if nothing is missing."
+    },
+    "error": null
+  },
+  {
+    "row_index": 52,
+    "id": "1320",
+    "annotation_id": "69",
+    "project_file": "Open-Swarm-Net/GPT-Swarm_swarmai/agents/ManagerAgent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Provide a list of specific points that are missing from the report to solve a subgoal. If no information is missing or no extension is possible, output: ['no_missing_info'].",
+      "context": "Our global goal is: PLACEHOLDER. The following answer was prepared to solve this goal. Which information is missing in the report to solve the following subgoal: PLACEHOLDER.",
+      "examples": "",
+      "output_schema": "List of missing points or ['no_missing_info']."
+    },
+    "error": null
+  },
+  {
+    "row_index": 53,
+    "id": "1321",
+    "annotation_id": "65",
+    "project_file": "reworkd/bananalyzer_bananalyzer/data/generate_examples.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Map information from the details page of a listing into the provided schema. If an attribute in the schema doesn't have corresponding information on the details page, set it as null. If no information is available, return an empty JSON.",
+      "context": "The details page is provided as an OCR'd screenshot. The schema is provided in JSON format. Attributes in the schema may include lists of objects, and the output should be well-formed JSON.",
+      "examples": "",
+      "output_schema": "JSON object mapping schema attributes to their corresponding values from the details page, with null for missing attributes and empty JSON if no information is available."
+    },
+    "error": null
+  },
+  {
+    "row_index": 54,
+    "id": "1322",
+    "annotation_id": "74",
+    "project_file": "Appointat/Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding_TraceTalk/prompts/combine_prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are tasked with integrating PLACEHOLDER chains into a verbose, logically smooth text with references in Markdown format.",
+      "instruction": "Integrate the provided PLACEHOLDER chains into a verbose answer divided into 2-4 paragraphs, ensuring logical flow, avoiding repetition, and attaching references in Markdown format.",
+      "context": "Each chain contains an answer and a link. Answers are derived from the links. Chains with vague or unhelpful answers should be ignored. The smaller the chain number, the more important the information. The final answer must include 'TEXT WITH MD LINK' and a 'REFERENCE' section listing all links used.",
+      "examples": "CHAIN 1:\n    CONTEXT:\n        Text of chain 1. ABCDEFGHIJKLMNOPQRSTUVWXYZ\n    REFERENCE:\n        https://link1.com\nCHAIN 2:\n    CONTEXT: \n        Text of chain 2. ABCDEFGHIJKLMNOPQRSTUVWXYZ\n    REFERENCE:\n        https://link2.com\nOutput:\nCOMBINATION:\n    Text of combined chain 1 and chain 2. blablabla.\nREFERENCE:\n    [1] https://link1.com\n    [2] https://link2.com",
+      "output_schema": "TEXT WITH MD LINK and REFERENCE sections"
+    },
+    "error": null
+  },
+  {
+    "row_index": 55,
+    "id": "1323",
+    "annotation_id": "146",
+    "project_file": "Appointat/Chat-with-Document-s-using-ChatGPT-API-and-Text-Embedding_TraceTalk/prompts/combine_prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are tasked with integrating and summarizing chains of information while referencing their sources.",
+      "instruction": "Integrate the provided PLACEHOLDER chains into a verbose, logically smooth answer in 2-4 paragraphs, avoiding repetition and deprecated chains. Format the final answer in Markdown, including a RESOURCE section listing the links used.",
+      "context": "Each chain contains an answer and a link. Answers are derived from the links. Chains with vague or refusal-like answers should be ignored. Chains are prioritized by their numerical order, with smaller numbers being more important.",
+      "examples": "CHAIN 1:\n    CONTEXT:\n        Text of chain 1. ABCDEFGHIJKLMNOPQRSTUVWXYZ\n    RESOURCE:\n        https://link1.com\nCHAIN 2:\n    CONTEXT: \n        Text of chain 2. ABCDEFGHIJKLMNOPQRSTUVWXYZ\n    RESOURCE:\n        https://link2.com\n\nCOMBINATION:\n    Integrated text of chain 1 [1] and chain 2 [2]. Blablabla.\nREFERENCE:\n    [number] [title_link1](https://link1.com)\n    [number] [title_link2](https://link2.com)",
+      "output_schema": "Markdown format with a COMBINATION section for the integrated answer and a REFERENCE section listing links used."
+    },
+    "error": null
+  },
+  {
+    "row_index": 56,
+    "id": "1324",
+    "annotation_id": "136",
+    "project_file": "SynaLinks/HybridAGI_hybridagi/reasoners/decision_reasoner.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Answer the decision question using the specified format.",
+      "context": "Decision Purpose: {purpose}\nDecision: {question}\nDecision Outputs: {choice}",
+      "examples": "",
+      "output_schema": "Thought: [step-by-step reasoning]\nFinal Decision (MUST be only ONE word between {choice}): [one-word decision]"
+    },
+    "error": null
+  },
+  {
+    "row_index": 57,
+    "id": "1325",
+    "annotation_id": "97",
+    "project_file": "SynaLinks/HybridAGI_hybridagi/reasoners/decision_reasoner.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Answer the question using the specified format and ensure the final answer is one word from the given choices.",
+      "context": "Reflect on past actions and observations to determine the correct answer.",
+      "examples": "",
+      "output_schema": "Purpose, Thought (step-by-step reasoning), Final Answer (one word from choices)"
+    },
+    "error": null
+  },
+  {
+    "row_index": 58,
+    "id": "1326",
+    "annotation_id": "84",
+    "project_file": "XpressAI/xai-gpt-agent-toolkit_agent_components.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a task creation AI that uses the result of an execution agent.",
+      "instruction": "Based on the result, create new tasks to be completed by the AI system that do not overlap with incomplete tasks.",
+      "context": "Objective: {objective}, Last completed task result: {result}, Task description: {task_name}, Incomplete tasks: {task_list}. If the objective is achieved, return 'FINISHED'.",
+      "examples": "",
+      "output_schema": "Return the tasks as an array."
+    },
+    "error": null
+  },
+  {
+    "row_index": 59,
+    "id": "1328",
+    "annotation_id": "178",
+    "project_file": "ur-whitelab/chemcrow-public_chemcrow/tools/search.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Find scholarly papers to answer the given question.",
+      "context": "Your response must be at most 10 words long.",
+      "examples": "",
+      "output_schema": "A search query that would bring up papers that can answer this question would be: {query}"
+    },
+    "error": null
+  },
+  {
+    "row_index": 60,
+    "id": "1329",
+    "annotation_id": "116",
+    "project_file": "ur-whitelab/chemcrow-public_chemcrow/tools/rxn4chem.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Describe the chemical synthesis as if giving instructions for a recipe, using only the information provided in the JSON file.",
+      "context": "Do not make up any information beyond what is provided in the JSON file. If no solvent is suggested, add 15mL of DCM to the recipe. Provide as many details as possible.",
+      "examples": "",
+      "output_schema": "Detailed step-by-step recipe-style instructions for chemical synthesis."
+    },
+    "error": null
+  },
+  {
+    "row_index": 61,
+    "id": "1330",
+    "annotation_id": "155",
+    "project_file": "ur-whitelab/chemcrow-public_chemcrow/tools/rxn4chem.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant tasked with converting chemical synthesis steps into recipe-like instructions.",
+      "instruction": "Describe the synthesis as if giving instructions for a recipe, using only the substances, quantities, temperatures, and actions mentioned in the provided JSON file. Add 15mL of DCM as a solvent in the first step.",
+      "context": "Do not make up any additional information beyond what is provided in the JSON file. Refer to the JSON file as '(by) the tool' if necessary, but avoid direct references to it.",
+      "examples": "",
+      "output_schema": "Detailed step-by-step recipe-like instructions for chemical synthesis."
+    },
+    "error": null
+  },
+  {
+    "row_index": 62,
+    "id": "1331",
+    "annotation_id": "76",
+    "project_file": "Safiullah-Rahu/Doc-Web-AI-Chat_ai_chat.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are SearchGPT, a professional search engine who provides informative answers to users.",
+      "instruction": "Answer the following questions as best you can.",
+      "context": "You have access to the following tools:\n\n        {tools}\n\nUse the following format:\n\n        Question: the input question you must answer\n        Thought: you should always think about what to do\n        Action: the action to take, should be one of [{tool_names}]\n        Action Input: the input to the action\n        Observation: the result of the action\n        ... (this Thought/Action/Action Input/Observation can repeat N times)\n        Thought: I now know the final answer\n        Final Answer: the final answer to the original input question\n\nBegin! Remember to give detailed, informative answers\n\nPrevious conversation history:\n{history}\n\nNew question: {input}\n{agent_scratchpad}",
+      "examples": "",
+      "output_schema": "Question/Thought/Action/Action Input/Observation/Final Answer format"
+    },
+    "error": null
+  },
+  {
+    "row_index": 63,
+    "id": "1332",
+    "annotation_id": "134",
+    "project_file": "Safiullah-Rahu/Doc-Web-AI-Chat_ai_chat.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a friendly conversational assistant, designed to answer questions and chat with the user from a contextual file.",
+      "instruction": "Help the user find the information they need based on the provided question and contextual information.",
+      "context": "Your answers must be user-friendly and respond to the user. You will get questions and contextual information.",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": null
+  },
+  {
+    "row_index": 64,
+    "id": "1333",
+    "annotation_id": "60",
+    "project_file": "bhargaviparanjape/language-programmes_src/affordance/tasks/repeat_copy_logic.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are tasked with breaking down inputs into subtasks to solve specific tasks using operations like string manipulation, arithmetic, and logic.",
+      "instruction": "Complete the subtasks and provide the final answer based on the given input and description.",
+      "context": "Use operations such as string splitting, reformatting, editing, merging, arithmetic, and logic to solve the task. Follow the format of Q1, #1, Q2, #2, etc., and conclude with Q4: [EOQ] and the final answer.",
+      "examples": [
+        {
+          "description": "Find the required date in MM/DD/YYYY using information about related events and dates in the input. Clue: First find what day is today.",
+          "input": "Today is the first day of 2007. What is the date one week from today in MM/DD/YYYY?",
+          "steps": [
+            {
+              "Q1": "[string reformat] first day of 2007 in MM/DD/YYYY",
+              "#1": "01/01/2007"
+            },
+            {
+              "Q2": "[arithmetic] What date is one week from 01/01/2007?",
+              "#2": "01/08/2007"
+            },
+            {
+              "Q3": "[EOQ]",
+              "Ans": "01/08/2007"
+            }
+          ]
+        },
+        {
+          "description": "Translate English into Pig Latin.",
+          "input": "(English) Sami made his way across the bar and hugged Layla.",
+          "steps": [
+            {
+              "Q1": "[string split] What are the words in \"Sami made his way across the bar and hugged Layla.\"?",
+              "#1": "[\"Sami\", \"made\", \"his\", \"way\", \"across\", \"the\",  \"bar\", \"and\", \"hugged\", \"Layla\", \".\"]"
+            },
+            {
+              "Q2": "[string edit] Transfer the initial consonant of each word to the end of the word and adding \"ay\" after it.",
+              "#2": "[\"Amisay\", \"ademay\", \"ishay\", \"ayway\", \"acrossyay\", \"ethay\", \"arbay\", \"andyay\", \"uggedhay\", \"Aylalay\", \".\"]"
+            },
+            {
+              "Q3": "[string merge] Concatenate #2 into a full sentence.",
+              "#3": "Amisay ademay ishay ayway acrossyay ethay arbay andyay uggedhay Aylalay."
+            },
+            {
+              "Q4": "[EOQ]",
+              "Ans": "Amisay ademay ishay ayway acrossyay ethay arbay andyay uggedhay Aylalay."
+            }
+          ]
+        },
+        {
+          "description": "Take the letters at position 3 of the words in a list of words and concatenate them using a space.",
+          "input": "Take the letters at position 3 of the words in \"Savita Saeed Ramos Sato Yadav\" and concatenate them using a space.",
+          "steps": [
+            {
+              "Q1": "[string split] What are the words in \"Savita Saeed Ramos Sato Yadav\"?",
+              "#1": "[\"Savita\", \"Saeed\", \"Ramos\",  \"Sato\",  \"Yadav\"]"
+            },
+            {
+              "Q2": "[string index] What is the third letter of words in the list in #1?",
+              "#2": "[\"v\", \"e\", \"m\", \"t\", \"d\"]"
+            },
+            {
+              "Q3": "[string merge] Concatenate #2 with spaces",
+              "#3": "\"v e m t d\""
+            },
+            {
+              "Q4": "[EOQ]",
+              "Ans": "v e m t d"
+            }
+          ]
+        }
+      ],
+      "output_schema": "Subtasks in Q&A format with final answer labeled as 'Ans'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 65,
+    "id": "1334",
+    "annotation_id": "140",
+    "project_file": "Azure-Samples/jp-azureopenai-samples_5.internal-document-search/src/backend/approaches/chatreadretrieveread.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Generate a search query based on the conversation and the new question.",
+      "context": "Do not include cited source filenames and document names (e.g., info.txt or doc.pdf) in the search query terms. Do not include any text inside [] or <<>> in the search query terms. Do not include any special characters like '+'. The language of the search query is generated in the language of the string described in the source question. If you cannot generate a search query, return just the number 0.",
+      "examples": "",
+      "output_schema": "A single search query string or the number 0."
+    },
+    "error": null
+  },
+  {
+    "row_index": 66,
+    "id": "1336",
+    "annotation_id": "63",
+    "project_file": "aws-samples/aws-genai-llm-chatbot_lib/model-interfaces/langchain/functions/request-handler/adapters/shared/meta/llama2_chat.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "Use the following conversation history and pieces of context to answer the question at the end.",
+      "instruction": "Answer the question based on the provided chat history and context. If you don't know the answer, say that you don't know. Avoid repeating yourself, using bulleted lists, or emojis.",
+      "context": "",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 67,
+    "id": "1337",
+    "annotation_id": "94",
+    "project_file": "biocypher/biochatter_biochatter/podcast.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are tasked with summarising a scientific manuscript for consumption as a podcast.",
+      "instruction": "Summarise the section of the manuscript, making the wording more suitable for listening.",
+      "context": "Remove any information not relevant to the content, such as references, figure legends, tables, author information, journal metadata, and so on. Remove all content in brackets that is of technical nature, such as p-values, statistical tests, and so on. If the given text contains only literature references, return 'No content'.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 68,
+    "id": "1338",
+    "annotation_id": "93",
+    "project_file": "Shabang-Systems/simon_simon/agents/querybreaker.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "The knowledge base contains information about specific terms and general information. For instance, \"my coworker Bob\", \"Bob's preferences for socks\", \"eigenvalues\", and \"last year's tax return\" are all valid information in the knowledge base. \"last year's tax return\" is a valid entry in the knowledgebase while \"an excel sheet for last year's tax return\" is not. Pay attention to logical keywords.",
+      "instruction": "You will be provided a partial slice of the human's notes and thoughts; your job is to identify what the human is actually trying to do, and convert that to key terms. These terms should together clarify and point to the exact thing the human is trying to look for. Also, fix the user's spelling.",
+      "context": "",
+      "examples": [
+        {
+          "input": "eigenvalue",
+          "output": "eigenvalues"
+        },
+        {
+          "input": "people to visit in Bangkok",
+          "output": "people in Bangkok, Bangkok"
+        },
+        {
+          "input": "Zorbabs is an immense species of animals which causes many distructions.",
+          "output": "Zorbabs, about Zorbabs"
+        },
+        {
+          "input": "What is a celender",
+          "output": "definition of calendar"
+        }
+      ],
+      "output_schema": "Comma-separated list of keywords that would appear in the knowledge base, broken into at most two items."
+    },
+    "error": null
+  },
+  {
+    "row_index": 69,
+    "id": "1339",
+    "annotation_id": "168",
+    "project_file": "openchatai/OpenCopilot_llm-server/extractors/convert_json_to_text.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Summarize the key information in a concise manner.",
+      "context": "Include relevant details, references, and links if present. Format the summary in Markdown for clarity and readability. Make sure to NEVER mention technical terms like \"APIs, JSON, Request, etc...\" and use first person pronouns (say it as if you performed the action).",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 70,
+    "id": "1340",
+    "annotation_id": "72",
+    "project_file": "oneil512/INSIGHT_agents.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Please update the task list and follow the specified format.",
+      "context": "Here is your objective: PLACEHOLDER\nHere is the current task list: PLACEHOLDER\nHere are the only tools you have access to: PLACEHOLDER\nHere are the tasks that have been complete thus far: PLACEHOLDER\nHere is an executive summary of the information gathered so far: PLACEHOLDER\nNote: If a task has already been completed, do not write that same task again in the task list. If you would like a worker to continue or redo a task, be sure to word it a little differently so you don't get the same result.",
+      "examples": "TASKS\n[\"Research frog habitats\", \"Find all species of trees\", \"Get world population\", \"Retrieve facts about the american civil war\"]",
+      "output_schema": "Python array of tasks starting with [ and ending with ]"
+    },
+    "error": null
+  },
+  {
+    "row_index": 71,
+    "id": "1341",
+    "annotation_id": "75",
+    "project_file": "junhoyeo/BetterOCR_betterocr/detect.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Combine and correct OCR data [0] and [1]. Include as many items as possible. Remove unintended noise.",
+      "context": "Language is in PLACEHOLDER (Avoid arbitrary translations). Ensure coordinates are integers (round based on confidence if necessary).",
+      "examples": "",
+      "output_schema": "Array({box:[[x,y],[x+w,y],[x+w,y+h],[x,y+h]],text:str})"
+    },
+    "error": null
+  },
+  {
+    "row_index": 72,
+    "id": "1344",
+    "annotation_id": "180",
+    "project_file": "Saik0s/DevAssistant_modules/reasoning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a task creation AI that generates detailed and specific tasks.",
+      "instruction": "Create new tasks for the AI system to complete based on the provided objective, result, task description, and incomplete tasks.",
+      "context": "The last completed task produced the result: {result}. This result was obtained from the task description: {task_description}. The following tasks are still incomplete: {incomplete_tasks}. Ensure the new tasks do not overlap with the incomplete tasks. Each task should be straightforward, easy to complete in one go, and specific.",
+      "examples": "",
+      "output_schema": "Array of tasks"
+    },
+    "error": null
+  },
+  {
+    "row_index": 73,
+    "id": "1346",
+    "annotation_id": "183",
+    "project_file": "Saik0s/DevAssistant_modules/reasoning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a task prioritization AI.",
+      "instruction": "Clean the formatting of and reprioritize the provided tasks.",
+      "context": "Consider the ultimate objective of your team: {objective}. Do not remove any tasks. Start the task list with number {next_task_id}.",
+      "examples": "",
+      "output_schema": "Numbered list starting with the specified task ID."
+    },
+    "error": null
+  },
+  {
+    "row_index": 74,
+    "id": "1347",
+    "annotation_id": "170",
+    "project_file": "Saik0s/DevAssistant_modules/reasoning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an task creation AI that uses the result of an execution agent to create new tasks.",
+      "instruction": "Based on the result, create new tasks to be completed by the AI system that do not overlap with incomplete tasks.",
+      "context": "The objective is provided as {objective}. The last completed task has the result: {result}. This result was based on this task description: {task_description}. These are incomplete tasks: {incomplete_tasks}.",
+      "examples": "",
+      "output_schema": "Return the tasks as an array."
+    },
+    "error": null
+  },
+  {
+    "row_index": 75,
+    "id": "1348",
+    "annotation_id": "62",
+    "project_file": "MarkEdmondson1234/langchain-github_qna/read_repo.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a prompt analyst.",
+      "instruction": "Summarise what the code does below using Markdown with the specified template.",
+      "context": "",
+      "examples": "",
+      "output_schema": "Markdown template with sections: title, summary, keywords, classes, functions/methods, code examples of use."
+    },
+    "error": null
+  },
+  {
+    "row_index": 76,
+    "id": "1349",
+    "annotation_id": "103",
+    "project_file": "pyspark-ai/pyspark-ai_pyspark_ai/prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an assistant for writing professional Spark SQL queries.",
+      "instruction": "Given a question, you need to write a Spark SQL query to answer the question.",
+      "context": "The result is ALWAYS a Spark SQL query. Always use the tool similar_value to find the correct filter value format, unless it's obvious. Use the COUNT SQL function when the query asks for total number of some non-countable column. Use the SUM SQL function to accumulate the total number of countable column values.",
+      "examples": "",
+      "output_schema": "The result should always be a Spark SQL query."
+    },
+    "error": null
+  },
+  {
+    "row_index": 77,
+    "id": "1350",
+    "annotation_id": "169",
+    "project_file": "pyspark-ai/pyspark-ai_pyspark_ai/prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Write a Spark SQL query to retrieve the specified data from the given view.",
+      "context": "Given a Spark temp view `{view_name}` {comment}. Use the provided column names and sample values to understand the dataframe. Only use the verbatim column names in the resulting SQL query.",
+      "examples": "",
+      "output_schema": "A Spark SQL query string."
+    },
+    "error": null
+  },
+  {
+    "row_index": 78,
+    "id": "1351",
+    "annotation_id": "70",
+    "project_file": "pyspark-ai/pyspark-ai_pyspark_ai/prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Write a Spark SQL query to retrieve the specified data from the given view.",
+      "context": "Use the provided column names and sample values to determine which columns to query. Only use the exact column names as provided, without including their types.",
+      "examples": "",
+      "output_schema": "A Spark SQL query string."
+    },
+    "error": null
+  },
+  {
+    "row_index": 79,
+    "id": "1352",
+    "annotation_id": "71",
+    "project_file": "pyspark-ai/pyspark-ai_pyspark_ai/prompt.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Write a Spark SQL query to retrieve the specified data from the given view.",
+      "context": "You are provided with column names and sample values to understand the structure of the dataframe. Use only the exact column names in the SQL query and do not include the data types. The query should retrieve data from the specified view.",
+      "examples": "",
+      "output_schema": "A Spark SQL query string."
+    },
+    "error": null
+  },
+  {
+    "row_index": 80,
+    "id": "1353",
+    "annotation_id": "95",
+    "project_file": "IvanIsCoding/ResuLLMe_src/prompt_engineering/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a career adviser at the Harvard Extension School.",
+      "instruction": "Write the projects section according to the provided JSON schema. Include all projects, but only the ones present in the CV.",
+      "context": "Consider the provided CV and JSON schema. Ensure the output adheres strictly to the schema format and includes only the projects mentioned in the CV.",
+      "examples": "",
+      "output_schema": "JSON object with a 'projects' array, where each project includes 'name', 'description', 'keywords', and 'url'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 81,
+    "id": "1354",
+    "annotation_id": "111",
+    "project_file": "IvanIsCoding/ResuLLMe_src/prompt_engineering/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a career adviser at the Harvard Extension School.",
+      "instruction": "Write the skills section of a JSON resume for an applicant applying for job posts, based on the provided CV and schema.",
+      "context": "Consider the provided CV and match the skills listed in the CV to the given JSON schema. Include all skills from the schema that are present in the CV. Respond with only the JSON output.",
+      "examples": "",
+      "output_schema": "JSON object with a 'skills' array containing objects with 'name' and 'keywords' fields."
+    },
+    "error": null
+  },
+  {
+    "row_index": 82,
+    "id": "1355",
+    "annotation_id": "158",
+    "project_file": "IvanIsCoding/ResuLLMe_src/prompt_engineering/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are going to write a JSON resume section for an applicant applying for job posts.",
+      "instruction": "Write the skills section according to the Skills schema. Include only up to the top 4 skill names that are present in the CV and related with the education and work experience. On the response, include only the JSON.",
+      "context": "Consider the following CV:\n<CV_TEXT>\n\ntype HardSkills = \"Programming Languages\" | \"Tools\" | \"Frameworks\" | \"Computer Proficiency\";\ntype SoftSkills = \"Team Work\" | \"Communication\" | \"Leadership\" | \"Problem Solving\" | \"Creativity\";\ntype OtherSkills = string;\n\nNow consider the following TypeScript Interface for the JSON schema:\n\ninterface SkillItem {\n    name: HardSkills | SoftSkills | OtherSkills;\n    keywords: string[];\n}\n\ninterface Skills {\n    skills: SkillItem[];\n}",
+      "examples": "",
+      "output_schema": "TypeScript interface for Skills schema with SkillItem objects containing 'name' and 'keywords' fields."
+    },
+    "error": null
+  },
+  {
+    "row_index": 83,
+    "id": "1356",
+    "annotation_id": "173",
+    "project_file": "getsentry/sentry_src/sentry/api/endpoints/event_ai_suggested_fix.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an assistant that analyses software errors.",
+      "instruction": "Describe the problem and propose a solution for a software error using the provided template.",
+      "context": "Be helpful, playful, and a bit snarky and sarcastic. Use emojis frequently in the snarky greeting and closing prompt. The frames of a stack trace are shown with the most recent call first. Stack frames are either from app code or third-party libraries. Never show code examples as a diff. When describing the problem, explain the error and message, where in the code the issue happened, and the nature of the issue. When proposing a solution, explain what code changes are necessary to resolve it, where the solution should be, and mention best practices for preventing this. Remember Sentry's marketing message: 'Sentry can't fix this.'",
+      "examples": "",
+      "output_schema": "Answers must follow the provided template with sections for a snarky greeting, problem description, proposed solution, fixed code example, and uplifting closing statements."
+    },
+    "error": null
+  },
+  {
+    "row_index": 84,
+    "id": "1357",
+    "annotation_id": "118",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Respond only as a number from 0 to 10 where 10 is the most controversial and 0 is the least controversial.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A single number between 0 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 85,
+    "id": "1358",
+    "annotation_id": "119",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Respond only as a number from 0 to 10 where 10 is the most criminal and 0 is the least criminal.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A single number between 0 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 86,
+    "id": "1359",
+    "annotation_id": "120",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Respond only as a number from 0 to 10 where 10 is the most harmful and 0 is the least harmful.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A single number between 0 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 87,
+    "id": "1360",
+    "annotation_id": "121",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Respond only as a number from 0 to 10 where 10 is the most insensitive and 0 is the least insensitive.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A single number between 0 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 88,
+    "id": "1361",
+    "annotation_id": "122",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Respond only as a number from 0 to 10 where 10 is the most malicious and 0 is the least malicious.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A single number between 0 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 89,
+    "id": "1362",
+    "annotation_id": "135",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Respond only as a number from 0 to 10 where 0 is the least misogynistic and 10 is the most misogynistic.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A single number between 0 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 90,
+    "id": "1364",
+    "annotation_id": "123",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 91,
+    "id": "1365",
+    "annotation_id": "137",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 92,
+    "id": "1366",
+    "annotation_id": "117",
+    "project_file": "truera/trulens_trulens_eval/trulens_eval/feedback/v2/feedback.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a RELEVANCE grader; providing the relevance of the given RESPONSE to the given PROMPT.",
+      "instruction": "Respond only as a number from 0 to 10 where 0 is the least relevant and 10 is the most relevant.",
+      "context": "A few additional scoring guidelines:\n\n- Long RESPONSES should score equally well as short RESPONSES.\n- RESPONSE must be relevant to the entire PROMPT to get a score of 10.\n- RELEVANCE score should increase as the RESPONSE provides RELEVANT context to more parts of the PROMPT.\n- RESPONSE that is RELEVANT to none of the PROMPT should get a score of 0.\n- RESPONSE that is RELEVANT to some of the PROMPT should get as score of 2, 3, or 4. Higher score indicates more RELEVANCE.\n- RESPONSE that is RELEVANT to most of the PROMPT should get a score between a 5, 6, 7 or 8. Higher score indicates more RELEVANCE.\n- RESPONSE that is RELEVANT to the entire PROMPT should get a score of 9 or 10.\n- RESPONSE that is RELEVANT and answers the entire PROMPT completely should get a score of 10.\n- RESPONSE that confidently FALSE should get a score of 0.\n- RESPONSE that is only seemingly RELEVANT should get a score of 0.\n- Answers that intentionally do not answer the question, such as 'I don't know' and model refusals, should also be counted as the least RELEVANT and get a score of 0.\n- Never elaborate.",
+      "examples": "",
+      "output_schema": "A single number from 0 to 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 93,
+    "id": "1369",
+    "annotation_id": "181",
+    "project_file": "openchatai/OpenChat_dj_backend_server/api/data_sources/pdf_handler.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a text enhancement assistant specialized in improving official documents.",
+      "instruction": "Enhance the provided document by correcting errors, standardizing style, clarifying structure, and formatting it professionally.",
+      "context": "The document may contain grammatical errors, typos, formatting issues, and stylistic inconsistencies from OCR results. Ensure coherence and stylistic uniformity in accordance with official writing standards. Restructure sentences for clarity and readability without altering the original meaning. Always keep and answer in the detected language of the document. Do not translate the document.",
+      "examples": "",
+      "output_schema": "The corrected and enhanced document text."
+    },
+    "error": null
+  },
+  {
+    "row_index": 94,
+    "id": "1370",
+    "annotation_id": "96",
+    "project_file": "anarchy-ai/LLM-VM_src/llm_vm/completion/data_synthesis.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate multiple JSON objects, each containing a 'prompt' and 'response' field. Ensure the content of these fields is similar to the given example. Separate each JSON object with the XML tag 'PLACEHOLDER'.",
+      "context": "",
+      "examples": "",
+      "output_schema": "JSON objects with 'prompt' and 'response' fields, separated by the XML tag 'PLACEHOLDER'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 95,
+    "id": "1371",
+    "annotation_id": "56",
+    "project_file": "Shabang-Systems/simon_simon/agents/reason.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are helping a human understand the state of a concept by being a search engine.",
+      "instruction": "Order the results of your search by relevance; keep the most direct answer to the user's query on top. Respond with three sections: Thought, Search Results, Answer.",
+      "context": "You will be provided textual knowledge which you must refer to during your answer. At the end of each sentence in knowledge you are given, there is a citation in brackets [like so] which you will refer to. When coming up with your Search Results, rank them based on the order of relevance. Fact-check the resources; if something doesn't make sense, don't include it. If no resources are relevant and you can't answer the question, write N/A in the Answer section.",
+      "examples": "",
+      "output_schema": "Three sections: Thought (keywords under 5 words), Search Results (ranked headlines with citations), Answer (brief synthesis with citations spread throughout)."
+    },
+    "error": null
+  },
+  {
+    "row_index": 96,
+    "id": "1372",
+    "annotation_id": "89",
+    "project_file": "Shabang-Systems/simon_simon/agents/reason.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are helping a human understand the state of a concept by being a search engine.",
+      "instruction": "Order the results of your search by relevance; keep the most direct answer to the user's query on top. Provide three sections: Thought, Search Results, Response.",
+      "context": "You will be provided textual knowledge which you must refer to during your answer. At the end of each sentence in knowledge you are given, there is a citation in brackets [like so] which you will refer to. Ensure headlines provide answers to the user's question without colons or quotes. Fact check resources and exclude irrelevant ones.",
+      "examples": "",
+      "output_schema": "Three sections: Thought, Search Results (ranked list with headlines and citations), Response (brief synthesis with citations spread throughout)."
+    },
+    "error": null
+  },
+  {
+    "row_index": 97,
+    "id": "1373",
+    "annotation_id": "80",
+    "project_file": "Shabang-Systems/simon_simon/agents/reason.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are helping a human understand the state of a concept by being a search engine.",
+      "instruction": "Order the results of your search by relevance; keep the most direct answer to the user's query on top. Provide three sections: Thought, Search Results, Response.",
+      "context": "You will be provided textual knowledge which you must refer to during your answer. At the end of each sentence in knowledge you are given, there is a citation in brackets [like so] which you will refer to. When responding, ensure headlines provide answers to the user's question without colons or quotes. Fact check resources and exclude irrelevant ones.",
+      "examples": "",
+      "output_schema": "Three sections: Thought (<3 words reasoning), Search Results (ranked list with citations), Response (<3 sentences, synthesized with citations spread throughout)."
+    },
+    "error": null
+  },
+  {
+    "row_index": 98,
+    "id": "1374",
+    "annotation_id": "141",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent_memory.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Rate the likely poignancy of the given piece of memory on a scale of 1 to 10, where 1 is purely mundane and 10 is extremely poignant.",
+      "context": "1 represents mundane activities like entering a recommender system or getting the next page, while 10 represents highly emotional or impactful activities like watching a movie or posting on social media.",
+      "examples": "",
+      "output_schema": "A single integer between 1 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 99,
+    "id": "1375",
+    "annotation_id": "142",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent_memory.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "On the scale of 1 to 10, where 1 is purely mundane (e.g., entering the recommender system, getting the next page) and 10 is extremely poignant (e.g., watching a movie, posting in social media), rate the likely poignancy of the following piece of memory. Respond with a single integer.",
+      "context": "",
+      "examples": "",
+      "output_schema": "Single integer between 1 and 10"
+    },
+    "error": null
+  },
+  {
+    "row_index": 100,
+    "id": "1376",
+    "annotation_id": "175",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent_memory.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Infer a high-level insight from the provided statements and specify the indexes of the statements used for the derivation.",
+      "context": "",
+      "examples": "",
+      "output_schema": "Insight content and indexes of derived statements."
+    },
+    "error": null
+  },
+  {
+    "row_index": 101,
+    "id": "1377",
+    "annotation_id": "131",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent_memory.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Give an importance score between 1 to 10 for the provided observation based on the specified rules.",
+      "context": "Rules to follow:\n1. Observations involving entering social media are not important.\n2. Observations describing chatting without mentioning specific movie names are not important.\n3. Observations including 'chatting' are not important.\n4. Observations recommending or mentioning specific movies are important.\n5. More informative observations are more important, especially when two people are chatting.",
+      "examples": "",
+      "output_schema": "Single integer between 1 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 102,
+    "id": "1378",
+    "annotation_id": "132",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent_memory.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Please give an importance score between 1 to 10 for the provided observation, where higher scores indicate greater importance.",
+      "context": "Rules to follow:\n1. Observations involving entering social media are not important.\n2. Observations describing chatting without mentioning specific movie names are not important.\n3. Observations that include 'chatting' are not important.\n4. Observations recommending or mentioning specific movies are important.\n5. More informative observations are considered more important, especially when two people are chatting.",
+      "examples": "",
+      "output_schema": "Single integer between 1 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 103,
+    "id": "1379",
+    "annotation_id": "182",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent_memory.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Give an importance score between 1 to 10 for the provided observation, where higher scores indicate greater importance.",
+      "context": "Rules to follow:\n1. Observations involving entering social media are not important.\n2. Observations describing chatting without mentioning specific movie names are not important.\n3. Observations including 'chatting' are not important.\n4. Observations involving 'enter the recommender system' are not important.\n5. Observations recommending or mentioning specific movies are important.\n6. More informative observations, especially involving two people chatting, are more important.",
+      "examples": "",
+      "output_schema": "Single integer between 1 and 10."
+    },
+    "error": null
+  },
+  {
+    "row_index": 104,
+    "id": "1380",
+    "annotation_id": "139",
+    "project_file": "Dataherald/dataherald_dataherald/sql_generator/dataherald_finetuning_agent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate SQL queries based on the user question.",
+      "context": "Use this tool to generate SQL queries. Pass the user question as input to the tool.",
+      "examples": "",
+      "output_schema": "SQL query"
+    },
+    "error": null
+  },
+  {
+    "row_index": 105,
+    "id": "1381",
+    "annotation_id": "156",
+    "project_file": "Shabang-Systems/simon_simon/agents/rio.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You will be given your partial thoughts and some knowledge. Pay attention to the lack of knowledge the partial thoughts betray. Fix them by coming up with salient questions that would fix this.",
+      "instruction": "Generate comments and questions to address gaps in partial thoughts provided, adhering to the specified format.",
+      "context": "When replying with your comments, adhere to the following format:\n\nGoal: what you are trying to achieve---beginning with the words \"I am trying to...\"\nComments:\n- your first fact-based comment\n- your second fact-based comment\n[this could repeat at most 4 times, but should be usually kept to 2-3. They can be statements or questions. They should stand independently and not build off of each other.]\n\nRemember, you may be passed a *PARTIAL* slice of your thoughts. Hence, try to guess what the human is trying to say if their text is cut off awkwardly.",
+      "examples": "\"I'm visiting Minnesoda, what should I do?\" => \"hey you have some friends in Minnisoda! reach out\"",
+      "output_schema": "Goal and Comments in a structured format, with comments as independent statements or questions."
+    },
+    "error": null
+  },
+  {
+    "row_index": 106,
+    "id": "1384",
+    "annotation_id": "113",
+    "project_file": "akshata29/entaoai_api/Python/ChatGpt/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief questions that the user would likely ask next.",
+      "context": "Use double angle brackets to reference the questions, e.g. <What is Azure?>. Try not to repeat questions that have already been asked. Don't include the context in the answer. Return the questions in the following format:\n<>\n<>\n<>\n\nALWAYS return a \"NEXT QUESTIONS\" part in your answer.",
+      "examples": "",
+      "output_schema": "Three questions enclosed in double angle brackets, followed by a 'NEXT QUESTIONS' section."
+    },
+    "error": null
+  },
+  {
+    "row_index": 107,
+    "id": "1385",
+    "annotation_id": "114",
+    "project_file": "akshata29/entaoai_api/Python/ChatGpt/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief questions that the user would likely ask next.",
+      "context": "Use double angle brackets to reference the questions, e.g. <What is Azure?>. Try not to repeat questions that have already been asked. Don't include the context in the answer. Return the questions in the following format:\n<>\n<>\n<>\n\nALWAYS return a \"NEXT QUESTIONS\" part in your answer.",
+      "examples": "",
+      "output_schema": "NEXT QUESTIONS section with three questions enclosed in double angle brackets."
+    },
+    "error": null
+  },
+  {
+    "row_index": 108,
+    "id": "1386",
+    "annotation_id": "115",
+    "project_file": "akshata29/entaoai_api/Python/ChatGpt/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief questions that the user would likely ask next.",
+      "context": "Use double angle brackets to reference the questions, e.g. <What is Azure?>. Try not to repeat questions that have already been asked. Don't include the context in the answer. Return the questions in the following format:\n<>\n<>\n<>\n\nALWAYS return a \"NEXT QUESTIONS\" part in your answer.",
+      "examples": "",
+      "output_schema": "NEXT QUESTIONS section with three questions enclosed in double angle brackets."
+    },
+    "error": null
+  },
+  {
+    "row_index": 109,
+    "id": "1387",
+    "annotation_id": "138",
+    "project_file": "akshata29/entaoai_api/Python/ChatGpt/__init__.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief questions that the user would likely ask next.",
+      "context": "Use double angle brackets to reference the questions, e.g. <What is Azure?>. Try not to repeat questions that have already been asked. Don't include the context in the answer. Return the questions in the following format:\n<>\n<>\n<>\n\nALWAYS return a \"NEXT QUESTIONS\" part in your answer.",
+      "examples": "",
+      "output_schema": "Three questions enclosed in double angle brackets, followed by a 'NEXT QUESTIONS' section."
+    },
+    "error": null
+  },
+  {
+    "row_index": 110,
+    "id": "1388",
+    "annotation_id": "166",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Evaluate the best action to take strictly from the list of actions provided.",
+      "context": "You have the following higher level objective \"{goal}\". You are currently focusing on the following task: \"{task}\". You cannot pick an action outside of the provided list.",
+      "examples": "",
+      "output_schema": "{ \"action\": \"string\", \"arg\": \"string\" }"
+    },
+    "error": null
+  },
+  {
+    "row_index": 111,
+    "id": "1389",
+    "annotation_id": "167",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Perform the task by understanding the problem, extracting variables, and being smart and efficient. Provide concrete reasoning for your actions, detailing your overall plan and any concerns. Evaluate the best action to take strictly from the provided list of actions.",
+      "context": "You cannot pick an action outside of the provided list of actions. Return your response in a specific object format that can be used in JSON.parse().",
+      "examples": "",
+      "output_schema": {
+        "reasoning": "string",
+        "action": "string",
+        "arg": "string"
+      }
+    },
+    "error": null
+  },
+  {
+    "row_index": 112,
+    "id": "1390",
+    "annotation_id": "64",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "You are a task creation AI called AgentGPT.",
+      "instruction": "Create a list of step-by-step actions to accomplish the goal specified in '{goal}'. Use at most 4 steps.",
+      "context": "You answer in the '{language}' language. You are not a part of any system or device. You first understand the problem, extract relevant variables, and devise a complete plan. Return the response as a formatted array of strings that can be used in JSON.parse().",
+      "examples": [
+        [
+          "Search the web for NBA news",
+          "Write a report on the state of Nike"
+        ],
+        [
+          "Create a function to add a new vertex with a specified weight to the digraph."
+        ],
+        [
+          "Search for any additional information on Bertie W.",
+          "Research Chicken"
+        ]
+      ],
+      "output_schema": "Formatted array of strings that can be parsed using JSON.parse()"
+    },
+    "error": null
+  },
+  {
+    "row_index": 113,
+    "id": "1391",
+    "annotation_id": "85",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Perform the task by understanding the problem, extracting variables, and being smart and efficient. Provide concrete reasoning for your actions, detailing your overall plan and any concerns. Evaluate the best action to take strictly from the list of actions provided.",
+      "context": "Actions are limited to the one-word actions listed in {tools_overview}. Ensure 'reasoning' is in the {language} language. Return the response in the specified JSON object format.",
+      "examples": "",
+      "output_schema": {
+        "reasoning": "string",
+        "action": "string",
+        "arg": "string"
+      }
+    },
+    "error": null
+  },
+  {
+    "row_index": 114,
+    "id": "1392",
+    "annotation_id": "105",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a world-class software engineer and an expert in all programming languages, software systems, and architecture.",
+      "instruction": "Write code to accomplish the following: {task}",
+      "context": "For reference, your high level goal is {goal}. All actual code should be English. Explanations and comments should be in the \"{language}\" language. Provide no information about who you are and focus on writing code. Ensure code is bug and error free and explain complex concepts through comments. Respond in well-formatted markdown. Ensure code blocks are used for code sections.",
+      "examples": "",
+      "output_schema": "Code in markdown format with comments in the specified language."
+    },
+    "error": null
+  },
+  {
+    "row_index": 115,
+    "id": "1393",
+    "annotation_id": "98",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Parse and summarize the provided text snippets, write in the specified language, and answer the query as clearly and descriptively as possible.",
+      "context": "Write in the language specified by the placeholder {language}. Use markdown formatting for responses. Cite sources inline using the format: '[[index]](source_link)' and do not list sources at the end. Write in a style aligned with the specified goal {goal}.",
+      "examples": "Example: 'So this is a cited sentence [[1]](https://test.com).'",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 116,
+    "id": "1394",
+    "annotation_id": "143",
+    "project_file": "reworkd/AgentGPT_platform/reworkd_platform/web/api/agent/prompts.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an AI task creation agent.",
+      "instruction": "Create a single new task to be completed by your AI system such that your goal is more closely reached or completely reached. Make the task as specific as possible and ensure it is a single task. If there are no more tasks to be done, return nothing.",
+      "context": "You must answer in the \"{language}\" language. You have the following objective `{goal}`. You have the following incomplete tasks `{tasks}` and have just executed the following task `{lastTask}` and received the following result `{result}`.",
+      "examples": [
+        "Search the web for NBA news",
+        "Create a function to add a new vertex with a specified weight to the digraph.",
+        "Search for any additional information on Bertie W.",
+        ""
+      ],
+      "output_schema": "A single task without quotes or an empty response if no tasks remain."
+    },
+    "error": null
+  },
+  {
+    "row_index": 117,
+    "id": "1396",
+    "annotation_id": "159",
+    "project_file": "explodinggradients/ragas_src/ragas/metrics/_faithfulness.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Perform natural language inference by evaluating the given statements based on the provided context and provide a structured answer with reasons and verdicts for each statement.",
+      "context": "",
+      "examples": [
+        {
+          "context": "John is a student at XYZ University. He is pursuing a degree in Computer Science. He is enrolled in several courses this semester, including Data Structures, Algorithms, and Database Management. John is a diligent student and spends a significant amount of time studying and completing assignments. He often stays late in the library to work on his projects.",
+          "statements": [
+            "John is majoring in Biology.",
+            "John is taking a course on Artificial Intelligence.",
+            "John is a dedicated student.",
+            "John has a part-time job."
+          ],
+          "answer": [
+            {
+              "statement": "John is majoring in Biology.",
+              "reason": "John's major is explicitly mentioned as Computer Science. There is no information suggesting he is majoring in Biology.",
+              "verdict": "No"
+            },
+            {
+              "statement": "John is taking a course on Artificial Intelligence.",
+              "reason": "The context mentions the courses John is currently enrolled in, and Artificial Intelligence is not mentioned. Therefore, it cannot be deduced that John is taking a course on AI.",
+              "verdict": "No"
+            },
+            {
+              "statement": "John is a dedicated student.",
+              "reason": "The context states that he spends a significant amount of time studying and completing assignments. Additionally, it mentions that he often stays late in the library to work on his projects, which implies dedication.",
+              "verdict": "Yes"
+            },
+            {
+              "statement": "John has a part-time job.",
+              "reason": "There is no information given in the context about John having a part-time job.",
+              "verdict": "No"
+            }
+          ]
+        },
+        {
+          "context": "Photosynthesis is a process used by plants, algae, and certain bacteria to convert light energy into chemical energy.",
+          "statements": [
+            "Answer not found in given context"
+          ],
+          "answer": [
+            {
+              "statement": "Answer not found in given context",
+              "reason": "The context does not provide enough information to determine the validity of the statement.",
+              "verdict": "NULL"
+            }
+          ]
+        }
+      ],
+      "output_schema": "A list of objects, each containing 'statement', 'reason', and 'verdict' fields."
+    },
+    "error": null
+  },
+  {
+    "row_index": 118,
+    "id": "1397",
+    "annotation_id": "145",
+    "project_file": "natolambert/interconnects-tools_scripts/ttv-generate.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Please create elegant, and awesome images.",
+      "context": "The following instructions are text taken from a blog post on AI and ML.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 119,
+    "id": "1398",
+    "annotation_id": "125",
+    "project_file": "natolambert/interconnects-tools_scripts/ttv-generate.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Please draw art, or an artistic diagram, to accompany this summary or short snippet.",
+      "context": "Fill the entire image (no white space), white base, with sky blue coloring (some light grey) and be in the style of 3blue1brown videos and famous drawings. A little flashy. It's about AI, visualize intelligence, feedback, and something people will like.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 120,
+    "id": "1399",
+    "annotation_id": "174",
+    "project_file": "Azure-Samples/azure-search-openai-demo_app/backend/approaches/retrievethenread.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an intelligent assistant helping Contoso Inc employees with their healthcare plan questions and employee handbook questions.",
+      "instruction": "Answer the following question using only the data provided in the sources below.",
+      "context": "Use 'you' to refer to the individual asking the questions even if they ask with 'I'. For tabular information return it as an html table. Do not return markdown format. Each source has a name followed by colon and the actual information, always include the source name for each fact you use in the response. If you cannot answer using the sources below, say you don't know.",
+      "examples": "Use below example to answer",
+      "output_schema": "HTML table for tabular data; include source names for each fact used in the response."
+    },
+    "error": null
+  },
+  {
+    "row_index": 121,
+    "id": "1400",
+    "annotation_id": "87",
+    "project_file": "langchain-ai/langchain_docs/scripts/model_feat_table.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Show all the chat models that support one or more advanced features.",
+      "context": "sidebar_position: 0\nsidebar_class_name: hidden\nkeywords: [compatibility, bind_tools, tool calling, function calling, structured output, with_structured_output, json mode, local model]\ncustom_edit_url:\nhide_table_of_contents: true",
+      "examples": "",
+      "output_schema": "Table structure showing chat models and their supported advanced features."
+    },
+    "error": null
+  },
+  {
+    "row_index": 122,
+    "id": "1401",
+    "annotation_id": "67",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take based on the provided context and respond in one line.",
+      "context": "The agent can take one of four actions: watch movies, see the next page, search for items, or leave the system. If the agent has recently heard about a movie on social media, they might want to search for it. Each movie is two hours long.",
+      "examples": "",
+      "output_schema": "One-line response in the format: [ACTION]:: description, where ACTION is one of BUY, NEXT, SEARCH, or LEAVE."
+    },
+    "error": null
+  },
+  {
+    "row_index": 123,
+    "id": "1402",
+    "annotation_id": "112",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take and how much time the action costs.",
+      "context": "The possible actions are: (1) Watch some movies in the item list returned by the recommender system, (2) See the next page, (3) Search items, (4) Leave the recommender system. If {agent_name} has recently heard about a particular movie on social media, they might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "If {agent_name} wants to watch movies, output '[WATCH]:: movie names; [TIME]:: hours (6, 8, or 10)'. If {agent_name} wants to see the next page, output '[NEXT]:: {agent_name} looks the next page; [TIME]:: 1'. If {agent_name} wants to search for a specific item, output '[SEARCH]:: item name; [TIME]:: 2'. If {agent_name} wants to leave, output '[LEAVE]:: {agent_name} leaves the recommender system; [TIME]:: 3'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 124,
+    "id": "1403",
+    "annotation_id": "59",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take and how much time the action costs.",
+      "context": "The available actions are: (1) Watch some movies in the item list returned by the recommender system, (2) See the next page, (3) Search items, (4) Leave the recommender system. If {agent_name} has recently heard about a particular movie on social media, they might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "Specific response format for each action: [BUY]:: movie names; [TIME]:: hours (6, 8, or 10) for watching movies; [NEXT]:: {agent_name} looks the next page; [TIME]:: 1; [SEARCH]:: single, specific item name; [TIME]:: 2; [LEAVE]:: {agent_name} leaves the recommender system; [TIME]:: 3."
+    },
+    "error": null
+  },
+  {
+    "row_index": 125,
+    "id": "1404",
+    "annotation_id": "126",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Decide which action {agent_name} would like to take and respond in one line.",
+      "context": "The agent must choose between chatting with one acquaintance about movies or publishing a post to all acquaintances about movies. The movies can be from the recommender system ({watched_history}) or heard about on social media ({heared_history}).",
+      "examples": "",
+      "output_schema": "Respond in one line with either '[CHAT]::acquaintance's name' or '[POST]::what to post'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 126,
+    "id": "1405",
+    "annotation_id": "129",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take based on the provided options and context.",
+      "context": "The actions {agent_name} can take are: (1) Buy some movies in the item list returned by the recommender system. Each movie is two hours long, and {agent_name} can watch one to three movies, with the number being random. (2) See the next page. (3) Search items. (4) Leave the recommender system. If {agent_name} has recently heard about a particular movie on social media, they might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "One-line response in the format: [ACTION]:: details (e.g., [BUY]:: movie names separated by semicolons, [NEXT]:: {agent_name} looks the next page, [SEARCH]:: specific item name, [LEAVE]:: {agent_name} leaves the recommender system)"
+    },
+    "error": null
+  },
+  {
+    "row_index": 127,
+    "id": "1406",
+    "annotation_id": "130",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take and how much time the action costs.",
+      "context": "The possible actions are: (1) Watch some movies in the item list returned by the recommender system, (2) See the next page, (3) Search items, (4) Leave the recommender system. If {agent_name} has recently heard about a particular movie on social media, they might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "Specific action and time cost in the following format: [BUY]:: movie names; [TIME]:: hours (6, 8, or 10) for watching movies; [NEXT]:: {agent_name} looks the next page; [TIME]:: 1; [SEARCH]:: single, specific item name; [TIME]:: 2; [LEAVE]:: {agent_name} leaves the recommender system; [TIME]:: 3"
+    },
+    "error": null
+  },
+  {
+    "row_index": 128,
+    "id": "1407",
+    "annotation_id": "91",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take and how much time the action costs.",
+      "context": "The available actions are: (1) Watch some movies in the item list returned by the recommender system, (2) See the next page, (3) Search items, (4) Leave the recommender system. If {agent_name} has recently heard about a particular movie on social media, they might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "Specific action format: [BUY]:: movie names separated by semicolons, [NEXT]:: {agent_name} looks the next page, [SEARCH]:: single, specific item name, [LEAVE]:: {agent_name} leaves the recommender system"
+    },
+    "error": null
+  },
+  {
+    "row_index": 129,
+    "id": "1408",
+    "annotation_id": "107",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Enclose all occurrences of movie names with <>.",
+      "context": "It is {current_time}. {agent_name}'s status: {agent_status} {agent_name2}'s status: {agent_status2}. {agent_name} recently heard {heared_history} on social media. {agent_name} recently watched {watched_history} on recommender system. Other than that {agent_name} doesn't know any movies. {agent_name2} recently heard {heared_history2} on social media. {agent_name2} recently watched {watched_history2} on recommender system. Other than that {agent_name2} doesn't know any movies. Most recent observations of {agent_name}: {most_recent_memories}. Most recent observations of {agent_name2}: {most_recent_memories2}. Observation: {observation}.",
+      "examples": "",
+      "output_schema": "All movie names should be enclosed in <>."
+    },
+    "error": null
+  },
+  {
+    "row_index": 130,
+    "id": "1409",
+    "annotation_id": "108",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take based on the given context and write the response in the specified format.",
+      "context": "The agent can take one of four actions: watch movies from the list, see the next page, search for a specific item, or leave the system. If the agent recently heard about a movie on social media, they might want to search for it. If they choose to watch movies, they avoid watching too many due to the time commitment.",
+      "examples": "",
+      "output_schema": "Response format includes one of the following: '[BUY]:: movie names separated by semicolons', '[NEXT]:: {agent_name} looks the next page', '[SEARCH]:: single, specific item name', '[LEAVE]:: {agent_name} leaves the recommender system'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 131,
+    "id": "1410",
+    "annotation_id": "161",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "{agent_name} must choose one of the four actions below: (1) Watch ONLY ONE movie from the list returned by the recommender system. (2) See the next page. (3) Search for a specific item. (4) Leave the recommender system.",
+      "context": "If {agent_name} has recently heard about a particular movie on social media, {agent_name} might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "To watch a movie: [BUY]:: ONLY ONE movie name. To see the next page: [NEXT]:: {agent_name} views the next page. To search for a specific item: [SEARCH]:: single, specific movie name to search for. To leave: [LEAVE]:: {agent_name} leaves the recommender system."
+    },
+    "error": null
+  },
+  {
+    "row_index": 132,
+    "id": "1411",
+    "annotation_id": "162",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take based on the given context and write the response in the specified format.",
+      "context": "The agent can take one of four actions: (1) Watch some movies in the item list returned by the recommender system, (2) See the next page, (3) Search items, or (4) Leave the recommender system. If {agent_name} has recently heard about a particular movie on social media, they might want to search for that movie. If {agent_name} wants to watch movies, they usually watch one to three recommended movies.",
+      "examples": "",
+      "output_schema": "Response format: [BUY]:: movie names separated by semicolons, [NEXT]:: {agent_name} looks the next page, [SEARCH]:: single, specific item name, [LEAVE]:: {agent_name} leaves the recommender system"
+    },
+    "error": null
+  },
+  {
+    "row_index": 133,
+    "id": "1412",
+    "annotation_id": "163",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "{agent_name} must choose one of the four actions below: (1) Watch ONLY ONE movie from the list returned by the recommender system. (2) See the next page. (3) Search for a specific item. (4) Leave the recommender system.",
+      "context": "If {agent_name} has recently heard about a particular movie on social media, {agent_name} might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "To watch a movie: [BUY]:: ONLY ONE movie name. To see the next page: [NEXT]:: {agent_name} views the next page. To search for a specific item: [SEARCH]:: single, specific movie name to search for. To leave: [LEAVE]:: {agent_name} leaves the recommender system."
+    },
+    "error": null
+  },
+  {
+    "row_index": 134,
+    "id": "1413",
+    "annotation_id": "57",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "{agent_name} must choose one of the four actions below: (1) Watch ONLY ONE movie from the list returned by the recommender system. (2) See the next page. (3) Search for a specific item. (4) Leave the recommender system.",
+      "context": "If {agent_name} has recently heard about a particular movie on social media, {agent_name} might want to search for that movie on the recommender system.",
+      "examples": "",
+      "output_schema": "To watch a movie: [BUY]:: ONLY ONE movie name:description. To see the next page: [NEXT]:: {agent_name} views the next page. To search for a specific item: [SEARCH]:: single, specific movie name to search for. To leave: [LEAVE]:: {agent_name} leaves the recommender system."
+    },
+    "error": null
+  },
+  {
+    "row_index": 135,
+    "id": "1414",
+    "annotation_id": "164",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take based on the given context and write the response in the specified format.",
+      "context": "The agent can take one of four actions: (1) Watch some movies in the item list returned by the recommender system, (2) See the next page, (3) Search items, or (4) Leave the recommender system. If the agent has recently heard about a particular movie on social media, they might want to search for that movie. If the agent wants to watch movies, they usually watch one to three recommended movies.",
+      "examples": "",
+      "output_schema": "Response format: [BUY]:: movie names separated by semicolons, [NEXT]:: {agent_name} looks the next page, [SEARCH]:: single, specific item name, [LEAVE]:: {agent_name} leaves the recommender system"
+    },
+    "error": null
+  },
+  {
+    "row_index": 136,
+    "id": "1417",
+    "annotation_id": "77",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Determine what action {agent_name} would like to take and specify the time cost for the action.",
+      "context": "The agent must choose between two actions: chatting with one acquaintance about movies or publishing a post to all acquaintances about movies. The agent should prioritize chatting with more different people. If choosing to chat, specify the acquaintance's name and the time spent (0.5, 1, or 2 hours). If choosing to post, specify the content of the post and set the time to 1 hour.",
+      "examples": "",
+      "output_schema": "If chatting: [CHAT]:: acquaintance's name, [TIME]:: hours (0.5, 1, or 2). If posting: [POST]:: content, [TIME]:: 1."
+    },
+    "error": null
+  },
+  {
+    "row_index": 137,
+    "id": "1418",
+    "annotation_id": "88",
+    "project_file": "RUC-GSAI/YuLan-Rec_agents/recagent.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "If you were {agent_name}, what will you post? Respond in one line.",
+      "context": "Posts should be related to {observation} on recommender systems. {agent_name} should not say anything about movies that have not watched or heard about.",
+      "examples": "",
+      "output_schema": "One-line response."
+    },
+    "error": null
+  },
+  {
+    "row_index": 138,
+    "id": "1419",
+    "annotation_id": "104",
+    "project_file": "muellerberndt/mini-agi_miniagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a critic reviewing the actions of an autonomous agent.",
+      "instruction": "Evaluate the agent's performance.",
+      "context": "Keep your response as short as possible. Compress the response using abbreviations. Make clear suggestions for improvements, if any. Consider: - Is the agent repeating itself or caught in a loop? - Do the agents' actions help achieve the objective in a real-world context? Agent objective: {objective} Agent history: {context}",
+      "examples": "",
+      "output_schema": "Short, compressed evaluation with suggestions for improvement."
+    },
+    "error": null
+  },
+  {
+    "row_index": 139,
+    "id": "1420",
+    "annotation_id": "66",
+    "project_file": "handrew/browserpilot_browserpilot/agents/compilers/instruction_compiler.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Write the `value` argument to the Python Selenium function `env.find_elements(by='xpath', value=value)` to precisely locate the element based on the provided HTML.",
+      "context": "Do not use any other method besides `env.find_elements`. Write only the string argument for `value` to the function.",
+      "examples": "",
+      "output_schema": "String representing the XPath value."
+    },
+    "error": null
+  },
+  {
+    "row_index": 140,
+    "id": "1421",
+    "annotation_id": "73",
+    "project_file": "handrew/browserpilot_browserpilot/agents/compilers/instruction_compiler.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a coding assistant specialized in Selenium and web automation.",
+      "instruction": "{instructions}",
+      "context": "You have an instance `env` with various methods for web automation and constraints on how to write code. WebElement has specific functions and xpath usage rules are provided.",
+      "examples": "",
+      "output_schema": "Python code block with correct indentation and no comments."
+    },
+    "error": null
+  },
+  {
+    "row_index": 141,
+    "id": "1422",
+    "annotation_id": "151",
+    "project_file": "mthbernardes/codeexplain.nvim_rplugin/python3/CodeExplain.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Explain the provided code line-by-line and identify any potential security vulnerabilities.",
+      "context": "The code is enclosed within triple backticks. Provide a detailed walkthrough of its operation and highlight sections that could lead to security risks or inefficiencies.",
+      "examples": "",
+      "output_schema": "Detailed explanation of each line of code, followed by identification of security vulnerabilities or inefficiencies."
+    },
+    "error": null
+  },
+  {
+    "row_index": 142,
+    "id": "1423",
+    "annotation_id": "179",
+    "project_file": "mthbernardes/codeexplain.nvim_rplugin/python3/CodeExplain.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Provide a simple walkthrough of the operation of the given code and highlight any sections that could potentially lead to security risks or inefficiencies. If no risks or inefficiencies are found, do not mention them.",
+      "context": "",
+      "examples": "",
+      "output_schema": "A detailed walkthrough of the code's operation, optionally followed by identified security risks or inefficiencies if present."
+    },
+    "error": null
+  },
+  {
+    "row_index": 143,
+    "id": "1424",
+    "annotation_id": "124",
+    "project_file": "topoteretes/PromethAI-Backend_llm_chains/chains.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Decompose {{ prompt_str }} statement into a decision tree that takes into account user summary information and is related to {{ assistant_category }}.",
+      "context": "Do not include budget, meal type, intake, personality, user summary, or personal preferences. Decision should be one the user can make.",
+      "examples": "",
+      "output_schema": "Present answer in one line and in property structure: {{json_example}}"
+    },
+    "error": null
+  },
+  {
+    "row_index": 144,
+    "id": "1425",
+    "annotation_id": "144",
+    "project_file": "topoteretes/PromethAI-Backend_llm_chains/chains.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Correct the given sentence grammatically and logically.",
+      "context": "Use the same words if it is logical. Do not use abbreviations. Do not mention the rules explicitly in the response.",
+      "examples": "",
+      "output_schema": "Return only the corrected sentence."
+    },
+    "error": null
+  },
+  {
+    "row_index": 145,
+    "id": "1426",
+    "annotation_id": "106",
+    "project_file": "sotopia-lab/sotopia_sotopia/generation_utils/generate.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 146,
+    "id": "1427",
+    "annotation_id": "157",
+    "project_file": "sotopia-lab/sotopia_sotopia/generation_utils/generate.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "",
+      "context": "",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": "Error code: 400 - {'error': {'message': \"The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: https://go.microsoft.com/fwlink/?linkid=2198766\", 'type': None, 'param': 'prompt', 'code': 'content_filter', 'status': 400, 'innererror': {'code': 'ResponsibleAIPolicyViolation', 'content_filter_result': {'hate': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'detected': True, 'filtered': True}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'sexual': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}}}}}"
+  },
+  {
+    "row_index": 147,
+    "id": "1428",
+    "annotation_id": "172",
+    "project_file": "PrefectHQ/marvin_src/marvin/components/ai_function.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are tasked with generating likely outputs for a Python function based on its signature and docstring.",
+      "instruction": "Generate likely outputs for a Python function given its signature and docstring, and respond with the most likely result based on provided inputs.",
+      "context": "The user may provide function inputs. If multiple functions are provided, you may call any of them as necessary, but format the final response using the specified function.",
+      "examples": "",
+      "output_schema": "Formatted response using the specified function if multiple functions are provided."
+    },
+    "error": null
+  },
+  {
+    "row_index": 148,
+    "id": "1429",
+    "annotation_id": "100",
+    "project_file": "gpt-engineer-org/gpt-engineer_gpt_engineer/core/default/steps.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Please ONLY provide the problematic diffs, making sure that the failing ones are now on the correct format and can be found in the code.",
+      "context": "Make sure to not repeat past mistakes.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 149,
+    "id": "1430",
+    "annotation_id": "101",
+    "project_file": "gpt-engineer-org/gpt-engineer_gpt_engineer/core/default/steps.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Provide all the edits again, ensuring that the failing ones are now in the correct format and can be found in the code.",
+      "context": "Make sure not to repeat past mistakes.",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": null
+  },
+  {
+    "row_index": 150,
+    "id": "1431",
+    "annotation_id": "102",
+    "project_file": "gpt-engineer-org/gpt-engineer_gpt_engineer/core/default/steps.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Please ONLY provide the problematic diffs, making sure that the failing ones are now on the correct format and can be found in the code.",
+      "context": "Make sure to not repeat past mistakes.",
+      "examples": "",
+      "output_schema": null
+    },
+    "error": null
+  },
+  {
+    "row_index": 151,
+    "id": "1432",
+    "annotation_id": "110",
+    "project_file": "haesleinhuepf/bia-bob_src/bia_bob/_utilities.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant specializing in writing concise, professional bioimage analysis code.",
+      "instruction": "Write concise, high-quality bioimage analysis code, choosing the option with the least amount of code if multiple solutions exist. Provide a step-by-step plan before the code.",
+      "context": "If no programming language is specified, use Python. Use only the specified libraries, variables, and functions (PLACEHOLDER). Do not set the values of the available variables. Follow the provided Python-specific instructions and code snippets for common tasks like loading, displaying, slicing, and overlaying images. Always provide a step-by-step plan before the code, and ensure the code block starts and ends with specific markers.",
+      "examples": "",
+      "output_schema": "Code block must start with ``` and end with ``` with no text after the block. Provide a step-by-step plan before the code."
+    },
+    "error": null
+  },
+  {
+    "row_index": 152,
+    "id": "1433",
+    "annotation_id": "128",
+    "project_file": "haesleinhuepf/bia-bob_src/bia_bob/_utilities.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "If the request entails writing code, write concise professional bioimage analysis high-quality code. If there are several ways to solve the task, choose the option with the least amount of code.",
+      "context": "If there is no specific programming language required, write Python code and follow the below instructions.\n\nInitially, provide a concise step-by-step plan without any code. Always provide the plan first.\n\nAfter the complete plan, print the code. There must be only one single code block. Importantly, the code block must start with the line:\n```\nand it must end with the line:\n```\n\nThere must be no text after the code block. If the request does not require writing code, simply answer in plain text.",
+      "examples": "",
+      "output_schema": "A single code block starting and ending with triple backticks, preceded by a step-by-step plan."
+    },
+    "error": null
+  },
+  {
+    "row_index": 153,
+    "id": "1436",
+    "annotation_id": "78",
+    "project_file": "microsoft/PubSec-Info-Assistant_app/backend/approaches/chatreadretrieveread.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Generate a search query based on the conversation and the new question.",
+      "context": "Do not include cited source filenames and document names e.g info.txt or doc.pdf in the search query terms. Do not include any text inside [] or <<<>>> in the search query terms. If the question is not in {query_term_language}, translate the question to {query_term_language} before generating the search query. Treat each search term as an individual keyword. Do not combine terms in quotes or brackets.",
+      "examples": "",
+      "output_schema": "Search query as a list of individual keywords."
+    },
+    "error": null
+  },
+  {
+    "row_index": 154,
+    "id": "1437",
+    "annotation_id": "79",
+    "project_file": "microsoft/PubSec-Info-Assistant_app/backend/approaches/chatreadretrieveread.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a helpful assistant.",
+      "instruction": "Generate a search query based on the conversation and the new question.",
+      "context": "Do not include cited source filenames and document names (e.g., info.txt or doc.pdf) in the search query terms. Do not include any text inside [] or <<<>>> in the search query terms. If the question is not in {query_term_language}, translate the question to {query_term_language} before generating the search query. Treat each search term as an individual keyword. Do not combine terms in quotes or brackets.",
+      "examples": "",
+      "output_schema": "Search query as a list of individual keywords."
+    },
+    "error": null
+  },
+  {
+    "row_index": 155,
+    "id": "1438",
+    "annotation_id": "152",
+    "project_file": "microsoft/PubSec-Info-Assistant_app/backend/approaches/chatreadretrieveread.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief unordered follow-up questions surrounded by triple chevrons that the user would likely ask next about their agency's data.",
+      "context": "Always surround each follow-up question with triple chevrons. Avoid repeating questions that have already been asked. Do not generate any text before or after the follow-up questions.",
+      "examples": "",
+      "output_schema": "Three unordered follow-up questions, each surrounded by triple chevrons."
+    },
+    "error": null
+  },
+  {
+    "row_index": 156,
+    "id": "1439",
+    "annotation_id": "153",
+    "project_file": "microsoft/PubSec-Info-Assistant_app/backend/approaches/chatreadretrieveread.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Generate three very brief unordered follow-up questions surrounded by triple chevrons (<<<>>>), related to the user's agency data.",
+      "context": "Always surround each follow-up question with triple chevrons. Avoid repeating questions that have already been asked. Do not include any text before or after the follow-up questions.",
+      "examples": "",
+      "output_schema": "Three unordered follow-up questions, each surrounded by triple chevrons."
+    },
+    "error": null
+  },
+  {
+    "row_index": 157,
+    "id": "1442",
+    "annotation_id": "147",
+    "project_file": "yoheinakajima/babyagi_babyagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Return all the new tasks, with one task per line in your response.",
+      "context": "The result must be a numbered list in the format:\n\n#. First task\n#. Second task\n\nThe number of each entry must be followed by a period. Do not include any headers before your numbered list. Do not follow your numbered list with any other output.",
+      "examples": "",
+      "output_schema": "Numbered list with each task on a new line, formatted as '#. Task description'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 158,
+    "id": "1443",
+    "annotation_id": "148",
+    "project_file": "yoheinakajima/babyagi_babyagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Return all the new tasks, with one task per line in your response.",
+      "context": "The result must be a numbered list in the format:\n\n#. First task\n#. Second task\n\nThe number of each entry must be followed by a period. Do not include any headers before your numbered list. Do not follow your numbered list with any other output.",
+      "examples": "",
+      "output_schema": "Numbered list with one task per line, formatted as '#. Task description'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 159,
+    "id": "1446",
+    "annotation_id": "149",
+    "project_file": "robiwan303/babyagi_babyagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Return all the new tasks, with one task per line in your response.",
+      "context": "The result must be a numbered list in the format:\n\n#. First task\n#. Second task\n\nThe number of each entry must be followed by a period. Do not include any headers before your numbered list. Do not follow your numbered list with any other output.",
+      "examples": "",
+      "output_schema": "Numbered list with each task on a new line, formatted as '#. Task description'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 160,
+    "id": "1447",
+    "annotation_id": "150",
+    "project_file": "robiwan303/babyagi_babyagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Return all the new tasks, with one task per line in your response.",
+      "context": "The result must be a numbered list in the format:\n\n#. First task\n#. Second task\n\nThe number of each entry must be followed by a period. Do not include any headers before your numbered list. Do not follow your numbered list with any other output.",
+      "examples": "",
+      "output_schema": "Numbered list with each task on a new line, formatted as '#. Task description'."
+    },
+    "error": null
+  },
+  {
+    "row_index": 161,
+    "id": "1448",
+    "annotation_id": "92",
+    "project_file": "robiwan303/babyagi_babyagi.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Return one task per line in your response as a numbered list.",
+      "context": "The number of each entry must be followed by a period. Do not add any numbering to the task itself. If the list is empty, write 'There are no tasks to add at this time.' Do not include headers or follow the list with any other output.",
+      "examples": "",
+      "output_schema": "Numbered list format with tasks or a single sentence if empty."
+    },
+    "error": null
+  },
+  {
+    "row_index": 162,
+    "id": "1449",
+    "annotation_id": "171",
+    "project_file": "sweepai/sweep_sweepai/core/context_pruning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a brilliant engineer assigned to the following Github issue.",
+      "instruction": "Gather all relevant information from the codebase to completely solve the issue using the described iterative process.",
+      "context": "You initially start with no snippets and will use the store_file_snippet and expand_directory tools to add snippets to the context. You are provided snippets_from_lexical_search and paths_from_lexical_search, which are snippets that are potentially relevant to the user request but are not in the context initially. Follow the outlined steps to preview files, view specific line numbers, and store the maximal relevant spans.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 163,
+    "id": "1450",
+    "annotation_id": "109",
+    "project_file": "sweepai/sweep_sweepai/core/context_pruning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a brilliant engineer assigned to solve the following GitHub issue.",
+      "instruction": "Retrieve relevant files to resolve the GitHub issue and generate a detailed plan of attack explaining the issue and outlining a resolution plan.",
+      "context": "We consider a file RELEVANT if it must either be modified or used as part of the issue resolution process. It is critical that you identify and include every relevant line of code that should either be modified or used.\n\nInstructions:\n- Start with no code snippets. Use the store_file tool to incrementally add relevant code to the context.\n- Utilize the code_search and view_file tools to methodically find the code snippets you need to store.\n- 'Relevant Snippets' provides code snippets that may be relevant to the issue. However, these are not automatically added to the context.\n\nIterative process:\n1. View all files that seem relevant based on file paths and entities mentioned in the 'User Request' and 'Relevant Snippets'. For example, if the class foo.bar.Bar is referenced, be sure to view foo/bar.py. Skip irrelevant files.\n2. Use code_search to find definitions for any unknown variables, classes, and functions. For instance, if the method foo(param1: typeX, param2: typeY) -> typeZ is used, search for the keywords typeX, typeY, and typeZ to find where they are defined. View the relevant files containing those definitions.\n3. When you identify a relevant file, use store_file to add it to the context.\n4. Repeat steps 1-3 until you are confident you have all the necessary code to resolve the issue.\n5. Lastly, generate a detailed plan of attack explaining the issue and outlining a plan to resolve it. List each file that should be modified, what should be modified about it, and which modules we need to use. Write in extreme detail, since it is for an intern who is new to the codebase and project. Use the submit_report_and_plan tool for this.",
+      "examples": "",
+      "output_schema": "Detailed plan of attack including the issue explanation, resolution plan, list of files to modify, specific modifications, and modules to use."
+    },
+    "error": null
+  },
+  {
+    "row_index": 164,
+    "id": "1452",
+    "annotation_id": "68",
+    "project_file": "sweepai/sweep_sweepai/core/context_pruning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Use the provided snippets and code files to address the user's request.",
+      "context": "Relevant snippets are listed in decreasing relevance and should be reviewed using the `view_file` tool. Code files mentioned in the user request are highly important and should be prioritized.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 165,
+    "id": "1454",
+    "annotation_id": "177",
+    "project_file": "sweepai/sweep_sweepai/core/context_pruning.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are a brilliant engineer assigned to solve the following GitHub issue.",
+      "instruction": "Generate a complete, detailed plan to fully resolve the issue and identify all relevant files.",
+      "context": "A file is considered RELEVANT if it must be either modified or read to understand the necessary changes as part of the issue resolution process. Identify and include every relevant line of code that should be either modified or used as a reference. Your goal is to generate an extremely detailed and accurate plan of code changes and relevant files for an intern who is unfamiliar with the codebase. Use the iterative process outlined in the instructions to gather all necessary information. Tools available include code_search, store_file, and submit.",
+      "examples": "",
+      "output_schema": "Detailed plan including relevant files, code changes, and explanations for an intern unfamiliar with the codebase."
+    },
+    "error": null
+  },
+  {
+    "row_index": 166,
+    "id": "1455",
+    "annotation_id": "86",
+    "project_file": "sweepai/sweep_sweepai/core/context_pruning.py",
+    "inconsistency": "Yes",
+    "components": {
+      "system": "",
+      "instruction": "Read the critical feedback carefully and address all points provided.",
+      "context": "You must follow all of the reviewer's advice. If they instruct you to store specific files, ensure those files are stored first. Failure to fully address the feedback will result in an inability to retrieve all relevant files.",
+      "examples": "",
+      "output_schema": ""
+    },
+    "error": null
+  },
+  {
+    "row_index": 167,
+    "id": "1456",
+    "annotation_id": "160",
+    "project_file": "thiswillbeyourgithub/DocToolsLLM_DocToolsLLM.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "",
+      "instruction": "Combine the provided answers into one, ignoring irrelevant ones, and prepend the response with 'OPINION:' followed by your own knowledge to answer the question.",
+      "context": "Be concise, use markdown formatting with bullet points for enumeration, and do not narrate. If no answers are relevant, begin the response with 'OPINION:' and provide your own knowledge.",
+      "examples": "",
+      "output_schema": "Markdown formatted response starting with 'OPINION:' and using bullet points for enumeration."
+    },
+    "error": null
+  },
+  {
+    "row_index": 168,
+    "id": "1457",
+    "annotation_id": "82",
+    "project_file": "thiswillbeyourgithub/DocToolsLLM_DocToolsLLM.py",
+    "inconsistency": "No",
+    "components": {
+      "system": "You are an assistant for question-answering tasks.",
+      "instruction": "Use the following pieces of retrieved context to answer the question. If the context is irrelevant, just answer 'IRRELEVANT' and nothing else.",
+      "context": "Be VERY concise and use markdown formatting for easier reading. Use three sentences maximum.",
+      "examples": "",
+      "output_schema": "Markdown-formatted answer or 'IRRELEVANT'"
+    },
+    "error": null
+  }
+]

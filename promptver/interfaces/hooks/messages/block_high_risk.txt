@@ -1,0 +1,7 @@
+Commit blocked: prompt changes have HIGH risk.
+Run 'pv diff' (or 'pvt diff') to see details.
+
+To proceed anyway (not recommended): use the versioning CLI with --force, e.g.
+  pvt commit -m "your message" --force
+Or skip this hook (bypasses all pre-commit checks):
+  git commit --no-verify -m "your message"

@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "command_overlay": "gptme-eval <available suite> --model openai/gpt-4.1",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1.",
+    "Documented task subagent-complete-roundtrip is absent at pin 5bfb8440. Suites at pin: basic, browser, init_projects."
+  ]
+}

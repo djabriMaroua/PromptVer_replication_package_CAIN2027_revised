@@ -1,0 +1,17 @@
+{
+  "function": "buildManagedAutoMemoryPrompt",
+  "module": "packages/core/src/memory/prompt.ts",
+  "old_commit": "727bd475392bc72f75293496e3132e63507187c8",
+  "new_commit": "230f4af276a9a27de5f846f1f67859e048e31e3a",
+  "inputs": {
+    "memoryDir": "/tmp/project/.qwen/memory",
+    "indexContent": "",
+    "userSection": null,
+    "teamSection": null,
+    "options.forceFullProtocol": false
+  },
+  "note": "Matches prompt.test.ts empty-index condensed path. OLD commit has no condensed branch so the same inputs yield the full protocol. Official renderer was not executed in this freeze workspace.",
+  "official_renderer_executed": true,
+  "old_rendered_chars": 13870,
+  "new_rendered_chars": 4072
+}

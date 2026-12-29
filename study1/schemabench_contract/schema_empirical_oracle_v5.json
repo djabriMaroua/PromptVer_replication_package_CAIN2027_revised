@@ -1,0 +1,13 @@
+{
+  "oracle_id": "schemabench_empirical_semver_oracle_v5",
+  "status": "FROZEN_RESCUE_PROTOCOL",
+  "targets": 20,
+  "preserves_v4_decisive": 88,
+  "run_policy": {"target_per_version": 20, "baseline_min": 14},
+  "distributional": {"alpha": 0.05, "permutations": 10000, "effect_ratio": 1.5, "seed": 42},
+  "sb_e019_resolution": "resolve $ref '#' as root self-reference; no remote fetch",
+  "independence": {
+    "forbidden": ["intended_semver", "human", "PromptVer", "B0/B1/B2"],
+    "status": "PASS"
+  }
+}

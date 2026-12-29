@@ -1,0 +1,14 @@
+{
+  "model": "gpt-4o",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT",
+    "AZURE_OPENAI_API_VERSION"
+  ],
+  "command_overlay": "GOOSE_PROVIDER=openai GOOSE_MODEL=gpt-4o with Azure OpenAI base URL/key mapped into goose OpenAI provider config",
+  "mods": [
+    "Use Azure OpenAI GPT-4o deployment. Goose still speaks the OpenAI protocol; point OPENAI_API_BASE/OPENAI_API_KEY at the Azure endpoint and key.",
+    "cargo build -p goose --release (lib) then cargo build -p goose-cli --release. goose.exe present (185402880 bytes). goose --help Usage: goose.exe. Official scripts/run-benchmarks.sh writes JSON; parse-benchmark-results.sh is the metric. No scored bench."
+  ]
+}

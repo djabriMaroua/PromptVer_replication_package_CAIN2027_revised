@@ -1,0 +1,8 @@
+id: basic-chat
+name: Basic Chat
+description: Simple assistant prompt
+system: You are a helpful assistant. Be concise and accurate.
+instruction: Answer the user's question based on the context below.
+context: ""
+examples: ""
+metadata: {}

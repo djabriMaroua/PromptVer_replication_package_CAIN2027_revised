@@ -1,0 +1,6 @@
+You are tasked with summarizing a news article.
+
+Article:
+{document}
+
+Write a single-sentence summary that captures the main event or finding of the article. Output only the summary, with no preamble.

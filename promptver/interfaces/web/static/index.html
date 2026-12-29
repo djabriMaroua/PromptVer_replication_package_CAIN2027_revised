@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Versioning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/main.css?v=merge-file-status-11" />
+  <link rel="stylesheet" href="/static/css/dashboard.css?v=merge-file-status-11" />
+  <link rel="stylesheet" href="/static/css/components.css?v=merge-file-status-11" />
+  <link rel="stylesheet" href="/static/css/ui.css?v=structured-label-modal-1" />
+  <link rel="stylesheet" href="/static/css/diff-github.css?v=merge-file-status-11" />
+  <link rel="stylesheet" href="/static/css/merge.css?v=merge-flat-colors-1" />
+</head>
+<body>
+  <div class="app pv-shell">
+    <aside class="sidebar pv-sidebar">
+      <div class="sidebar-header">
+        <div class="pv-logo" aria-hidden="true">PV</div>
+        <div>
+          <h1 class="app-title">Prompt Versioning</h1>
+          <p class="app-tagline">Operators · diff · history graph</p>
+        </div>
+      </div>
+      <nav class="nav" id="main-nav">
+        <button type="button" class="nav-item active" data-view="overview">Overview</button>
+        <button type="button" class="nav-item" data-view="diff">Diff</button>
+        <button type="button" class="nav-item" data-view="commit">Commit</button>
+        <button type="button" class="nav-item" data-view="rollback">Rollback</button>
+        <button type="button" class="nav-item" data-view="history">History</button>
+        <button type="button" class="nav-item" data-view="commit-history">Commit Log</button>
+        <button type="button" class="nav-item" data-view="consistency">Consistency</button>
+        <button type="button" class="nav-item" data-view="merge">Merge</button>
+        <button type="button" class="nav-item" data-view="commands">CLI</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="repo-path" id="repo-path" title="Repository">—</div>
+        <div class="init-badge hidden" id="init-badge">Run <code>pv init</code> in this repo</div>
+      </div>
+    </aside>
+    <main class="main pv-main">
+      <header class="main-header">
+        <h2 class="view-title" id="view-title">Overview</h2>
+        <p class="view-sub" id="view-sub"></p>
+      </header>
+
+      <div class="view view-overview" id="view-overview">
+        <div class="stats-row" id="stats-row"></div>
+        <section class="card pv-card">
+          <h3>Recent versions</h3>
+          <div id="overview-commits" class="commit-list"></div>
+        </section>
+      </div>
+
+      <div class="view view-diff hidden" id="view-diff">
+        <section class="card pv-card">
+          <div class="toolbar">
+            <label>Prompt file
+              <select id="diff-file-select"></select>
+            </label>
+            <label>Mode
+              <select id="diff-mode">
+                <option value="working">Working tree → ref</option>
+                <option value="commits">Commit A → Commit B</option>
+              </select>
+            </label>
+            <label id="diff-working-ref-wrap">Compare working tree → ref <input type="text" id="diff-ref" value="HEAD" class="input-inline" /></label>
+            <label class="diff-commit-control hidden">Commit A (before)
+              <select id="diff-commit-a" class="diff-commit-select"></select>
+            </label>
+            <label class="diff-commit-control hidden">Commit B (after)
+              <select id="diff-commit-b" class="diff-commit-select"></select>
+            </label>
+            <button type="button" class="btn primary" id="diff-refresh">Refresh</button>
+          </div>
+          <p id="diff-commit-hint" class="muted hidden" style="margin-top:-.35rem">Choose commits by message; each option shows the short hash and the full hash appears below after comparison.</p>
+          <p class="muted" style="margin-top:0">Each block compares <strong>before</strong> (left) and <strong>after</strong> (right). <strong>Red strikethrough</strong> = removed, <strong>green background</strong> = added. Small spelling or spacing fixes are tagged <strong>E20 Error Correction</strong> by design.</p>
+          <div id="diff-content" class="diff-panel"></div>
+        </section>
+      </div>
+
+      <div class="view view-commit hidden" id="view-commit">
+        <section class="card pv-card commit-editor">
+          <h3>Edit prompt &amp; commit</h3>
+          <p class="muted">Load a file, then edit each field below. The prompt is written as YAML on commit (same as <code>pv commit</code>).</p>
+          <div class="commit-workspace">
+            <div class="stack-form stack-form--commit stack-form--commit-toolbar">
+              <label>Prompt file
+                <select id="commit-file-select"></select>
+              </label>
+              <button type="button" class="btn primary" id="commit-load">Load file</button>
+              <button type="button" class="btn secondary" id="commit-decompose-btn" title="Decompose prompt into R/D/C_tx/E/O/C/H/M/T using GPT-4o">Decompose</button>
+              <span id="commit-autosave-status" class="muted">Auto-save ready</span>
+              <textarea id="commit-body" hidden aria-hidden="true" tabindex="-1"></textarea>
+            </div>
+            <div id="commit-yaml-preview" class="pv-yaml-preview pv-yaml-preview--panel hidden">
+              <div class="pv-yaml-preview-head">
+                <span class="pv-yaml-preview-title">Prompt fields</span>
+                <span class="pv-yaml-preview-hint">Plain text for instructions and role; structured blocks use YAML. Empty fields are omitted from the file.</span>
+              </div>
+              <div id="commit-yaml-components" class="pv-yaml-components"></div>
+            </div>
+            <div class="stack-form stack-form--commit stack-form--commit-actions">
+              <label>Commit message
+                <textarea id="commit-msg" rows="2" required placeholder="Describe your changes…"></textarea>
+              </label>
+              <label class="checkbox-row"><input type="checkbox" id="commit-force" /> Force commit if validation blocks (high risk)</label>
+              <button type="button" class="btn primary" id="commit-save-btn">Save &amp; commit</button>
+            </div>
+          </div>
+          <div id="commit-result" class="result-box hidden"></div>
+        </section>
+      </div>
+
+      <div id="commit-modal-overlay" class="pv-modal-overlay hidden" aria-hidden="true">
+        <div
+          class="pv-modal"
+          id="commit-modal-dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="commit-modal-title"
+          aria-describedby="commit-modal-subtitle commit-modal-body"
+        >
+          <div class="pv-modal-inner">
+            <button type="button" class="pv-modal-close" id="commit-modal-close" aria-label="Close dialog">&times;</button>
+            <header class="pv-modal-head">
+              <div id="commit-modal-icon" class="pv-modal-icon" aria-hidden="true"></div>
+              <div class="pv-modal-head-text">
+                <p id="commit-modal-badge" class="pv-modal-badge"></p>
+                <h2 id="commit-modal-title" class="pv-modal-title"></h2>
+                <p id="commit-modal-subtitle" class="pv-modal-subtitle"></p>
+              </div>
+            </header>
+            <div id="commit-modal-body" class="pv-modal-body"></div>
+            <footer class="pv-modal-actions">
+              <button type="button" class="btn primary" id="commit-modal-ok">Got it</button>
+              <div id="commit-modal-confirm-actions" class="pv-modal-confirm-actions hidden">
+                <span class="pv-modal-confirm-label">Do you agree with this analysis?</span>
+                <button type="button" class="btn pv-btn-agree" id="commit-modal-agree">Yes</button>
+                <button type="button" class="btn pv-btn-disagree" id="commit-modal-disagree">No</button>
+                <button type="button" class="btn pv-btn-commit-anyway hidden" id="commit-modal-commit-anyway">Commit anyway</button>
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+
+      <div class="view view-rollback hidden" id="view-rollback">
+        <section class="card pv-card">
+          <p class="muted">Restore the entire YAML from Git (all components). Default ref is <code>HEAD~1</code>.</p>
+          <form id="form-rollback" class="stack-form">
+            <label>Prompt file <input type="text" id="rollback-file" required placeholder="prompts/my-prompt.yaml" /></label>
+            <label>Commit (optional) <input type="text" id="rollback-commit" placeholder="HEAD~1 or full SHA" /></label>
+            <button type="submit" class="btn primary">Restore file</button>
+          </form>
+          <div id="rollback-result" class="result-box hidden"></div>
+        </section>
+      </div>
+
+      <div class="view view-history hidden" id="view-history">
+        <section class="card pv-card pv-history-card">
+          <div class="pv-history-tabs" role="tablist" aria-label="History views">
+            <button type="button" class="pv-history-tab active" data-history-tab="timeline">Timeline</button>
+            <button type="button" class="pv-history-tab" data-history-tab="map">Semantic map</button>
+            <button type="button" class="pv-history-tab" data-history-tab="graph">Branch graph</button>
+          </div>
+
+          <div class="toolbar pv-history-filters">
+            <label>Prompt id
+              <select id="history-prompt-filter" class="input-inline wide"><option value="">All prompts</option></select>
+            </label>
+            <label>Path
+              <select id="history-path-filter" class="input-inline wide"><option value="">All paths</option></select>
+            </label>
+            <label>Label
+              <select id="history-label-filter" class="input-inline">
+                <option value="">All</option>
+                <option value="patch">PATCH</option>
+                <option value="minor">MINOR</option>
+                <option value="major">MAJOR</option>
+                <option value="unknown">Unknown</option>
+              </select>
+            </label>
+            <label>Operator
+              <select id="history-operator-filter" class="input-inline"><option value="">All</option></select>
+            </label>
+            <label>Search
+              <input type="search" id="history-search" class="input-inline wide" placeholder="commit SHA or message" />
+            </label>
+            <button type="button" class="btn primary" id="history-refresh">Refresh</button>
+          </div>
+
+          <div id="history-empty" class="pv-history-empty hidden"></div>
+          <div id="history-summary" class="pv-history-summary"></div>
+          <div class="pv-history-legend" aria-label="SemVer label legend">
+            <span><i class="legend-patch"></i> PATCH</span>
+            <span><i class="legend-minor"></i> MINOR</span>
+            <span><i class="legend-major"></i> MAJOR</span>
+            <span><i class="legend-unknown"></i> unknown/no note</span>
+          </div>
+
+          <div class="pv-history-panel" id="history-tab-timeline">
+            <div id="history-list" class="pv-history-list" aria-label="Semantic prompt version timeline"></div>
+          </div>
+
+          <div class="pv-history-panel hidden" id="history-tab-map">
+            <p class="muted pv-history-map-hint">
+              Visual prompt evolution by prompt id. Each card is one semantic version event; colors are SemVer labels.
+            </p>
+            <div id="history-map" class="pv-history-map" aria-label="Semantic prompt evolution map"></div>
+          </div>
+
+          <div class="pv-history-panel hidden" id="history-tab-graph">
+            <div class="graph-toolbar">
+              <button type="button" class="btn secondary" id="graph-fit">Fit view</button>
+              <span class="graph-hint muted">Select one prompt id to inspect branch/merge structure.</span>
+            </div>
+            <div id="history-graph-warning" class="pv-history-warning hidden"></div>
+            <div class="graph-canvas-wrap">
+              <div id="graph-network" class="graph-network" aria-label="Prompt version graph"></div>
+            </div>
+          </div>
+        </section>
+
+        <div id="history-detail-overlay" class="pv-ch-detail-overlay pv-history-modal-overlay hidden" aria-hidden="true">
+          <div class="pv-ch-detail-panel pv-history-detail-modal" role="dialog" aria-modal="true" aria-label="Prompt version details">
+            <button type="button" class="pv-modal-close" id="history-detail-close" aria-label="Close">&times;</button>
+            <div id="history-detail-modal-body"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view view-commit-history hidden" id="view-commit-history">
+        <section class="card pv-card">
+          <div class="toolbar pv-ch-toolbar">
+            <label>Filter by file
+              <select id="ch-file-filter" class="input-inline wide" aria-describedby="ch-filter-help">
+                <option value="">All files</option>
+              </select>
+            </label>
+            <label>Filter by label
+              <select id="ch-label-filter" class="input-inline">
+                <option value="">All</option>
+                <option value="PATCH">PATCH</option>
+                <option value="MINOR">MINOR</option>
+                <option value="MAJOR">MAJOR</option>
+              </select>
+            </label>
+            <button type="button" class="btn primary" id="ch-refresh">Refresh</button>
+          </div>
+          <p id="ch-filter-help" class="muted" style="font-size:0.8125rem;margin:0 0 0.75rem 0">
+            Filter by repository path (e.g. <code>prompts/chat.yaml</code>). Choose <strong>All files</strong> for every commit.
+            The menu lists paths from your <code>prompts/</code> tree plus any path recorded in commit metadata.
+          </p>
+          <div id="ch-summary" class="pv-ch-summary"></div>
+          <div id="ch-table-wrap" class="pv-ch-table-wrap">
+            <table class="pv-ch-table" id="ch-table">
+              <thead>
+                <tr>
+                  <th class="pv-ch-th-sha">Commit</th>
+                  <th>Message</th>
+                  <th>File</th>
+                  <th>Label</th>
+                  <th title="Consistency (ξ) violations">ξ</th>
+                  <th>Operators</th>
+                  <th>Version</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody id="ch-tbody"></tbody>
+            </table>
+          </div>
+          <p id="ch-empty" class="muted hidden" style="text-align:center;padding:2rem 0">No commits found.</p>
+        </section>
+        <div id="ch-detail-overlay" class="pv-ch-detail-overlay hidden" aria-hidden="true">
+          <div class="pv-ch-detail-panel">
+            <button type="button" class="pv-modal-close" id="ch-detail-close" aria-label="Close">&times;</button>
+            <div id="ch-detail-body"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view view-consistency hidden" id="view-consistency">
+        <section class="card pv-card">
+          <form id="form-consistency" class="stack-form">
+            <label>Prompt file <input type="text" id="consistency-file" required placeholder="prompts/my-prompt.yaml" /></label>
+            <button type="submit" class="btn primary">Run checks</button>
+          </form>
+          <div id="consistency-result" class="result-box hidden"></div>
+        </section>
+      </div>
+
+      <div class="view view-merge hidden" id="view-merge">
+        <div class="pv-merge">
+          <div id="merge-tabs"></div>
+          <div id="merge-desc"></div>
+          <div id="merge-base"></div>
+          <div class="mg-fork">↙ ↘</div>
+          <div class="mg-branches-row">
+            <div id="merge-branch-a"></div>
+            <div id="merge-branch-b"></div>
+          </div>
+          <div class="mg-action"><button id="merge-run-btn" class="mg-merge-btn">Merge</button></div>
+          <div id="merge-output" class="hidden">
+            <div id="merge-steps"></div>
+            <div id="merge-result"></div>
+            <div id="merge-merged"></div>
+            <div id="merge-resolve"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view view-commands hidden" id="view-commands">
+        <section class="card pv-card">
+          <h3>Command line</h3>
+          <p class="muted">Run from the repository root.</p>
+          <div id="commands-list" class="commands-list"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div id="pv-global-loader" class="pv-global-loader hidden" aria-live="polite" aria-busy="false">
+    <div class="pv-global-loader-card">
+      <div class="pv-loader-spinner" aria-hidden="true"></div>
+      <p class="pv-loader-text">Loading…</p>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/diff@5.2.0/dist/diff.min.js"></script>
+  <script src="/static/js/api.js?v=merge-file-status-11"></script>
+  <script src="/static/js/merge.js?v=merge-file-status-11"></script>
+  <script src="/static/js/app.js?v=structured-label-modal-2"></script>
+</body>
+</html>

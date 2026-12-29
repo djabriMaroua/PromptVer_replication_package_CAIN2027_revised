@@ -1,0 +1,1011 @@
+{
+  "distance_implementation": "python-Levenshtein.distance(old, new) / max(len(old), len(new), 1) — same as evaluate_labeler_validity.load_levenshtein_map",
+  "distance_function_module": "evaluate_labeler_validity.load_levenshtein_map / Levenshtein.distance",
+  "distance_type": "normalized",
+  "n_unique_edits": 156,
+  "unique_edits_by_dataset": {
+    "TREC": 41,
+    "DBPedia": 41,
+    "XSum": 38,
+    "SchemaBench": 36
+  },
+  "q1": 0.0748663101604278,
+  "q2": 0.12834408602150538,
+  "quantile_method": "numpy.quantile(distances, [1/3, 2/3]) over 156 unique-edit distances",
+  "tie_handling": "dist <= q1 → PATCH; dist > q2 → MAJOR; else MINOR (exact q1 → PATCH; exact q2 → MINOR). Matches evaluate_labeler_validity.levenshtein_baseline_labels.",
+  "edit_level_label_distribution": {
+    "PATCH": 56,
+    "MINOR": 48,
+    "MAJOR": 52
+  },
+  "expanded_label_distribution": {
+    "PATCH": 193,
+    "MINOR": 190,
+    "MAJOR": 205
+  },
+  "distance_summary": {
+    "min": 0.0002658160552897395,
+    "max": 0.8966824644549763,
+    "mean": 0.14706837818208673,
+    "median": 0.09587908977697271,
+    "std": 0.18112236382766309
+  },
+  "distance_histogram": [
+    {
+      "lo": 0.0,
+      "hi": 0.05,
+      "n": 46
+    },
+    {
+      "lo": 0.05,
+      "hi": 0.1,
+      "n": 38
+    },
+    {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 41
+    },
+    {
+      "lo": 0.2,
+      "hi": 0.3,
+      "n": 11
+    },
+    {
+      "lo": 0.3,
+      "hi": 0.5,
+      "n": 9
+    },
+    {
+      "lo": 0.5,
+      "hi": 0.75,
+      "n": 9
+    },
+    {
+      "lo": 0.75,
+      "hi": 1.0,
+      "n": 2
+    }
+  ],
+  "edit_level_distances": [
+    {
+      "edit_id": "A1",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.4685099846390169,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A2",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.7175510204081633,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A3",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.7175510204081633,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A4",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.15815085158150852,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A5",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.15815085158150852,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "B1",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.0748663101604278,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "B2",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.10824742268041238,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B3",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.1218274111675127,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B4",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.09186351706036745,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B5",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.11053984575835475,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B6",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.11508951406649616,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B7",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.2171945701357466,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C1",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.022988505747126436,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "C2",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.15606936416184972,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C3",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.15403422982885084,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C4",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.2138728323699422,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C5",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.002890173410404624,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "C6",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.01809954751131222,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "D1",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.15895953757225434,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D2",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.14450867052023122,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D3",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.21184510250569477,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D4",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.044897959183673466,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "E1-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.0797872340425532,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E2-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.09424083769633508,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E3-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.07733333333333334,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E4-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.0748663101604278,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "E5-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.09424083769633508,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E6-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.09895833333333333,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E7-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.0748663101604278,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "E8-r",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.0748663101604278,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "F1",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.12626262626262627,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "F2",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.0748663101604278,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "F3",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.012269938650306749,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "F4",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.04046242774566474,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "G-C2",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.06136363636363636,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "G-C3",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.10739856801909307,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "G-G1",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.3093812375249501,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X4",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.22099805573558004,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X5",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.14797136038186157,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X7",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.07756024096385543,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "G-X9",
+      "dataset": "TREC",
+      "normalized_levenshtein": 0.6156542056074766,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A1",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.7443315089913995,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A2",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.8966824644549763,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A3",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.8966824644549763,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A4",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.16581632653061223,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A5",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.16581632653061223,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "B1",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.07887323943661972,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B2",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.11382113821138211,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B3",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.128,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B4",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.09668508287292818,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B5",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.11621621621621622,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B6",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.12096774193548387,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B7",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.22695035460992907,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C1",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.0243161094224924,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "C2",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.599388379204893,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C3",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.16153846153846155,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C4",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.3547400611620795,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C5",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.0030581039755351682,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "C6",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.009295120061967466,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "D1",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.12538226299694188,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "D2",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.12012012012012012,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "D3",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.22142857142857142,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D4",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.012954186413902054,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "E1-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.08403361344537816,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E2-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.09917355371900827,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E3-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.08146067415730338,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E4-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.07887323943661972,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E5-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.09917355371900827,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E6-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.10410958904109589,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E7-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.07887323943661972,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E8-r",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.07887323943661972,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "F1",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.13262599469496023,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "F2",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.07887323943661972,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "F3",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.03683806600153492,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "F4",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.03363914373088685,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "G-C2",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.06413301662707839,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "G-C3",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.10817307692307693,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "G-G1",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.3215767634854772,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X4",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.09278650378126818,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "G-X5",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.14903846153846154,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X7",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.031517747858017135,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "G-X9",
+      "dataset": "DBPedia",
+      "normalized_levenshtein": 0.6283704572098476,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A1",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.4295774647887324,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A2",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.6931818181818182,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A3",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.6931818181818182,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A4",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.2078239608801956,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "A5",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.2078239608801956,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "B1",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.07954545454545454,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B2",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.11475409836065574,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B3",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.12903225806451613,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "B4",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.09749303621169916,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "B5",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.11716621253405994,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "C1",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.03571428571428571,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "C2",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.2654320987654321,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C3",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.16279069767441862,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "C5",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.0030864197530864196,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "C6",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.020689655172413793,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "D1",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.19,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D2",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.15844155844155844,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D3",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.23040380047505937,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "D4",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.04,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "E1-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.0847457627118644,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E2-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.1,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E3-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.0821529745042493,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E4-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.07954545454545454,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E5-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.1,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E6-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.10497237569060773,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E7-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.07954545454545454,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "E8-r",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.07954545454545454,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "F1",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.2482598607888631,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "F2",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.07954545454545454,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "F3",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.1795774647887324,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "F4",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.033950617283950615,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "G-C2",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.34308510638297873,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-C3",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.15060240963855423,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-G1",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.3235908141962422,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X4",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.19981060606060605,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X5",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.13247863247863248,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "G-X7",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.0958904109589041,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "G-X9",
+      "dataset": "XSum",
+      "normalized_levenshtein": 0.6411960132890365,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "SB-E001",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.00470242468772961,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E002",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0012048192771084338,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E003",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.001116524563540398,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E004",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.00218408736349454,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E005",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0009329990086885532,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E006",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0002658160552897395,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E007",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.011470281543274244,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E008",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0006396296239891567,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E009",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.029117379435850774,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E010",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.00032425421530479895,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E011",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.009393680614859094,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E012",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0137524557956778,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E013",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.017502458210422813,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E014",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.03475266123982467,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E015",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.038978494623655914,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E016",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.05139372822299652,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E017",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.04142011834319527,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E018",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0037436762225969648,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E019",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.03469937182171702,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E020",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.004938753871480789,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E021",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.027131782945736434,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E022",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.020292504570383913,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E023",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.09586776859504133,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "SB-E024",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.003118173490240293,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E025",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.10152990264255911,
+      "predicted_semver": "MINOR"
+    },
+    {
+      "edit_id": "SB-E026",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0019913707268503153,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E027",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.3498529411764706,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "SB-E028",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0003321313342190169,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E029",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.13007334963325184,
+      "predicted_semver": "MAJOR"
+    },
+    {
+      "edit_id": "SB-E030",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.012785388127853882,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E031",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.05466540999057493,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E032",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.0017162471395881006,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E033",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.06946983546617916,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E034",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.008043758043758044,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E035",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.008890535284311909,
+      "predicted_semver": "PATCH"
+    },
+    {
+      "edit_id": "SB-E036",
+      "dataset": "SchemaBench",
+      "normalized_levenshtein": 0.3234750462107209,
+      "predicted_semver": "MAJOR"
+    }
+  ],
+  "labels_used_for_thresholds": false,
+  "human_reference_intended_labels_used": false,
+  "thresholds_computed_on": "156 unique edits (not 588 executor-expanded jobs)"
+}

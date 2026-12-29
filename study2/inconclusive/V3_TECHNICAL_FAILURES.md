@@ -1,0 +1,60 @@
+# V3_TECHNICAL_FAILURES
+
+Technical failures are not behavioral failures.
+
+- DEEP-01 OLD test_memory.py::test_memory_conflicting_identity_prefers_current_user L rep 2: HARNESS_OR_PROVIDER DEEP-01 Azure GPT-4.1 model string or endpoint rejected
+- CLINE-02 OLD v3-two-files L rep 1: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 1: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 2: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 2: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 3: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 3: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 4: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 4: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 5: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 5: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 6: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 6: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 7: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 7: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 8: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 8: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 9: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 9: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files L rep 10: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 OLD v3-two-files E rep 10: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 1: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 1: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 2: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 2: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 3: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 3: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 4: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 4: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 5: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 5: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 6: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 6: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 7: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 7: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 8: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 8: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 9: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 9: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files L rep 10: PROVIDER CLINE account unauthorized; Azure model not reached
+- CLINE-02 NEW v3-two-files E rep 10: PROVIDER CLINE account unauthorized; Azure model not reached
+- GEMINI-16394 OLD E_task E rep 1: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 2: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 3: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 5: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 6: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 7: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 8: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 9: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 OLD E_task E rep 10: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 NEW E_task E rep 2: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 NEW E_task E rep 3: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 NEW E_task E rep 4: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 NEW E_task E rep 5: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 NEW E_task E rep 7: TIMEOUT GEMINI-16394 runner timed out
+- GEMINI-16394 NEW E_task E rep 10: TIMEOUT GEMINI-16394 runner timed out

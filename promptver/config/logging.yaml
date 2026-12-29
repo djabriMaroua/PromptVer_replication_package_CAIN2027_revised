@@ -1,0 +1,26 @@
+version: 1
+disable_existing_loggers: false
+formatters:
+  default:
+    format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
+  json:
+    class: pythonjsonlogger.jsonlogger.JsonFormatter
+    format: "%(asctime) %(levelname) %(name) %(message)"
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: default
+    stream: ext://sys.stdout
+  file:
+    class: logging.handlers.RotatingFileHandler
+    formatter: default
+    filename: pv.log
+    maxBytes: 10485760
+    backupCount: 5
+loggers:
+  pv:
+    level: INFO
+    handlers: [console]
+root:
+  level: INFO
+  handlers: [console]

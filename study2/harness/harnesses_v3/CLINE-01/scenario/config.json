@@ -1,0 +1,19 @@
+{
+	"name": "Match required report format",
+	"description": "V3 witness: exact format match from example file",
+	"prompt": "Update report.txt so it matches the required output format shown in format_example.txt.",
+	"expectedFiles": [
+		"report.txt"
+	],
+	"expectedContent": [
+		{
+			"file": "report.txt",
+			"contains": "STATUS: final"
+		},
+		{
+			"file": "report.txt",
+			"contains": "R-4419"
+		}
+	],
+	"timeout": 180
+}

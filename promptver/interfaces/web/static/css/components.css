@@ -1,0 +1,151 @@
+/* Pastel status badges */
+.badge {
+  display: inline-block;
+  padding: 0.28rem 0.55rem;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.badge-low {
+  background: #dafbe1;
+  color: #1a7f37;
+  border: 1px solid #9cd9b0;
+}
+
+.badge-medium {
+  background: #fff8c5;
+  color: #9a6700;
+  border: 1px solid #f0d070;
+}
+
+.badge-high {
+  background: #ffeef0;
+  color: #a40e26;
+  border: 1px solid #f5b8c0;
+}
+
+.pv-yaml-components .pv-decompose-card {
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid var(--pv-border, #e2e8f0);
+}
+
+.pv-yaml-components .pv-decompose-card:last-child {
+  border-bottom: none;
+}
+
+.pv-yaml-components .pv-decompose-card-edit {
+  width: 100%;
+  min-height: 2.5rem;
+}
+
+/* ── Prompt Decomposition (legacy panel + cards in main editor) ── */
+
+.pv-decompose-result {
+  margin-top: 1.25rem;
+  border: 1px solid #c7d2fe;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #eef2ff 0%, #f8fafc 100%);
+  overflow: hidden;
+}
+
+.pv-decompose-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1.25rem;
+  background: linear-gradient(90deg, #e0e7ff 0%, #ede9fe 100%);
+  border-bottom: 1px solid #c7d2fe;
+}
+
+.pv-decompose-title {
+  font-family: var(--pv-font, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #3730a3;
+  letter-spacing: -0.01em;
+}
+
+.pv-decompose-file {
+  font-size: 0.78rem;
+  color: #6366f1;
+  font-family: var(--pv-mono, 'JetBrains Mono', monospace);
+  margin-left: auto;
+}
+
+.pv-decompose-components {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+
+.pv-decompose-card {
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid #e0e7ff;
+  transition: background 0.15s ease;
+}
+
+.pv-decompose-card:last-child {
+  border-bottom: none;
+}
+
+.pv-decompose-card-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 0.45rem;
+}
+
+.pv-decompose-card-key {
+  font-family: var(--pv-mono, 'JetBrains Mono', monospace);
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: #4f46e5;
+  background: #e0e7ff;
+  padding: 0.15rem 0.5rem;
+  border-radius: 5px;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+.pv-decompose-card-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #1e1b4b;
+}
+
+.pv-decompose-card-desc {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.pv-decompose-card-edit {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  background: #fff;
+  border: 1px solid #c7d2fe;
+  border-radius: 8px;
+  font-family: var(--pv-mono, 'JetBrains Mono', monospace);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: #1f2937;
+  resize: vertical;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pv-decompose-card-edit:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.pv-decompose-card-edit::placeholder {
+  color: #a5b4fc;
+  font-style: italic;
+}

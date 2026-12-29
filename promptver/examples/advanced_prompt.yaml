@@ -1,0 +1,16 @@
+id: advanced-rag
+name: Advanced RAG
+description: RAG with instructions and examples
+system: |
+  You are an expert assistant. Use only the provided context to answer.
+  If the context does not contain the answer, say so.
+instruction: |
+  1. Summarize the relevant passages.
+  2. Then answer the question in one paragraph.
+context: ""
+examples: |
+  User: What is X?
+  Assistant: Based on the context, X is...
+metadata:
+  version: "1.0"
+  tags: [rag, production]

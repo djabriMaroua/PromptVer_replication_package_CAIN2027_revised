@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "command_overlay": "npm run eval:smoke:run -- --scenario 02-edit-file --model azure/gpt-4.1 --trials 10",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1. Older npm pin (not bun). Do not switch this pin to bun.",
+    "npm ci --ignore-scripts from lockfile. grpc-tools@1.13.1 win32-x64 tarball from npmmirror (official grpc.io host unreachable). npm run protos via grpc-tools protoc. npx tsx esbuild.mts -> cli/dist/cli.mjs 56059908 bytes. node dist/cli.mjs --version prints 2.18.0. --help hangs; do not use. No scored smoke."
+  ]
+}

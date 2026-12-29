@@ -1,0 +1,9 @@
+{
+  "model": "none_deterministic_render",
+  "provider": "none",
+  "env": [],
+  "command_overlay": "pytest tests/unittest/test_pr_questions_helpers.py::TestExtraInstructionsPromptRendering -q",
+  "mods": [
+    "Deterministic. No LLM."
+  ]
+}

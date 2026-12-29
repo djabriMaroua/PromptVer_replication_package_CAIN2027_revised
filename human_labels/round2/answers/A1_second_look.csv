@@ -1,0 +1,7 @@
+annotator,id,first_label,other_label,final_label,why,seconds,updated_at
+A1,B04,PATCH,MINOR,MINOR,NEW added a new parameter (planModeToolsList),120,2026-10-23T09:16:39.228Z
+A1,B07,MAJOR,PATCH,MAJOR,total_inbox is a new parameter and it changed conditions in NEW,50,2026-10-23T09:17:31.008Z
+A1,B15,MAJOR,MINOR,MINOR,the added code in NEW does not invalidate OLD,260,2026-10-23T09:21:40.425Z
+A1,B22,PATCH,MINOR,MINOR,NEW adds optional inputs,65,2026-10-23T09:22:38.381Z
+A1,B29,MAJOR,MINOR,MAJOR,The new condition added invalidates some OLD callers,25,2026-10-23T09:23:19.126Z
+A1,B31,PATCH,MINOR,PATCH,it doesn't add a new behavior but changes wording,45,2026-10-23T09:24:04.350Z

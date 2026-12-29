@@ -1,0 +1,19 @@
+{
+  "model": "gemini-2.5-pro",
+  "provider": "google",
+  "env": [
+    "GEMINI_API_KEY",
+    "GOOGLE_GENAI_USE_VERTEXAI",
+    "CI",
+    "SANDBOX",
+    "GEMINI_SANDBOX",
+    "GEMINI_CLI_NO_RELAUNCH",
+    "GEMINI_MODEL"
+  ],
+  "command_overlay": "gemini-cli at pin 16b35910 with GEMINI_MODEL=gemini-2.5-pro; vary only skill-creator SKILL.md",
+  "mods": [
+    "PROJECT_NATIVE_REPLICATION. Hold management scripts constant.",
+    "Windows launch: set SANDBOX=1 GEMINI_SANDBOX=false GEMINI_CLI_NO_RELAUNCH=1 CI=true so the CLI skips child-process relaunch.",
+    "Verified: node bundle/gemini.js --version prints 0.26.0-nightly.20260114.bb6c57414. No scored -p this round."
+  ]
+}

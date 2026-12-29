@@ -1,0 +1,150 @@
+/* Design tokens — pastel, GitHub-inspired light UI */
+:root {
+  --pv-canvas: #f6f8fa;
+  --pv-surface: #ffffff;
+  --pv-surface-2: #f0f3f6;
+  --pv-sidebar: #f0f3f6;
+  --pv-sidebar-elevated: #fafbfc;
+
+  --pv-text: #24292f;
+  --pv-text-muted: #656d76;
+  --pv-text-subtle: #8c959f;
+
+  /* Soft accents (avoid heavy / dark fills) */
+  --pv-primary: #5a9fd4;
+  --pv-primary-dark: #3d8bc4;
+  --pv-accent-soft: #ddf4ff;
+  --pv-accent-text: #0550ae;
+  --pv-accent-border: #b6e0ff;
+
+  --pv-lavender-bg: #f0ebff;
+  --pv-lavender-text: #5b4b8a;
+  --pv-mint-bg: #e6f7ed;
+  --pv-mint-text: #1a7f37;
+  --pv-peach-bg: #fff5f2;
+  --pv-peach-text: #9a3412;
+
+  --pv-bg: var(--pv-canvas);
+  --pv-bg-card: var(--pv-surface);
+  --pv-border: #d8dee4;
+  --pv-border-light: #eaeef2;
+
+  --pv-sidebar-bg: var(--pv-sidebar);
+  --pv-sidebar-text: var(--pv-text);
+  --pv-sidebar-muted: var(--pv-text-muted);
+
+  --pv-nav-hover: #e7ecf0;
+  --pv-nav-active-bg: #ddf4ff;
+  --pv-nav-active-text: #0550ae;
+
+  --pv-font: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --pv-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", monospace;
+
+  --pv-radius: 12px;
+  --pv-radius-sm: 8px;
+  --pv-shadow-sm: 0 1px 0 rgba(31, 35, 40, 0.04);
+  --pv-shadow-card: 0 1px 3px rgba(31, 35, 40, 0.06), 0 6px 20px rgba(140, 149, 159, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--pv-font);
+  background: var(--pv-bg);
+  color: var(--pv-text);
+  line-height: 1.55;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--pv-accent-text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+code,
+.commit-sha,
+.command-cmd {
+  font-family: var(--pv-mono);
+  font-size: 0.875em;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.muted {
+  color: var(--pv-text-muted);
+  font-size: 0.9375rem;
+}
+
+/* Server-rendered pages (templates extending base.html) */
+.legacy-nav {
+  padding: 0.85rem 1.5rem;
+  background: var(--pv-sidebar);
+  border-bottom: 1px solid var(--pv-border);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--pv-text);
+  letter-spacing: -0.02em;
+}
+
+.legacy-main {
+  padding: 1.5rem 2rem 2rem;
+  max-width: 960px;
+}
+
+.pv-page .legacy-main h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+  color: var(--pv-text);
+}
+
+.welcome-card {
+  background: var(--pv-surface);
+  border: 1px solid var(--pv-border-light);
+  border-radius: var(--pv-radius);
+  padding: 2rem 1.75rem;
+  box-shadow: var(--pv-shadow-card);
+  max-width: 32rem;
+}
+
+.welcome-lead {
+  margin: 0 0 1.5rem;
+  line-height: 1.6;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.welcome-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--pv-radius-sm);
+  background: var(--pv-nav-active-bg);
+  color: var(--pv-nav-active-text);
+  font-weight: 600;
+  border: 1px solid var(--pv-accent-border);
+  text-decoration: none !important;
+  transition: background 0.12s ease, transform 0.12s ease;
+}
+
+.welcome-link:hover {
+  background: #c8e7ff;
+  transform: translateY(-1px);
+}

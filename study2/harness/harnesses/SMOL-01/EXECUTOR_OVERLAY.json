@@ -1,0 +1,9 @@
+{
+  "model": "none_deterministic_render",
+  "provider": "none",
+  "env": [],
+  "command_overlay": "pytest tests/test_agents.py -k \"toolcalling or planning\" -q",
+  "mods": [
+    "Deterministic. No LLM."
+  ]
+}

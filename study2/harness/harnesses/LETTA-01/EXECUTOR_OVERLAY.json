@@ -1,0 +1,14 @@
+{
+  "model": "gpt-5",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT",
+    "AZURE_OPENAI_API_VERSION"
+  ],
+  "command_overlay": "LLM_CONFIG_FILE=<harness azure-gpt-5.json> pytest tests/integration_test_summarizer.py -q",
+  "mods": [
+    "Native-family replica of openai/gpt-5-mini using Azure OpenAI GPT-5.",
+    "Do not edit frozen tests/configs; add a sidecar Azure config in this harness directory."
+  ]
+}

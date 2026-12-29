@@ -1,0 +1,16 @@
+{
+  "model": "gpt-4.1",
+  "provider": "azure_openai",
+  "env": [
+    "AZURE_OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT",
+    "AZURE_OPENAI_GPT41_DEPLOYMENT",
+    "GAIA_MEMORY_DISABLED"
+  ],
+  "command_overlay": "python _work/harnesses/GAIA-01/lemonade_azure_shim.py ; gaia eval benchmark --backend http://127.0.0.1:13307 --model gpt-4.1 --mbox-path _work/harnesses/GAIA-01/fixtures/synthetic_inbox.mbox --ground-truth _work/harnesses/GAIA-01/fixtures/ground_truth.json --ctx-size 32768 --limit 100 --output-dir execution_plan/GAIA-01/runs",
+  "mods": [
+    "CROSS_EXECUTOR GPT-4.1 replaces local Gemma-4-E4B-it-GGUF.",
+    "Named synthetic_inbox.mbox / ground_truth.json recovered via official pin generate_mbox.py (see FIXTURE_PROVENANCE_GAIA_GPTME.md). Stubs not used.",
+    "Isolated venv _work/venv_GAIA-01: pip install -e .[eval] (amd-gaia 0.22.0). Official eval is Lemonade-bound and AC3-local; harness-only loopback shim lemonade_azure_shim.py forwards chat to Azure GPT-4.1. GAIA_MEMORY_DISABLED=1. Non-scored pong + CTX_READBACK=32768 + EmailTriageAgent construct verified. No scored benchmark."
+  ]
+}

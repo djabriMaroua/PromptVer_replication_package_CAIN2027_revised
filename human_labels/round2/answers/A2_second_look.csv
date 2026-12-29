@@ -1,0 +1,8 @@
+annotator,id,first_label,other_label,final_label,why,seconds,updated_at
+A2,B04,MINOR,PATCH,PATCH,NEW updates Plan Mode guidance to structure planning,95,2026-10-23T00:16:42.899Z
+A2,B07,PATCH,MAJOR,MAJOR,"OLD: coverage note triggers when scanned < total_unread | NEW: triggers when scanned < total_inbox so the new conditions breaks the old one
+",295,2026-10-23T00:24:09.852Z
+A2,B15,MINOR,MAJOR,MINOR,NEW adds: an optional agent skill activation tool,105,2026-10-23T00:27:13.971Z
+A2,B22,MINOR,PATCH,MINOR, New add optional input ,150,2026-10-23T00:33:55.803Z
+A2,B29,MINOR,MAJOR,MAJOR,"OLD: the generate_explanation tool is available in every environment, CLI included | NEW: contextRequirements: (context) => context.isCliEnvironment !== true removes it whenever isCliEnvironment is true.",40,2026-10-23T00:35:18.466Z
+A2,B31,MINOR,PATCH,PATCH,the changes only give more context on how to do the same task,55,2026-10-23T00:36:13.752Z

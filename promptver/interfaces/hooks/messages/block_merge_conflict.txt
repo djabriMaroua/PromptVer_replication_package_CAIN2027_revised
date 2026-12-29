@@ -1,0 +1,1 @@
+Merge conflict in prompt files. Resolve conflicts before committing.
